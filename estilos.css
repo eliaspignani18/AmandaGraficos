@@ -2499,6 +2499,7 @@ footer {
 [data-theme="dark"] .clients-logo img[alt="Churros Bike"]  { filter: invert(1) grayscale(100%) brightness(1.2); }
 [data-theme="dark"] .clients-logo img[alt="Pelota al Pie"] { filter: invert(1) grayscale(100%) brightness(1.2); }
 [data-theme="dark"] .clients-logo img[alt="Eclipse"]       { filter: invert(1) grayscale(100%) brightness(1.2); }
+[data-theme="dark"] .clients-logo img[alt="Aurelia"]       { filter: invert(1) grayscale(100%) brightness(1.2); }
 
 .clients-logo img[alt="Brokers Rosario"]  { transform: scale(2.0); filter: grayscale(100%) brightness(1.4); }
 .clients-logo img[alt="FMS"]              { filter: grayscale(100%) brightness(1.6); }
