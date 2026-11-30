@@ -517,6 +517,7 @@
       const plata    = subtotal + cargo;
       if (cargo > 0) msg += `▸ Preparación del pedido — ${formatPrice(cargo)}%0A`;
       msg += `%0ATotal: ${formatPrice(plata)}${cart.some(i => itemPrice(i) === null) ? " + lo que es a consultar" : ""} (${total} unidades en ${cart.length} diseño${cart.length > 1 ? "s" : ""}).%0A%0AQuedo a la espera. ¡Gracias!`;
+      if (window.agWhatsApp) agWhatsApp("carrito-catalogo");
       window.open("https://wa.me/5493417481079?text=" + msg, "_blank");
     });
 
@@ -651,5 +652,6 @@
       if (date)    message += "Fecha estimada: " + encodeURIComponent(date) + "%0A";
       if (details) message += "Detalle: " + encodeURIComponent(details) + "%0A";
       message += "%0AQuedo a la espera. ¡Gracias!";
+      if (window.agWhatsApp) agWhatsApp("formulario");
       window.open("https://wa.me/5493417481079?text=" + message, "_blank");
     }
