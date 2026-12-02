@@ -200,12 +200,81 @@ function buildStickerStrip() {
   console.log(`✓ index.html     — ${elegidos.length} stickers en el carrusel`);
 }
 
+// ─── TRABAJOS RECIENTES (index.html) ─────────────────────────────────────────
+
+// Muestra los últimos trabajos cargados. La fecha de cada foto es la del commit
+// que la agregó a images/trabajos; las que todavía no están commiteadas cuentan
+// como las más nuevas. Máximo 2 fotos por cliente para que quede variado.
+const RECIENTES_CANT = 12;
+const RECIENTES_POR_CLIENTE = 2;
+
+function fechasDeAlta() {
+  const fecha = {};
+  try {
+    const out = require('child_process').execSync(
+      'git log --diff-filter=A --format=@%ct --name-only -- images/trabajos',
+      { cwd: ROOT, encoding: 'utf8' }
+    );
+    let ts = 0;
+    out.split('\n').forEach(l => {
+      if (l.startsWith('@')) ts = +l.slice(1);
+      else if (l.trim()) {
+        const f = l.trim().split('/').pop();
+        if (!(f in fecha)) fecha[f] = ts; // git log va de más nuevo a más viejo
+      }
+    });
+  } catch (e) {
+    console.warn('⚠️  No se pudo leer git; Trabajos recientes sigue el orden de trabajos.json');
+  }
+  return fecha;
+}
+
+function buildRecentWorks() {
+  const trabajos = JSON.parse(fs.readFileSync(path.join(ROOT, 'trabajos.json'), 'utf8'));
+  const fecha = fechasDeAlta();
+
+  // Cliente = lo que va después de " · " en los títulos (sin paréntesis).
+  // Se busca ese nombre en cada título, así "Pack para Aurelia" y
+  // "Stickers con QR y logo · Aurelia" cuentan como el mismo cliente.
+  const limpio = s => s.replace(/\(.*?\)/g, '').trim().toLowerCase();
+  const clientes = [...new Set(
+    trabajos.filter(t => t.title.includes(' · ')).map(t => limpio(t.title.split(' · ').pop()))
+  )].filter(c => c.length > 3).sort((a, b) => b.length - a.length);
+  const clienteDe = t => clientes.find(c => t.title.toLowerCase().includes(c)) || limpio(t.title);
+
+  const ordenados = trabajos
+    .map((t, k) => ({ t, k, ts: t.file in fecha ? fecha[t.file] : Infinity }))
+    .sort((a, b) => b.ts - a.ts || a.k - b.k);
+
+  const cuenta = {}, elegidos = [];
+  for (const { t } of ordenados) {
+    const c = clienteDe(t);
+    if ((cuenta[c] || 0) >= RECIENTES_POR_CLIENTE) continue;
+    cuenta[c] = (cuenta[c] || 0) + 1;
+    elegidos.push(t);
+    if (elegidos.length >= RECIENTES_CANT) break;
+  }
+
+  const html = elegidos.map(t =>
+    `          <a href="trabajos.html" class="photo-grid-item"><img loading="lazy" src="images/trabajos/${esc(t.file)}" alt="${esc(t.title)}"></a>`
+  ).join('\n');
+
+  const A = '<!-- RECIENTES:START -->', Z = '<!-- RECIENTES:END -->';
+  let idx = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+  const si = idx.indexOf(A), ei = idx.indexOf(Z);
+  if (si === -1 || ei === -1) { console.warn('⚠️  index.html sin marcadores RECIENTES'); return; }
+  idx = idx.slice(0, si) + A + '\n' + html + '\n          ' + Z + idx.slice(ei + Z.length);
+  fs.writeFileSync(path.join(ROOT, 'index.html'), idx, 'utf8');
+  console.log(`✓ index.html     — ${elegidos.length} trabajos recientes`);
+}
+
 // ─── MAIN ────────────────────────────────────────────────────────────────────
 
 try {
   buildCatalog();
   buildWorks();
   buildStickerStrip();
+  buildRecentWorks();
   console.log('\n✅ Build completo. Podés hacer git push.');
 } catch (err) {
   console.error('\n❌ Error durante el build:', err.message);
