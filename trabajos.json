@@ -1,168 +1,1298 @@
 [
-  {"file": "stickers-kairos-messi.webp", "title": "Stickers de Messi · Kairós", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Stickers de 5x5 cm troquelados con Messi ilustrado y el Instagram de Kairós, para su feria."},
-  {"file": "stickers-kairos-messi-marco.webp", "title": "Messi con marco fileteado · Kairós", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Sticker personalizado de 5x5 cm con Messi y la camiseta argentina en un marco fileteado, con el Instagram de la marca."},
-  {"file": "stickers-kairos-qr.webp", "title": "100 stickers con QR · Kairós", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Tanda de 100 stickers de 5x5 cm con el QR del Instagram de Kairós y versiones personalizadas con Messi."},
-  {"file": "stickers-cumple-cami-1.webp", "title": "Stickers para el cumple de Cami", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Pedido para un cumpleaños: stickers de 3x3 y 5x5 cm con todo lo que le gusta a la cumpleañera, troquelados uno por uno."},
-  {"file": "stickers-cumple-cami-2.webp", "title": "Pack de stickers · cumple de Cami", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Más de la mezcla del cumple: Coca-Cola Girl, Las Chicas Superpoderosas, frases, escudos de fútbol y QR."},
-  {"file": "stickers-mia-gatitos.webp", "title": "Stickers de gatitos y frases · Mia", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Stickers de 3x3 cm en negro con gatitos, perritos y frases. La imagen original llegó pixelada y la mejoramos antes de imprimir."},
-  {"file": "stickers-feliz-navidad-sg-jabones.webp", "title": "Stickers de Feliz Navidad · SG Jabones Artesanales", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Stickers redondos de 3x3 y 4x4 cm con el saludo de Navidad y Año Nuevo, para los jabones de fin de año."},
-  {"file": "produccion-stickers-emprendedores.webp", "title": "Stickers para emprendedores · varias entregas", "category": "produccion", "badge": "Producción", "group": "produccion", "groupTitle": "Producción para clientes", "desc": "Packs de stickers troquelados en bolsas holográficas para Magnolia, Nino Bakes, Mateamos y Maryt@ Wow."},
-  {"file": "pack-emprendedor-nino-bakes.webp", "title": "Pack emprendedor · Nino Bakes", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Tarjeta de presentación y sticker redondo con la identidad de la pastelería Nino Bakes."},
-  {"file": "produccion-la-chipaseria-etiquetas.webp", "title": "Producción para La Chipaseria", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Etiquetas en vinilo con tinta UV para cada sabor de chipá, con el personaje de la marca."},
-  {"file": "stickers-la-chipaseria.webp", "title": "Stickers para La Chipaseria", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Stickers en vinilo con tinta UV: personaje troquelado y QR de Instagram de la marca."},
-  {"file": "stickers-qr-aurelia.webp", "title": "Stickers con QR y logo · Aurelia", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Stickers con el QR de la web de Aurelia en crema y dorado, y stickers redondos con el logo de la marca."},
-  {"file": "pack-aurelia-bolsa.webp", "title": "Pack para Aurelia", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Pedido listo para entregar: stickers con QR, sticker redondo con el logo y tarjetas de agradecimiento, en bolsa holográfica."},
-  {"file": "stickers-qr-nino-bakes.webp", "title": "Stickers con QR y logo · Nino Bakes", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Stickers cuadrados con el QR del Instagram de la pastelería y stickers redondos con el logo de Nino Bakes."},
-  {"file": "pack-nino-bakes-bolsa.webp", "title": "Pack para Nino Bakes", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Pedido listo para entregar: stickers redondos con el logo y stickers con QR, en bolsa holográfica."},
-  {"file": "etiquetas-la-chipaseria-bolsa.webp", "title": "Etiquetas listas · La Chipaseria", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Tanda de etiquetas troqueladas con el personaje de La Chipaseria, embolsadas y listas para entregar."},
-  {"file": "la-chipaseria-bolsa-tradicional.webp", "title": "Etiqueta en bolsa · La Chipaseria (Tradicional)", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Etiqueta de vinilo con tinta UV ya aplicada en la bolsa de chipá Tradicional, con el personaje de la marca."},
-  {"file": "la-chipaseria-bolsa-salame.webp", "title": "Etiqueta en bolsa · La Chipaseria (Salame)", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Etiqueta de vinilo con tinta UV en la bolsa de chipá de Salame: cada sabor lleva su nombre arriba del personaje."},
-  {"file": "la-chipaseria-bolsa-roquefort.webp", "title": "Etiqueta en bolsa · La Chipaseria (Roquefort)", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Etiqueta de vinilo con tinta UV en la bolsa de chipá de Roquefort, lista para la venta en el local."},
-  {"file": "produccion-francis-pastas-etiquetas.webp", "title": "Producción para Francis Pastas Caseras", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Etiquetas autoadhesivas con modo de cocción e ingredientes para los sorrentinos del cliente."},
-  {"file": "francis-pastas-producto-terminado.webp", "title": "Francis Pastas · producto terminado", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Etiqueta aplicada en la bolsa de sorrentinos, lista para la venta."},
-  {"file": "stickers-qr-magnolia.webp", "title": "Stickers QR · Magnolia Nails", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Stickers en vinilo con tinta UV con el QR de Instagram de Magnolia Nails Rosario."},
-  {"file": "stickers-mateamos.webp", "title": "Stickers personalizados · Mateamos", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Distintos formatos de stickers en vinilo con tinta UV para Mateamos, productos materos."},
-  {"file": "stickers-ng-sport-nutrition.webp", "title": "Producción para NG Sport Nutrition", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Tanda de stickers de vinilo con tinta UV con el personaje ilustrado de la marca."},
-  {"file": "stickers-moss.webp", "title": "Producción para Moss", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Stickers rectangulares de vinilo con tinta UV para la marca Moss Old Money Essentials."},
-  {"file": "stickers-eclipse-blancos.webp", "title": "Producción para Eclipse · versión clara", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Stickers redondos de 5x5 cm en vinilo blanco con tinta UV, con el logo de Eclipse."},
-  {"file": "stickers-eclipse-negros.webp", "title": "Producción para Eclipse · versión oscura", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Stickers redondos troquelados de 5x5 cm con el logo de Eclipse sobre fondo negro."},
-  {"file": "stickers-pelota-al-pie.webp", "title": "Producción para Pelota al Pie", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Stickers redondos de 5x5 cm con el logo de Pelota al Pie en negro y verde flúor."},
-  {"file": "stickers-fuerza-base-integral.webp", "title": "Stickers para gimnasio · Fuerza Base Integral", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Stickers troquelados con los diseños del gym: el esqueleto haciendo peso muerto, “Mi terapia” y el logo de la marca."},
-  {"file": "stickers-vittorio-the-club.webp", "title": "Stickers con escudo · Vittorio The Club", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Troquelados con la forma del escudo de laureles y el Instagram de la marca, en azul marino y crema."},
-  {"file": "stickers-kairos.webp", "title": "Stickers negro y dorado · Kairós", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Stickers redondos en negro y dorado con el logo de Kairós, para el emprendimiento."},
-  {"file": "stickers-futbolistas-menos-serios.webp", "title": "Stickers del logo · Futbolistas Menos Serios", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "El escudo del canal, con la pelota y el mate, en stickers troquelados. Un cliente que vuelve siempre."},
-  {"file": "stickers-bike-miga.webp", "title": "Stickers redondos · Bike Miga", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Stickers circulares con el logo y el Instagram de la marca, para repartir en sus eventos."},
-  {"file": "stickers-osito-sg-jabones.webp", "title": "Stickers osito · SG Jabones Artesanales", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Stickers redondos con un osito de peluche en acuarela, para los jabones artesanales de SG."},
-  {"file": "stickers-pesebre-sg-jabones.webp", "title": "Stickers de Navidad · SG Jabones Artesanales", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Stickers con borde de estampilla y escenas del pesebre, para la línea navideña de jabones."},
-  {"file": "stickers-casamiento-sg-jabones.webp", "title": "Souvenirs de casamiento · SG Jabones Artesanales", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Stickers con las manos de los novios y los anillos, para los jabones de souvenir de la boda."},
-  {"file": "stickers-pack-90s-cumple.webp", "title": "Pack de stickers de los 90 · cumpleaños", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Pack para un cumple temático con los dibujitos de los 90: Hey Arnold, Scooby-Doo, los Teletubbies, Coraje y muchos más, troquelados uno por uno."},
-  {"file": "tags-nueva-era-coleccion.webp", "title": "Tags de tarot · Nueva Era Accesorios", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Colección de tags con cartas de tarot y frases para los accesorios de Nueva Era, cada diseño con el WhatsApp e Instagram de la marca."},
-  {"file": "tags-nueva-era-mesa.webp", "title": "Nueva Era Accesorios · tags recién cortados", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Pilas de tags de la Reina de Bastos y La Emperatriz, recién salidos del corte."},
-  {"file": "tags-nueva-era-intuicion.webp", "title": "Nueva Era Accesorios · Las de la intuición", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Tag ilustrado \"Las de la intuición\" junto a La Sacerdotisa y La Emperatriz."},
-  {"file": "tags-nueva-era-emperatriz.webp", "title": "Nueva Era Accesorios · ¿Quién es la Emperatriz?", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Tag estilo scrapbook que explica el significado de La Emperatriz, con su carta ilustrada."},
-  {"file": "tags-nueva-era-the-empress.webp", "title": "Nueva Era Accesorios · The Empress", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Tag rosa con flores, la carta The Empress y la frase \"Date lo que mereces y la vida hará el resto\"."},
-  {"file": "tags-nueva-era-diez-de-oros.webp", "title": "Nueva Era Accesorios · Diez de Oros", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Tag del Diez de Oros con frase de abundancia, sobre la plancha impresa antes del corte."},
-  {"file": "tags-nueva-era-detalle-frase.webp", "title": "Nueva Era Accesorios · detalle de impresión", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Primer plano de la tipografía y las flores del tag The Empress."},
-  {"file": "tags-nueva-era-detalle-oros.webp", "title": "Nueva Era Accesorios · detalle Diez de Oros", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Detalle de la ilustración y la frase del tag Diez de Oros."},
-  {"file": "tags-aromattika-kraft.webp", "title": "Tags kraft · Aromattika", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Tags redondos en cartulina kraft para las bolsitas de velas artesanales de Aromattika."},
-  {"file": "pack-emprendedor-olibeer.webp", "title": "Pack emprendedor · Olibeer", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Tarjetas de presentación en papel fotográfico y stickers en vinilo con tinta UV para el bar cervecero Olibeer."},
-  {"file": "stickers-brokers.webp", "title": "Producción para Brokers Rosario", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Producción mensual de stickers variados para tienda comercial de Rosario. Cliente recurrente con pedidos de 1500 unidades por mes."},
-  {"file": "produccion-maja-remeras.webp", "title": "Producción para Maja Remeras", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Stickers con motivos de obras de arte clásicas para acompañar la línea de remeras del cliente."},
-  {"file": "produccion-ok-tienda.webp", "title": "Producción para OK Tienda Online", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Stickers redondos y rectangulares con identidad de marca para tienda de skate online."},
-  {"file": "produccion-la-domino.webp", "title": "Producción para La Dominó · FAPyD UNR", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Stickers, tarjetas y material gráfico para revista universitaria de la facultad de arquitectura de Rosario."},
-  {"file": "produccion-parallel.webp", "title": "Producción para Parallel Rosario", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Lote de stickers redondos y rectangulares con identidad gráfica fluida para el cliente."},
-  {"file": "produccion-ferbar.webp", "title": "Producción aniversario · FERBAR Auxilio Mecánico", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Combo aniversario para cliente: stickers con logo + tarjetas + lapiceras personalizadas."},
-  {"file": "produccion-fernandez.webp", "title": "Producción para Fernandez Distribuidora", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Stickers redondos con logo del cliente, embolsados individualmente para distribución."},
-  {"file": "produccion-pibes-t.webp", "title": "Producción para Los Pibes de la T", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Stickers rectangulares con tipografía bold en azul y amarillo para identificar al grupo."},
-  {"file": "produccion-catrpb.webp", "title": "Producción para CATRPB", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Stickers de identificación institucional en lote para club o asociación."},
-  {"file": "produccion-digital-space.webp", "title": "Producción para Digital Space", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Stickers troquelados con logo y cohete para empresa de tecnología."},
-  {"file": "produccion-the-quint.webp", "title": "Producción para The Quint", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Stickers redondos minimalistas en blanco y negro con logo de marca."},
-  {"file": "produccion-gym-frases.webp", "title": "Producción para gimnasio · frases motivacionales", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Stickers troquelados con logo de león y frases motivacionales para distribuir entre los socios del gimnasio."},
-  {"file": "produccion-fuerza-integral.webp", "title": "Producción para Fuerza Integral", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Pack de stickers en distintos formatos (logo, isotipo y wordmark) para identidad visual de la marca."},
-  {"file": "produccion-amanda-stand.webp", "title": "Producción propia · packs para feria", "category": "produccion", "badge": "Producción", "group": "produccion", "desc": "Packs de stickers variados embolsados con QR de Instagram, listos para vender en stand o feria."},
-
-  {"file": "sticker-nino-bakes-botella.webp", "title": "Sticker en botella · Nino Bakes", "category": "stickers", "badge": "Stickers", "group": "stickers", "groupTitle": "Stickers aplicados", "desc": "Sticker de vinilo con tinta UV y el logo de Nino Bakes, aplicado en una botella térmica."},
-  {"file": "stickers-dtf-termo.webp", "title": "Stickers DTF · termo", "category": "stickers", "badge": "Stickers", "group": "stickers", "desc": "Stickers DTF aplicados en un termo, con diseños de fútbol, Newell's, Colapinto y Bad Bunny."},
-  {"file": "sticker-dtf-funda-messi.webp", "title": "Sticker DTF en funda · Messi", "category": "stickers", "badge": "Stickers", "group": "stickers", "desc": "Sticker DTF aplicado en una funda de celular, con Messi de Newell's y de la Selección."},
-  {"file": "sticker-futbol-salon.webp", "title": "Sticker · escudo Fútbol de Salón", "category": "stickers", "badge": "Stickers", "group": "stickers", "desc": "Sticker grande con diseño de escudo deportivo en rojo y negro."},
-  {"file": "stickers-notebook-viajeros.webp", "title": "Stickers viajeros en notebook", "category": "stickers", "badge": "Stickers", "group": "stickers", "desc": "Stickers de Argentina, ola y mano shaka aplicados en notebook personal de cliente."},
-  {"file": "sticker-casco.webp", "title": "Sticker en casco · personaje urbano", "category": "stickers", "badge": "Stickers", "group": "stickers", "desc": "Sticker resistente aplicado en casco de moto, con personaje ilustrado."},
-  {"file": "sticker-londres-roma.webp", "title": "Stickers viajeros · Londres y Roma", "category": "stickers", "badge": "Stickers", "group": "stickers", "desc": "Stickers temáticos de ciudades aplicados en celular de cliente que viajaba."},
-  {"file": "termo-stickers-coleccion.webp", "title": "Termo personalizado · colección de stickers", "category": "stickers", "badge": "Stickers", "group": "stickers", "desc": "Múltiples stickers aplicados sobre termo de acero, mostrando la versatilidad de la impresión y resistencia."},
-  {"file": "stickers-barber-point.webp", "title": "Stickers vintage para barbería", "category": "stickers", "badge": "Stickers", "group": "stickers", "desc": "Stickers con estética retro de comics y series para decoración interna del local Barber Point."},
-  {"file": "sticker-bicicleta.webp", "title": "Sticker en bicicleta", "category": "stickers", "badge": "Stickers", "group": "stickers", "desc": "Sticker resistente aplicado sobre cuadro de bicicleta, con buen rendimiento al uso intensivo."},
-  {"file": "stickers-polaroid-arte.webp", "title": "Stickers polaroid de obras de arte", "category": "stickers", "badge": "Stickers", "group": "stickers", "desc": "Set de stickers con formato polaroid de pinturas clásicas (Botticelli, Monet) y la frase 'Art is therapy'."},
-  {"file": "sticker-van-gogh.webp", "title": "Sticker · arte clásico con humor", "category": "stickers", "badge": "Stickers", "group": "stickers", "desc": "Sticker con autorretrato de Van Gogh con anteojos, junto a versiones de La noche estrellada y Los girasoles."},
-  {"file": "botella-stickers-surf.webp", "title": "Stickers en botella · playa y surf", "category": "stickers", "badge": "Stickers", "group": "stickers", "desc": "Stickers con temática playera (Good Vibes, tortuga, ola, margarita) aplicados sobre botella térmica negra."},
-  {"file": "notebook-stickers-coleccion.webp", "title": "Notebook personalizada · colección variada", "category": "stickers", "badge": "Stickers", "group": "stickers", "desc": "Notebook decorada con muchos stickers de distintas temáticas mostrando la variedad y resistencia del producto."},
-  {"file": "termo-simpsons.webp", "title": "Stickers en termo · familia clásica", "category": "stickers", "badge": "Stickers", "group": "stickers", "desc": "Stickers de personajes de serie animada clásica aplicados verticalmente sobre termo de acero."},
-  {"file": "sticker-argentina-monumento.webp", "title": "Sticker · Argentina (mapa con bandera)", "category": "stickers", "badge": "Stickers", "group": "stickers", "desc": "Sticker del mapa de Argentina con la bandera y el sol, fotografiado frente al Monumento a la Bandera en Rosario."},
-  {"file": "sticker-girl-power.webp", "title": "Sticker · Girl Power", "category": "stickers", "badge": "Stickers", "group": "stickers", "desc": "Sticker con tipografía retro setentera entre otros stickers de la colección."},
-  {"file": "sticker-ojo-suerte.webp", "title": "Sticker · ojo de la suerte", "category": "stickers", "badge": "Stickers", "group": "stickers", "desc": "Sticker circular tipo amuleto con la frase 'No bad vibes', fotografiado en paisaje de montaña."},
-  {"file": "termo-purmamarca.webp", "title": "Stickers viajeros · termo en Purmamarca", "category": "stickers", "badge": "Stickers", "group": "stickers", "desc": "Termo cubierto de stickers de paisajes y aventura, fotografiado en el cartel turístico de Purmamarca."},
-  {"file": "stickers-freud.webp", "title": "Stickers · psicología con humor", "category": "stickers", "badge": "Stickers", "group": "stickers", "desc": "Set de stickers con ilustraciones de Freud y viñetas humorísticas sobre psicología."},
-  {"file": "sticker-rio-janeiro.webp", "title": "Sticker viajero · Río de Janeiro", "category": "stickers", "badge": "Stickers", "group": "stickers", "desc": "Sticker temático de Brasil aplicado en celular, fotografiado en la Escalera Selarón."},
-  {"file": "sticker-combi-surf.webp", "title": "Sticker · combi surfera", "category": "stickers", "badge": "Stickers", "group": "stickers", "desc": "Sticker ilustrado con combi VW, tabla de surf y palmera, perfecto para temáticas viajeras y de aventura."},
-  {"file": "sticker-maneki-neko.webp", "title": "Sticker · gato de la fortuna", "category": "stickers", "badge": "Stickers", "group": "stickers", "desc": "Sticker con estilo de estampilla antigua, motivo Maneki-Neko (gato japonés que da suerte y fortuna)."},
-  {"file": "funda-numero-10.webp", "title": "Funda de celular personalizada", "category": "stickers", "badge": "Stickers", "group": "stickers", "desc": "Funda transparente con número y diseño personalizado a pedido del cliente."},
-  {"file": "etiquetas-especias.webp", "title": "Stickers para frascos de especias", "category": "stickers", "badge": "Stickers", "group": "stickers", "desc": "Stickers con tipografía elegante aplicados en frasquitos de especias y conservas caseras."},
-  {"file": "etiquetas-especias-negras.webp", "title": "Etiquetas para frascos de especias · negras", "category": "stickers", "badge": "Stickers", "group": "stickers", "desc": "Etiquetas redondas de vinilo en negro con letra script blanca (pimentón, chía, ajo, mix de semillas) para pegar en los frascos de especias."},
-  {"file": "stickers-cdf-the-club-logo.webp", "title": "Stickers · CDF The Club", "category": "stickers", "badge": "Stickers", "group": "stickers", "desc": "Sticker de vinilo con el logo del Centro de Desarrollo de la Fuerza, el mismo cliente de las tarjetas, fotografiado en el gimnasio."},
-  {"file": "stickers-cdf-the-club-frase.webp", "title": "Stickers · CDF frases", "category": "stickers", "badge": "Stickers", "group": "stickers", "desc": "Stickers de vinilo con frases del gimnasio: \"La disciplina tarde o temprano vence al talento\" y \"Nuestro lugar en el mundo\"."},
-  {"file": "sticker-good-vibes-only.webp", "title": "Sticker · Good Vibes Only", "category": "stickers", "badge": "Stickers", "group": "stickers", "desc": "Sticker de vinilo con tinta UV en forma de cartel naranja con la mano shaka, fotografiado en la playa."},
-  {"file": "sticker-keep-the-sea.webp", "title": "Sticker · Keep the sea plastic free", "category": "stickers", "badge": "Stickers", "group": "stickers", "desc": "Sticker redondo de vinilo con tinta UV con una tortuga marina y la frase Keep the sea plastic free."},
-  {"file": "sticker-tortuga-plastic-free.webp", "title": "Sticker · tortuga plastic free", "category": "stickers", "badge": "Stickers", "group": "stickers", "desc": "Sticker de vinilo con tinta UV con forma de tortuga y letras a mano, troquelado al contorno."},
-  {"file": "sticker-shaka-surf.webp", "title": "Sticker · shaka surf", "category": "stickers", "badge": "Stickers", "group": "stickers", "desc": "Sticker de vinilo con tinta UV de la mano shaka con tabla de surf y palmera, fotografiado frente al mar."},
-  {"file": "sticker-flor-hibisco.webp", "title": "Sticker · flor de hibisco", "category": "stickers", "badge": "Stickers", "group": "stickers", "desc": "Sticker de vinilo con tinta UV de una flor de hibisco en acuarela, troquelado al contorno."},
-  {"file": "stickers-budas.webp", "title": "Stickers · budas de colores", "category": "stickers", "badge": "Stickers", "group": "stickers", "desc": "Serie de cuatro stickers de vinilo con tinta UV de budas en distintos colores, fotografiados en la arena."},
-  {"file": "sticker-burns-sirena.webp", "title": "Sticker · Sr. Burns sirena", "category": "stickers", "badge": "Stickers", "group": "stickers", "desc": "Sticker de vinilo con tinta UV del personaje de serie animada en versión sirena, clavado en la arena."},
-  {"file": "termo-stickers-pileta.webp", "title": "Stickers en botella · colección gamer y viajes", "category": "stickers", "badge": "Stickers", "group": "stickers", "desc": "Botella térmica negra cubierta de stickers de vinilo con tinta UV (Mario, pasaporte, maneki neko, corona), fotografiada en la pileta."},
-  {"file": "termo-no-bad-vibes.webp", "title": "Stickers en termo · No Bad Vibes", "category": "stickers", "badge": "Stickers", "group": "stickers", "desc": "Termo de acero con stickers de vinilo con tinta UV: ola, carita sonriente, No Bad Vibes y Smile."},
-  {"file": "termo-charly-spinetta.webp", "title": "Stickers en termo · Charly García y Spinetta", "category": "stickers", "badge": "Stickers", "group": "stickers", "desc": "Termo cubierto de stickers de vinilo con tinta UV, con foco en Charly García y Spinetta entre diseños de dibujos animados y paisajes."},
-
-  {"file": "etiqueta-vino-padrino-frente.webp", "title": "Etiqueta de vino · ¿Querés ser mi padrino?", "category": "personalizados", "badge": "Personalizados", "group": "personalizados", "groupTitle": "Productos personalizados", "desc": "Etiqueta personalizada de vino con foto de la bebé para pedirle al padrino que acepte."},
-  {"file": "etiqueta-vino-padrino-dorso.webp", "title": "Etiqueta de vino · contraetiqueta padrino", "category": "personalizados", "badge": "Personalizados", "group": "personalizados", "desc": "Contraetiqueta con \"letra chica\" y casillas SÍ/NO para que el padrino firme su respuesta."},
-  {"file": "etiqueta-vino-personalizada.webp", "title": "Etiqueta de vino personalizada", "category": "personalizados", "badge": "Personalizados", "group": "personalizados", "desc": "Etiqueta de vino diseñada a medida, con una ilustración familiar hecha a partir de una foto real."},
-  {"file": "sticker-mascota-celu.webp", "title": "Sticker mascota personalizada", "category": "personalizados", "badge": "Personalizados", "group": "personalizados", "desc": "Sticker con la foto de la mascota del cliente, recortado a medida y aplicado en el celular."},
-  {"file": "iman-hola-loterias.webp", "title": "Imán calendario · Hola Loterías", "category": "personalizados", "badge": "Personalizados", "group": "personalizados", "groupTitle": "Productos personalizados", "desc": "Calendario imán anual personalizado para regalar a clientes de un local comercial. Ideal para fidelización."},
-  {"file": "encendedor-musica.webp", "title": "Encendedor personalizado · música clásica", "category": "personalizados", "badge": "Personalizados", "group": "personalizados", "desc": "Encendedor con diseño personalizado a pedido del cliente. Pieza única hecha a partir de una imagen elegida."},
-  {"file": "funda-monet-mano.webp", "title": "Funda de celular · arte clásico", "category": "personalizados", "badge": "Personalizados", "group": "personalizados", "desc": "Funda con diseño de obra de arte clásica impreso, opción decorativa para regalo."},
-  {"file": "jarra-club-personalizada.webp", "title": "Jarra personalizada · Club Deportivo Río Negro", "category": "personalizados", "badge": "Personalizados", "group": "personalizados", "desc": "Jarra de vidrio con vinilo del escudo del club deportivo aplicado, ideal para regalo institucional."},
-  {"file": "vaso-club-personalizado.webp", "title": "Vaso personalizado · OCRMS", "category": "personalizados", "badge": "Personalizados", "group": "personalizados", "desc": "Vaso metálico con escudo institucional y leyenda conmemorativa para evento de afiliación."},
-  {"file": "vaso-frase-bobo.webp", "title": "Vaso personalizado · frase", "category": "personalizados", "badge": "Personalizados", "group": "personalizados", "desc": "Vaso metálico con sticker de frase popular, ideal para regalo divertido."},
-  {"file": "etiquetas-juana.webp", "title": "Etiquetas escolares personalizadas", "category": "personalizados", "badge": "Personalizados", "group": "personalizados", "desc": "Set de etiquetas escolares con nombre y curso, en distintos diseños y tamaños para libros, carpetas y útiles."},
-  {"file": "tatuajes-cumple-cami-1.webp", "title": "Tatuajes temporales · cumple de Cami", "category": "personalizados", "badge": "Personalizados", "group": "personalizados", "desc": "Tatuajes temporales personalizados para un cumpleaños: el nombre de la cumpleañera, Gilda, Los Bozios y todo lo que le gusta."},
-  {"file": "tatuajes-cumple-cami-2.webp", "title": "I ♥ Camila en tatuaje temporal", "category": "personalizados", "badge": "Personalizados", "group": "personalizados", "desc": "Cada invitado se lleva tatuajes con los diseños de la fiesta. Se colocan con un poco de agua."},
-  {"file": "tatuajes-cumple-cami-3.webp", "title": "Tatuajes en bolsita · cumple de Cami", "category": "personalizados", "badge": "Personalizados", "group": "personalizados", "desc": "Los tatuajes van en bolsitas, junto con los stickers del cumple, listos para repartir."},
-
-  {"file": "party-box-sara-moana.webp", "title": "Party box · Sara 5 años", "category": "candy-bar", "badge": "Candy bar", "group": "candy-bar", "groupTitle": "Candy bar y party box", "desc": "Caja con visor lista para decorar el cumpleaños, con temática de Moana bebé y el nombre de la cumpleañera."},
-  {"file": "banderines-moana.webp", "title": "Banderines · temática Moana", "category": "candy-bar", "badge": "Candy bar", "group": "candy-bar", "desc": "Banderines en guirnalda con cordón de sisal, fondo estampado y personaje troquelado de Pua."},
-  {"file": "planchitas-precorte-moana.webp", "title": "Planchitas de stickers con precorte · Moana", "category": "candy-bar", "badge": "Candy bar", "group": "candy-bar", "desc": "Planchitas de stickers con precorte y personajes de Moana, atadas con sisal, como souvenir del cumple."},
-  {"file": "souvenirs-planchas-animalitos.webp", "title": "Souvenirs · Sara cumple 7", "category": "candy-bar", "badge": "Candy bar", "group": "candy-bar", "desc": "Planchas de stickers en vinilo con precorte, con animalitos del bosque en acuarela."},
-  {"file": "bolsas-sorpresitas-personalizadas.webp", "title": "Bolsas sorpresitas personalizadas", "category": "candy-bar", "badge": "Candy bar", "group": "candy-bar", "desc": "Bolsas kraft para sorpresitas, cada una con un sticker troquelado distinto de animalito en acuarela."},
-  {"file": "party-box-lupe.webp", "title": "Party box · Lupe", "category": "candy-bar", "badge": "Candy bar", "group": "candy-bar", "desc": "Party box temática de la gata Marie con bolsas, sorbetes, libro para colorear, memotest y banderines personalizados."},
-  {"file": "souvenirs-lupe.webp", "title": "Souvenirs · Lupe", "category": "candy-bar", "badge": "Candy bar", "group": "candy-bar", "desc": "Libro para colorear y memotest personalizados como souvenir de cumpleaños."},
-  {"file": "plancha-precorte-margarita.webp", "title": "Plancha precortada · Margarita 4 años", "category": "candy-bar", "badge": "Candy bar", "group": "candy-bar", "desc": "Plancha de stickers personalizada con temática de hadas, lista para entregar como souvenir."},
-  {"file": "vaso-cumple-mis-5-anos.webp", "title": "Vaso personalizado · Mis 5 años", "category": "candy-bar", "badge": "Candy bar", "group": "candy-bar", "desc": "Vaso con sorbete personalizado con el nombre del cumpleañero, ideal como souvenir."},
-  {"file": "vaso-bob-esponja.webp", "title": "Vaso personalizado · Bob Esponja", "category": "candy-bar", "badge": "Candy bar", "group": "candy-bar", "desc": "Vaso con sorbete decorado con la cara de Bob Esponja en DTF."},
-  {"file": "stickers-dtf-bob-esponja.webp", "title": "Stickers DTF · Bob Esponja", "category": "candy-bar", "badge": "Candy bar", "group": "candy-bar", "desc": "Stickers DTF de Bob Esponja para souvenirs de cumpleaños."},
-  {"file": "candy-bar-unicornio.webp", "title": "Candy bar · cumpleaños unicornio", "category": "candy-bar", "badge": "Candy bar", "group": "candy-bar", "desc": "Decoración completa de cumpleaños infantil con temática unicornio: globos, banderines, mesa dulce y cartelería personalizada."},
-  {"file": "decoracion-milo.webp", "title": "Bienvenida · Milo", "category": "candy-bar", "badge": "Candy bar", "group": "candy-bar", "desc": "Decoración para festejo de bebé recién nacido: banderines de letras, body decorativo, marco personalizado y arco de globos."},
-  {"file": "candy-bar-martina.webp", "title": "Candy bar · 15 años de Martina", "category": "candy-bar", "badge": "Candy bar", "group": "candy-bar", "desc": "Kit de decoración para cumpleaños de quince: invitaciones, cajitas, tarjetas y banderines personalizados con el nombre."},
-  {"file": "stickers-cumple-franchu.webp", "title": "Stickers de cumpleaños · Franchu", "category": "candy-bar", "badge": "Candy bar", "group": "candy-bar", "desc": "Planchas de stickers personalizados con la temática del cumpleañero, para repartir entre los invitados."},
-  {"file": "stickers-cumple-tomas.webp", "title": "Stickers de cumpleaños · Tomás 5 años", "category": "candy-bar", "badge": "Candy bar", "group": "candy-bar", "desc": "Planchas de stickers con personajes infantiles para cumpleaños temático, listas para repartir."},
-  {"file": "stickers-cumple-gino.webp", "title": "Stickers de cumpleaños · Gino", "category": "candy-bar", "badge": "Candy bar", "group": "candy-bar", "desc": "Planchas de stickers con temática deportiva del cumpleañero, listas para repartir entre los invitados."},
-  {"file": "planchas-stickers-amanda.webp", "title": "Planchas de stickers · línea selección", "category": "candy-bar", "badge": "Candy bar", "group": "candy-bar", "desc": "Planchas de stickers con motivos de la selección argentina, listas para venta al detalle o en packs."},
-
-  {"file": "cuadro-r2d2.webp", "title": "Cuadro personalizado · ciencia ficción", "category": "cuadros", "badge": "Cuadros", "group": "cuadros", "groupTitle": "Cuadros personalizados", "desc": "Cuadro impreso en lienzo con la imagen elegida por el cliente. Tamaño y acabado a medida."},
-  {"file": "cuadro-tenis.webp", "title": "Cuadro personalizado · deporte", "category": "cuadros", "badge": "Cuadros", "group": "cuadros", "desc": "Cuadro en lienzo con foto del ídolo del cliente. Ideal para regalo o decoración de espacios temáticos."},
-  {"file": "cuadro-mascota.webp", "title": "Cuadro personalizado · mascotas", "category": "cuadros", "badge": "Cuadros", "group": "cuadros", "desc": "Cuadro impreso con la foto de la mascota del cliente. Un regalo emotivo y único."},
-  {"file": "cuadro-cine.webp", "title": "Cuadros decorativos · cine y vintage", "category": "cuadros", "badge": "Cuadros", "group": "cuadros", "desc": "Cuadros temáticos para decoración de ambientes con estética vintage, impresos en lienzo de calidad."},
-  {"file": "cuadro-frase.webp", "title": "Cuadro decorativo · frase", "category": "cuadros", "badge": "Cuadros", "group": "cuadros", "desc": "Cuadro con frase tipográfica decorativa, ideal para regalar o decorar espacios."},
-
-  {"file": "tarjetas-cdf.webp", "title": "Tarjetas de presentación · CDF", "category": "tarjeteria", "badge": "Tarjetería", "group": "tarjeteria", "groupTitle": "Tarjetería personalizada", "desc": "Tarjetas de presentación para el Centro de Desarrollo de la Fuerza, con frente de logo y dorso con servicios."},
-  {"file": "tarjetas-cdf-taller.webp", "title": "Tarjetas CDF · en el taller", "category": "tarjeteria", "badge": "Tarjetería", "group": "tarjeteria", "desc": "Tarjetas recién cortadas sobre la mesa de trabajo, con la redondeadora de puntas al lado."},
-  {"file": "tarjetas-kairos.webp", "title": "Tarjetas de presentación · Kairós", "category": "tarjeteria", "badge": "Tarjetería", "group": "tarjeteria", "desc": "Tarjetas en fondo negro con detalles dorados para Kairós, indumentaria de fútbol."},
-  {"file": "tarjetas-artemisa.webp", "title": "Tarjetas de presentación · Artemisa", "category": "tarjeteria", "badge": "Tarjetería", "group": "tarjeteria", "desc": "Tarjetas para Artemisa, multiespacio de bienestar integral, con ilustración botánica."},
-  {"file": "tarjetas-respira.webp", "title": "Tarjetas de presentación · Respira", "category": "tarjeteria", "badge": "Tarjetería", "group": "tarjeteria", "desc": "Tarjetas con puntas redondeadas en papel fotográfico de 200 g para Respira Artesanales y Talleres."},
-  {"file": "tarjetas-dulce-miel.webp", "title": "Tarjetas de presentación · Dulce Miel", "category": "tarjeteria", "badge": "Tarjetería", "group": "tarjeteria", "desc": "Tarjetas personalizadas en papel fotográfico de 200 g para Dulce Miel, emprendimiento de cuidado de bebés."},
-  {"file": "tarjetas-olibeer.webp", "title": "Tarjetas de presentación · Olibeer", "category": "tarjeteria", "badge": "Tarjetería", "group": "tarjeteria", "desc": "Tarjetas con puntas redondeadas en papel fotográfico de 200 g para el bar cervecero Olibeer."},
-  {"file": "tarjetas-comunion.webp", "title": "Tarjetas de Primera Comunión", "category": "tarjeteria", "badge": "Tarjetería", "group": "tarjeteria", "desc": "Tarjetas de invitación con diseño personalizado para Primera Comunión. Incluye nombre, fecha y lugar del evento."},
-  {"file": "tarjetas-barber-point.webp", "title": "Tarjetas de presentación · Barber Point", "category": "tarjeteria", "badge": "Tarjetería", "group": "tarjeteria", "desc": "Tarjetas de presentación con diseño minimalista en negro para una barbería. Impresión de calidad para un acabado profesional."},
-  {"file": "tarjetas-chic.webp", "title": "Tarjetas + gift card · Chic Indumentaria", "category": "tarjeteria", "badge": "Tarjetería", "group": "tarjeteria", "desc": "Doble pieza para una tienda de ropa: tarjeta de presentación con datos de contacto y gift card para regalar a clientes."},
-  {"file": "tarjetas-vintage.webp", "title": "Tarjetas · diseño vintage", "category": "tarjeteria", "badge": "Tarjetería", "group": "tarjeteria", "desc": "Tarjetas con diseño tipográfico estilo vintage para tienda de ropa importada."},
-  {"file": "tarjetas-estudio-juridico.webp", "title": "Tarjetas · Estudio Jurídico Galván & Cabrera", "category": "tarjeteria", "badge": "Tarjetería", "group": "tarjeteria", "desc": "Tarjetas de presentación con diseño profesional sobrio para estudio jurídico de Rosario."},
-
-  {"file": "vinilo-ventana.webp", "title": "Vinilo esmerilado decorativo", "category": "vinilos", "badge": "Vinilos", "group": "vinilos", "groupTitle": "Vinilos decorativos", "desc": "Diseño geométrico aplicado en vinilo esmerilado sobre ventana. Aporta privacidad sin perder luz natural."},
-  {"file": "vinilo-margot-joyas.webp", "title": "Vinilo esmerilado · Margot Joyas", "category": "vinilos", "badge": "Vinilos", "group": "vinilos", "desc": "Planificación, diseño y colocación de vinilo esmerilado completo para local comercial. Servicio integral con instalación incluida."},
-  {"file": "vinilo-club-csdrn.webp", "title": "Vinilo institucional · Club deportivo", "category": "vinilos", "badge": "Vinilos", "group": "vinilos", "desc": "Vinilo aplicado en ventanal de sede de club deportivo conmemorando aniversario institucional."},
-  {"file": "vinilo-remax-colonial-partners.webp", "title": "Cartel de partners · Remax Colonial", "category": "vinilos", "badge": "Vinilos", "group": "vinilos", "desc": "Diseño y aplicación de logos en vinilo DTF sobre vidrio para el cartel \"Our Partners\" de la oficina. Cada logo de 10x15 cm aprox., a color y en negro."},
-  {"file": "vinilo-remax-colonial-partners-angulo.webp", "title": "Logos en vinilo DTF sobre vidrio · Remax Colonial", "category": "vinilos", "badge": "Vinilos", "group": "vinilos", "desc": "Armamos la composición con los logos de los partners y los pegamos uno por uno sobre el vidrio."},
-  {"file": "vinilo-remax-colonial-partners-detalle.webp", "title": "Detalle del vinilo DTF · Remax Colonial", "category": "vinilos", "badge": "Vinilos", "group": "vinilos", "desc": "De cerca: colores firmes y bordes prolijos, ideal para logos con detalle sobre superficies transparentes."},
-
-  {"file": "banner-club-fuerza.webp", "title": "Banner de lona · Club de Fuerza", "category": "banners", "badge": "Banners", "group": "banners", "groupTitle": "Banners y carteles", "desc": "Banner de lona impreso a gran escala para gimnasio. Identificación visible en el espacio principal del local."},
-  {"file": "cartel-graduados.webp", "title": "Cartel para graduados", "category": "banners", "badge": "Cartelería", "group": "banners", "desc": "Cartel temático tipo photo booth para festejo de graduación. Ideal para fotos divertidas con los protagonistas."},
-  {"file": "cartel-inmobiliaria-promar.webp", "title": "Cartel y sticker · Inmobiliaria Promar", "category": "banners", "badge": "Cartelería", "group": "banners", "desc": "Cartel 'VENDE' de lona y sticker 'VENDIDO' de vinilo para identificación de propiedades en venta."},
-
-  {"file": "logo-ignacio-lopez.webp", "title": "Logo · Ignacio López Personal Trainer", "category": "logos", "badge": "Logo", "desc": "Diseño de identidad visual con tipografía bold y silueta de figura deportiva para personal trainer."}
+  {
+    "file": "stickers-kairos-messi.webp",
+    "title": "Stickers de Messi · Kairós",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Stickers de 5x5 cm troquelados con Messi ilustrado y el Instagram de Kairós, para su feria."
+  },
+  {
+    "file": "stickers-kairos-messi-marco.webp",
+    "title": "Messi con marco fileteado · Kairós",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Sticker personalizado de 5x5 cm con Messi y la camiseta argentina en un marco fileteado, con el Instagram de la marca."
+  },
+  {
+    "file": "stickers-kairos-qr.webp",
+    "title": "100 stickers con QR · Kairós",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Tanda de 100 stickers de 5x5 cm con el QR del Instagram de Kairós y versiones personalizadas con Messi."
+  },
+  {
+    "file": "stickers-cumple-cami-1.webp",
+    "title": "Stickers para el cumple de Cami",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Pedido para un cumpleaños: stickers de 3x3 y 5x5 cm con todo lo que le gusta a la cumpleañera, troquelados uno por uno."
+  },
+  {
+    "file": "stickers-cumple-cami-2.webp",
+    "title": "Pack de stickers · cumple de Cami",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Más de la mezcla del cumple: Coca-Cola Girl, Las Chicas Superpoderosas, frases, escudos de fútbol y QR."
+  },
+  {
+    "file": "stickers-mia-gatitos.webp",
+    "title": "Stickers de gatitos y frases · Mia",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Stickers de 3x3 cm en negro con gatitos, perritos y frases. La imagen original llegó pixelada y la mejoramos antes de imprimir."
+  },
+  {
+    "file": "stickers-feliz-navidad-sg-jabones.webp",
+    "title": "Stickers de Feliz Navidad · SG Jabones Artesanales",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Stickers redondos de 3x3 y 4x4 cm con el saludo de Navidad y Año Nuevo, para los jabones de fin de año."
+  },
+  {
+    "file": "produccion-stickers-emprendedores.webp",
+    "title": "Stickers para emprendedores · varias entregas",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "groupTitle": "Producción para clientes",
+    "desc": "Packs de stickers troquelados en bolsas holográficas para Magnolia, Nino Bakes, Mateamos y Maryt@ Wow."
+  },
+  {
+    "file": "pack-emprendedor-nino-bakes.webp",
+    "title": "Pack emprendedor · Nino Bakes",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Tarjeta de presentación y sticker redondo con la identidad de la pastelería Nino Bakes."
+  },
+  {
+    "file": "produccion-la-chipaseria-etiquetas.webp",
+    "title": "Producción para La Chipaseria",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Etiquetas en vinilo con tinta UV para cada sabor de chipá, con el personaje de la marca."
+  },
+  {
+    "file": "stickers-la-chipaseria.webp",
+    "title": "Stickers para La Chipaseria",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Stickers en vinilo con tinta UV: personaje troquelado y QR de Instagram de la marca."
+  },
+  {
+    "file": "stickers-qr-aurelia.webp",
+    "title": "Stickers con QR y logo · Aurelia",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Stickers con el QR de la web de Aurelia en crema y dorado, y stickers redondos con el logo de la marca."
+  },
+  {
+    "file": "pack-aurelia-bolsa.webp",
+    "title": "Pack para Aurelia",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Pedido listo para entregar: stickers con QR, sticker redondo con el logo y tarjetas de agradecimiento, en bolsa holográfica."
+  },
+  {
+    "file": "stickers-qr-nino-bakes.webp",
+    "title": "Stickers con QR y logo · Nino Bakes",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Stickers cuadrados con el QR del Instagram de la pastelería y stickers redondos con el logo de Nino Bakes."
+  },
+  {
+    "file": "pack-nino-bakes-bolsa.webp",
+    "title": "Pack para Nino Bakes",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Pedido listo para entregar: stickers redondos con el logo y stickers con QR, en bolsa holográfica."
+  },
+  {
+    "file": "etiquetas-la-chipaseria-bolsa.webp",
+    "title": "Etiquetas listas · La Chipaseria",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Tanda de etiquetas troqueladas con el personaje de La Chipaseria, embolsadas y listas para entregar."
+  },
+  {
+    "file": "la-chipaseria-bolsa-tradicional.webp",
+    "title": "Etiqueta en bolsa · La Chipaseria (Tradicional)",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Etiqueta de vinilo con tinta UV ya aplicada en la bolsa de chipá Tradicional, con el personaje de la marca."
+  },
+  {
+    "file": "la-chipaseria-bolsa-salame.webp",
+    "title": "Etiqueta en bolsa · La Chipaseria (Salame)",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Etiqueta de vinilo con tinta UV en la bolsa de chipá de Salame: cada sabor lleva su nombre arriba del personaje."
+  },
+  {
+    "file": "la-chipaseria-bolsa-roquefort.webp",
+    "title": "Etiqueta en bolsa · La Chipaseria (Roquefort)",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Etiqueta de vinilo con tinta UV en la bolsa de chipá de Roquefort, lista para la venta en el local."
+  },
+  {
+    "file": "produccion-francis-pastas-etiquetas.webp",
+    "title": "Producción para Francis Pastas Caseras",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Etiquetas autoadhesivas con modo de cocción e ingredientes para los sorrentinos del cliente."
+  },
+  {
+    "file": "francis-pastas-producto-terminado.webp",
+    "title": "Francis Pastas · producto terminado",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Etiqueta aplicada en la bolsa de sorrentinos, lista para la venta."
+  },
+  {
+    "file": "stickers-qr-magnolia.webp",
+    "title": "Stickers QR · Magnolia Nails",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Stickers en vinilo con tinta UV con el QR de Instagram de Magnolia Nails Rosario."
+  },
+  {
+    "file": "stickers-mateamos.webp",
+    "title": "Stickers personalizados · Mateamos",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Distintos formatos de stickers en vinilo con tinta UV para Mateamos, productos materos."
+  },
+  {
+    "file": "stickers-ng-sport-nutrition.webp",
+    "title": "Producción para NG Sport Nutrition",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Tanda de stickers de vinilo con tinta UV con el personaje ilustrado de la marca."
+  },
+  {
+    "file": "stickers-moss.webp",
+    "title": "Producción para Moss",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Stickers rectangulares de vinilo con tinta UV para la marca Moss Old Money Essentials."
+  },
+  {
+    "file": "stickers-eclipse-blancos.webp",
+    "title": "Producción para Eclipse · versión clara",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Stickers redondos de 5x5 cm en vinilo blanco con tinta UV, con el logo de Eclipse."
+  },
+  {
+    "file": "stickers-eclipse-negros.webp",
+    "title": "Producción para Eclipse · versión oscura",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Stickers redondos troquelados de 5x5 cm con el logo de Eclipse sobre fondo negro."
+  },
+  {
+    "file": "stickers-pelota-al-pie.webp",
+    "title": "Producción para Pelota al Pie",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Stickers redondos de 5x5 cm con el logo de Pelota al Pie en negro y verde flúor."
+  },
+  {
+    "file": "stickers-fuerza-base-integral.webp",
+    "title": "Stickers para gimnasio · Fuerza Base Integral",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Stickers troquelados con los diseños del gym: el esqueleto haciendo peso muerto, “Mi terapia” y el logo de la marca."
+  },
+  {
+    "file": "stickers-vittorio-the-club.webp",
+    "title": "Stickers con escudo · Vittorio The Club",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Troquelados con la forma del escudo de laureles y el Instagram de la marca, en azul marino y crema."
+  },
+  {
+    "file": "stickers-kairos.webp",
+    "title": "Stickers negro y dorado · Kairós",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Stickers redondos en negro y dorado con el logo de Kairós, para el emprendimiento."
+  },
+  {
+    "file": "stickers-futbolistas-menos-serios.webp",
+    "title": "Stickers del logo · Futbolistas Menos Serios",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "El escudo del canal, con la pelota y el mate, en stickers troquelados. Un cliente que vuelve siempre."
+  },
+  {
+    "file": "stickers-bike-miga.webp",
+    "title": "Stickers redondos · Bike Miga",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Stickers circulares con el logo y el Instagram de la marca, para repartir en sus eventos."
+  },
+  {
+    "file": "stickers-osito-sg-jabones.webp",
+    "title": "Stickers osito · SG Jabones Artesanales",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Stickers redondos con un osito de peluche en acuarela, para los jabones artesanales de SG."
+  },
+  {
+    "file": "stickers-pesebre-sg-jabones.webp",
+    "title": "Stickers de Navidad · SG Jabones Artesanales",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Stickers con borde de estampilla y escenas del pesebre, para la línea navideña de jabones."
+  },
+  {
+    "file": "stickers-casamiento-sg-jabones.webp",
+    "title": "Souvenirs de casamiento · SG Jabones Artesanales",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Stickers con las manos de los novios y los anillos, para los jabones de souvenir de la boda."
+  },
+  {
+    "file": "stickers-pack-90s-cumple.webp",
+    "title": "Pack de stickers de los 90 · cumpleaños",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Pack para un cumple temático con los dibujitos de los 90: Hey Arnold, Scooby-Doo, los Teletubbies, Coraje y muchos más, troquelados uno por uno."
+  },
+  {
+    "file": "tags-nueva-era-coleccion.webp",
+    "title": "Tags de tarot · Nueva Era Accesorios",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Colección de tags con cartas de tarot y frases para los accesorios de Nueva Era, cada diseño con el WhatsApp e Instagram de la marca."
+  },
+  {
+    "file": "tags-nueva-era-mesa.webp",
+    "title": "Nueva Era Accesorios · tags recién cortados",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Pilas de tags de la Reina de Bastos y La Emperatriz, recién salidos del corte."
+  },
+  {
+    "file": "tags-nueva-era-intuicion.webp",
+    "title": "Nueva Era Accesorios · Las de la intuición",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Tag ilustrado \"Las de la intuición\" junto a La Sacerdotisa y La Emperatriz."
+  },
+  {
+    "file": "tags-nueva-era-emperatriz.webp",
+    "title": "Nueva Era Accesorios · ¿Quién es la Emperatriz?",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Tag estilo scrapbook que explica el significado de La Emperatriz, con su carta ilustrada."
+  },
+  {
+    "file": "tags-nueva-era-the-empress.webp",
+    "title": "Nueva Era Accesorios · The Empress",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Tag rosa con flores, la carta The Empress y la frase \"Date lo que mereces y la vida hará el resto\"."
+  },
+  {
+    "file": "tags-nueva-era-diez-de-oros.webp",
+    "title": "Nueva Era Accesorios · Diez de Oros",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Tag del Diez de Oros con frase de abundancia, sobre la plancha impresa antes del corte."
+  },
+  {
+    "file": "tags-nueva-era-detalle-frase.webp",
+    "title": "Nueva Era Accesorios · detalle de impresión",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Primer plano de la tipografía y las flores del tag The Empress."
+  },
+  {
+    "file": "tags-nueva-era-detalle-oros.webp",
+    "title": "Nueva Era Accesorios · detalle Diez de Oros",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Detalle de la ilustración y la frase del tag Diez de Oros."
+  },
+  {
+    "file": "tags-aromattika-kraft.webp",
+    "title": "Tags kraft · Aromattika",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Tags redondos en cartulina kraft para las bolsitas de velas artesanales de Aromattika."
+  },
+  {
+    "file": "pack-emprendedor-olibeer.webp",
+    "title": "Pack emprendedor · Olibeer",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Tarjetas de presentación en papel fotográfico y stickers en vinilo con tinta UV para el bar cervecero Olibeer."
+  },
+  {
+    "file": "stickers-brokers.webp",
+    "title": "Producción para Brokers Rosario",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Producción mensual de stickers variados para tienda comercial de Rosario. Cliente recurrente con pedidos de 1500 unidades por mes."
+  },
+  {
+    "file": "produccion-maja-remeras.webp",
+    "title": "Producción para Maja Remeras",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Stickers con motivos de obras de arte clásicas para acompañar la línea de remeras del cliente."
+  },
+  {
+    "file": "produccion-ok-tienda.webp",
+    "title": "Producción para OK Tienda Online",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Stickers redondos y rectangulares con identidad de marca para tienda de skate online."
+  },
+  {
+    "file": "produccion-la-domino.webp",
+    "title": "Producción para La Dominó · FAPyD UNR",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Stickers, tarjetas y material gráfico para revista universitaria de la facultad de arquitectura de Rosario."
+  },
+  {
+    "file": "produccion-parallel.webp",
+    "title": "Producción para Parallel Rosario",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Lote de stickers redondos y rectangulares con identidad gráfica fluida para el cliente."
+  },
+  {
+    "file": "produccion-ferbar.webp",
+    "title": "Producción aniversario · FERBAR Auxilio Mecánico",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Combo aniversario para cliente: stickers con logo + tarjetas + lapiceras personalizadas."
+  },
+  {
+    "file": "produccion-fernandez.webp",
+    "title": "Producción para Fernandez Distribuidora",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Stickers redondos con logo del cliente, embolsados individualmente para distribución."
+  },
+  {
+    "file": "produccion-pibes-t.webp",
+    "title": "Producción para Los Pibes de la T",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Stickers rectangulares con tipografía bold en azul y amarillo para identificar al grupo."
+  },
+  {
+    "file": "produccion-catrpb.webp",
+    "title": "Producción para CATRPB",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Stickers de identificación institucional en lote para club o asociación."
+  },
+  {
+    "file": "produccion-digital-space.webp",
+    "title": "Producción para Digital Space",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Stickers troquelados con logo y cohete para empresa de tecnología."
+  },
+  {
+    "file": "produccion-the-quint.webp",
+    "title": "Producción para The Quint",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Stickers redondos minimalistas en blanco y negro con logo de marca."
+  },
+  {
+    "file": "produccion-gym-frases.webp",
+    "title": "Producción para gimnasio · frases motivacionales",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Stickers troquelados con logo de león y frases motivacionales para distribuir entre los socios del gimnasio."
+  },
+  {
+    "file": "produccion-fuerza-integral.webp",
+    "title": "Producción para Fuerza Integral",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Pack de stickers en distintos formatos (logo, isotipo y wordmark) para identidad visual de la marca."
+  },
+  {
+    "file": "produccion-amanda-stand.webp",
+    "title": "Producción propia · packs para feria",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Packs de stickers variados embolsados con QR de Instagram, listos para vender en stand o feria."
+  },
+  {
+    "file": "sticker-nino-bakes-botella.webp",
+    "title": "Sticker en botella · Nino Bakes",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "groupTitle": "Stickers aplicados",
+    "desc": "Sticker de vinilo con tinta UV y el logo de Nino Bakes, aplicado en una botella térmica."
+  },
+  {
+    "file": "stickers-dtf-termo.webp",
+    "title": "Stickers DTF · termo",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Stickers DTF aplicados en un termo, con diseños de fútbol, Newell's, Colapinto y Bad Bunny."
+  },
+  {
+    "file": "sticker-dtf-funda-messi.webp",
+    "title": "Sticker DTF en funda · Messi",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Sticker DTF aplicado en una funda de celular, con Messi de Newell's y de la Selección."
+  },
+  {
+    "file": "sticker-futbol-salon.webp",
+    "title": "Sticker · escudo Fútbol de Salón",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Sticker grande con diseño de escudo deportivo en rojo y negro."
+  },
+  {
+    "file": "stickers-notebook-viajeros.webp",
+    "title": "Stickers viajeros en notebook",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Stickers de Argentina, ola y mano shaka aplicados en notebook personal de cliente."
+  },
+  {
+    "file": "sticker-casco.webp",
+    "title": "Sticker en casco · personaje urbano",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Sticker resistente aplicado en casco de moto, con personaje ilustrado."
+  },
+  {
+    "file": "sticker-londres-roma.webp",
+    "title": "Stickers viajeros · Londres y Roma",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Stickers temáticos de ciudades aplicados en celular de cliente que viajaba."
+  },
+  {
+    "file": "termo-stickers-coleccion.webp",
+    "title": "Termo personalizado · colección de stickers",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Múltiples stickers aplicados sobre termo de acero, mostrando la versatilidad de la impresión y resistencia."
+  },
+  {
+    "file": "stickers-barber-point.webp",
+    "title": "Stickers vintage para barbería",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Stickers con estética retro de comics y series para decoración interna del local Barber Point."
+  },
+  {
+    "file": "sticker-bicicleta.webp",
+    "title": "Sticker en bicicleta",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Sticker resistente aplicado sobre cuadro de bicicleta, con buen rendimiento al uso intensivo."
+  },
+  {
+    "file": "stickers-polaroid-arte.webp",
+    "title": "Stickers polaroid de obras de arte",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Set de stickers con formato polaroid de pinturas clásicas (Botticelli, Monet) y la frase 'Art is therapy'."
+  },
+  {
+    "file": "sticker-van-gogh.webp",
+    "title": "Sticker · arte clásico con humor",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Sticker con autorretrato de Van Gogh con anteojos, junto a versiones de La noche estrellada y Los girasoles."
+  },
+  {
+    "file": "botella-stickers-surf.webp",
+    "title": "Stickers en botella · playa y surf",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Stickers con temática playera (Good Vibes, tortuga, ola, margarita) aplicados sobre botella térmica negra."
+  },
+  {
+    "file": "notebook-stickers-coleccion.webp",
+    "title": "Notebook personalizada · colección variada",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Notebook decorada con muchos stickers de distintas temáticas mostrando la variedad y resistencia del producto."
+  },
+  {
+    "file": "termo-simpsons.webp",
+    "title": "Stickers en termo · familia clásica",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Stickers de personajes de serie animada clásica aplicados verticalmente sobre termo de acero."
+  },
+  {
+    "file": "sticker-argentina-monumento.webp",
+    "title": "Sticker · Argentina (mapa con bandera)",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Sticker del mapa de Argentina con la bandera y el sol, fotografiado frente al Monumento a la Bandera en Rosario."
+  },
+  {
+    "file": "sticker-girl-power.webp",
+    "title": "Sticker · Girl Power",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Sticker con tipografía retro setentera entre otros stickers de la colección."
+  },
+  {
+    "file": "sticker-ojo-suerte.webp",
+    "title": "Sticker · ojo de la suerte",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Sticker circular tipo amuleto con la frase 'No bad vibes', fotografiado en paisaje de montaña."
+  },
+  {
+    "file": "termo-purmamarca.webp",
+    "title": "Stickers viajeros · termo en Purmamarca",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Termo cubierto de stickers de paisajes y aventura, fotografiado en el cartel turístico de Purmamarca."
+  },
+  {
+    "file": "stickers-freud.webp",
+    "title": "Stickers · psicología con humor",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Set de stickers con ilustraciones de Freud y viñetas humorísticas sobre psicología."
+  },
+  {
+    "file": "sticker-rio-janeiro.webp",
+    "title": "Sticker viajero · Río de Janeiro",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Sticker temático de Brasil aplicado en celular, fotografiado en la Escalera Selarón."
+  },
+  {
+    "file": "sticker-combi-surf.webp",
+    "title": "Sticker · combi surfera",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Sticker ilustrado con combi VW, tabla de surf y palmera, perfecto para temáticas viajeras y de aventura."
+  },
+  {
+    "file": "sticker-maneki-neko.webp",
+    "title": "Sticker · gato de la fortuna",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Sticker con estilo de estampilla antigua, motivo Maneki-Neko (gato japonés que da suerte y fortuna)."
+  },
+  {
+    "file": "funda-numero-10.webp",
+    "title": "Funda de celular personalizada",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Funda transparente con número y diseño personalizado a pedido del cliente."
+  },
+  {
+    "file": "etiquetas-especias.webp",
+    "title": "Stickers para frascos de especias",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Stickers con tipografía elegante aplicados en frasquitos de especias y conservas caseras."
+  },
+  {
+    "file": "etiquetas-especias-negras.webp",
+    "title": "Etiquetas para frascos de especias · negras",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Etiquetas redondas de vinilo en negro con letra script blanca (pimentón, chía, ajo, mix de semillas) para pegar en los frascos de especias."
+  },
+  {
+    "file": "stickers-cdf-the-club-logo.webp",
+    "title": "Stickers · CDF The Club",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Sticker de vinilo con el logo del Centro de Desarrollo de la Fuerza, el mismo cliente de las tarjetas, fotografiado en el gimnasio."
+  },
+  {
+    "file": "stickers-cdf-the-club-frase.webp",
+    "title": "Stickers · CDF frases",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Stickers de vinilo con frases del gimnasio: \"La disciplina tarde o temprano vence al talento\" y \"Nuestro lugar en el mundo\"."
+  },
+  {
+    "file": "sticker-good-vibes-only.webp",
+    "title": "Sticker · Good Vibes Only",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Sticker de vinilo con tinta UV en forma de cartel naranja con la mano shaka, fotografiado en la playa."
+  },
+  {
+    "file": "sticker-keep-the-sea.webp",
+    "title": "Sticker · Keep the sea plastic free",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Sticker redondo de vinilo con tinta UV con una tortuga marina y la frase Keep the sea plastic free."
+  },
+  {
+    "file": "sticker-tortuga-plastic-free.webp",
+    "title": "Sticker · tortuga plastic free",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Sticker de vinilo con tinta UV con forma de tortuga y letras a mano, troquelado al contorno."
+  },
+  {
+    "file": "sticker-shaka-surf.webp",
+    "title": "Sticker · shaka surf",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Sticker de vinilo con tinta UV de la mano shaka con tabla de surf y palmera, fotografiado frente al mar."
+  },
+  {
+    "file": "sticker-flor-hibisco.webp",
+    "title": "Sticker · flor de hibisco",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Sticker de vinilo con tinta UV de una flor de hibisco en acuarela, troquelado al contorno."
+  },
+  {
+    "file": "stickers-budas.webp",
+    "title": "Stickers · budas de colores",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Serie de cuatro stickers de vinilo con tinta UV de budas en distintos colores, fotografiados en la arena."
+  },
+  {
+    "file": "sticker-burns-sirena.webp",
+    "title": "Sticker · Sr. Burns sirena",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Sticker de vinilo con tinta UV del personaje de serie animada en versión sirena, clavado en la arena."
+  },
+  {
+    "file": "termo-stickers-pileta.webp",
+    "title": "Stickers en botella · colección gamer y viajes",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Botella térmica negra cubierta de stickers de vinilo con tinta UV (Mario, pasaporte, maneki neko, corona), fotografiada en la pileta."
+  },
+  {
+    "file": "termo-no-bad-vibes.webp",
+    "title": "Stickers en termo · No Bad Vibes",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Termo de acero con stickers de vinilo con tinta UV: ola, carita sonriente, No Bad Vibes y Smile."
+  },
+  {
+    "file": "termo-charly-spinetta.webp",
+    "title": "Stickers en termo · Charly García y Spinetta",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Termo cubierto de stickers de vinilo con tinta UV, con foco en Charly García y Spinetta entre diseños de dibujos animados y paisajes."
+  },
+  {
+    "file": "etiqueta-vino-padrino-frente.webp",
+    "title": "Etiqueta de vino · ¿Querés ser mi padrino?",
+    "category": "personalizados",
+    "badge": "Personalizados",
+    "group": "personalizados",
+    "groupTitle": "Productos personalizados",
+    "desc": "Etiqueta personalizada de vino con foto de la bebé para pedirle al padrino que acepte."
+  },
+  {
+    "file": "etiqueta-vino-padrino-dorso.webp",
+    "title": "Etiqueta de vino · contraetiqueta padrino",
+    "category": "personalizados",
+    "badge": "Personalizados",
+    "group": "personalizados",
+    "desc": "Contraetiqueta con \"letra chica\" y casillas SÍ/NO para que el padrino firme su respuesta."
+  },
+  {
+    "file": "etiqueta-vino-personalizada.webp",
+    "title": "Etiqueta de vino personalizada",
+    "category": "personalizados",
+    "badge": "Personalizados",
+    "group": "personalizados",
+    "desc": "Etiqueta de vino diseñada a medida, con una ilustración familiar hecha a partir de una foto real."
+  },
+  {
+    "file": "sticker-mascota-celu.webp",
+    "title": "Sticker mascota personalizada",
+    "category": "personalizados",
+    "badge": "Personalizados",
+    "group": "personalizados",
+    "desc": "Sticker con la foto de la mascota del cliente, recortado a medida y aplicado en el celular."
+  },
+  {
+    "file": "iman-hola-loterias.webp",
+    "title": "Imán calendario · Hola Loterías",
+    "category": "personalizados",
+    "badge": "Personalizados",
+    "group": "personalizados",
+    "groupTitle": "Productos personalizados",
+    "desc": "Calendario imán anual personalizado para regalar a clientes de un local comercial. Ideal para fidelización."
+  },
+  {
+    "file": "encendedor-musica.webp",
+    "title": "Encendedor personalizado · música clásica",
+    "category": "personalizados",
+    "badge": "Personalizados",
+    "group": "personalizados",
+    "desc": "Encendedor con diseño personalizado a pedido del cliente. Pieza única hecha a partir de una imagen elegida."
+  },
+  {
+    "file": "funda-monet-mano.webp",
+    "title": "Funda de celular · arte clásico",
+    "category": "personalizados",
+    "badge": "Personalizados",
+    "group": "personalizados",
+    "desc": "Funda con diseño de obra de arte clásica impreso, opción decorativa para regalo."
+  },
+  {
+    "file": "jarra-club-personalizada.webp",
+    "title": "Jarra personalizada · Club Deportivo Río Negro",
+    "category": "personalizados",
+    "badge": "Personalizados",
+    "group": "personalizados",
+    "desc": "Jarra de vidrio con vinilo del escudo del club deportivo aplicado, ideal para regalo institucional."
+  },
+  {
+    "file": "vaso-club-personalizado.webp",
+    "title": "Vaso personalizado · OCRMS",
+    "category": "personalizados",
+    "badge": "Personalizados",
+    "group": "personalizados",
+    "desc": "Vaso metálico con escudo institucional y leyenda conmemorativa para evento de afiliación."
+  },
+  {
+    "file": "vaso-frase-bobo.webp",
+    "title": "Vaso personalizado · frase",
+    "category": "personalizados",
+    "badge": "Personalizados",
+    "group": "personalizados",
+    "desc": "Vaso metálico con sticker de frase popular, ideal para regalo divertido."
+  },
+  {
+    "file": "etiquetas-juana.webp",
+    "title": "Etiquetas escolares personalizadas",
+    "category": "personalizados",
+    "badge": "Personalizados",
+    "group": "personalizados",
+    "desc": "Set de etiquetas escolares con nombre y curso, en distintos diseños y tamaños para libros, carpetas y útiles."
+  },
+  {
+    "file": "tatuajes-cumple-cami-1.webp",
+    "title": "Tatuajes temporales · cumple de Cami",
+    "category": "personalizados",
+    "badge": "Personalizados",
+    "group": "personalizados",
+    "desc": "Tatuajes temporales personalizados para un cumpleaños: el nombre de la cumpleañera, Gilda, Los Bozios y todo lo que le gusta."
+  },
+  {
+    "file": "tatuajes-cumple-cami-2.webp",
+    "title": "I ♥ Camila en tatuaje temporal",
+    "category": "personalizados",
+    "badge": "Personalizados",
+    "group": "personalizados",
+    "desc": "Cada invitado se lleva tatuajes con los diseños de la fiesta. Se colocan con un poco de agua."
+  },
+  {
+    "file": "tatuajes-cumple-cami-3.webp",
+    "title": "Tatuajes en bolsita · cumple de Cami",
+    "category": "personalizados",
+    "badge": "Personalizados",
+    "group": "personalizados",
+    "desc": "Los tatuajes van en bolsitas, junto con los stickers del cumple, listos para repartir."
+  },
+  {
+    "file": "tatuajes-cumple-frases-1.webp",
+    "title": "Tatuajes temporales · cumple con frases",
+    "desc": "Tatuajes temporales con diseños propios de Amanda: frases y memes para repartir en un cumpleaños.",
+    "category": "personalizados",
+    "badge": "Personalizados",
+    "group": "personalizados"
+  },
+  {
+    "file": "tatuajes-cumple-frases-2.webp",
+    "title": "Escarapelas, carteles y billetes · cumple con frases",
+    "desc": "Diseños personalizados (escarapelas, carteles de ruta, billetes, corazones) impresos como tatuaje temporal.",
+    "category": "personalizados",
+    "badge": "Personalizados",
+    "group": "personalizados"
+  },
+  {
+    "file": "tatuajes-cumple-frases-3.webp",
+    "title": "Recortados uno por uno · cumple con frases",
+    "desc": "Cada tatuaje con su forma, listo para despegar y aplicar con agua. El texto va al revés para que se lea bien en la piel.",
+    "category": "personalizados",
+    "badge": "Personalizados",
+    "group": "personalizados"
+  },
+  {
+    "file": "party-box-sara-moana.webp",
+    "title": "Party box · Sara 5 años",
+    "category": "candy-bar",
+    "badge": "Candy bar",
+    "group": "candy-bar",
+    "groupTitle": "Candy bar y party box",
+    "desc": "Caja con visor lista para decorar el cumpleaños, con temática de Moana bebé y el nombre de la cumpleañera."
+  },
+  {
+    "file": "banderines-moana.webp",
+    "title": "Banderines · temática Moana",
+    "category": "candy-bar",
+    "badge": "Candy bar",
+    "group": "candy-bar",
+    "desc": "Banderines en guirnalda con cordón de sisal, fondo estampado y personaje troquelado de Pua."
+  },
+  {
+    "file": "planchitas-precorte-moana.webp",
+    "title": "Planchitas de stickers con precorte · Moana",
+    "category": "candy-bar",
+    "badge": "Candy bar",
+    "group": "candy-bar",
+    "desc": "Planchitas de stickers con precorte y personajes de Moana, atadas con sisal, como souvenir del cumple."
+  },
+  {
+    "file": "souvenirs-planchas-animalitos.webp",
+    "title": "Souvenirs · Sara cumple 7",
+    "category": "candy-bar",
+    "badge": "Candy bar",
+    "group": "candy-bar",
+    "desc": "Planchas de stickers en vinilo con precorte, con animalitos del bosque en acuarela."
+  },
+  {
+    "file": "bolsas-sorpresitas-personalizadas.webp",
+    "title": "Bolsas sorpresitas personalizadas",
+    "category": "candy-bar",
+    "badge": "Candy bar",
+    "group": "candy-bar",
+    "desc": "Bolsas kraft para sorpresitas, cada una con un sticker troquelado distinto de animalito en acuarela."
+  },
+  {
+    "file": "party-box-lupe.webp",
+    "title": "Party box · Lupe",
+    "category": "candy-bar",
+    "badge": "Candy bar",
+    "group": "candy-bar",
+    "desc": "Party box temática de la gata Marie con bolsas, sorbetes, libro para colorear, memotest y banderines personalizados."
+  },
+  {
+    "file": "souvenirs-lupe.webp",
+    "title": "Souvenirs · Lupe",
+    "category": "candy-bar",
+    "badge": "Candy bar",
+    "group": "candy-bar",
+    "desc": "Libro para colorear y memotest personalizados como souvenir de cumpleaños."
+  },
+  {
+    "file": "plancha-precorte-margarita.webp",
+    "title": "Plancha precortada · Margarita 4 años",
+    "category": "candy-bar",
+    "badge": "Candy bar",
+    "group": "candy-bar",
+    "desc": "Plancha de stickers personalizada con temática de hadas, lista para entregar como souvenir."
+  },
+  {
+    "file": "vaso-cumple-mis-5-anos.webp",
+    "title": "Vaso personalizado · Mis 5 años",
+    "category": "candy-bar",
+    "badge": "Candy bar",
+    "group": "candy-bar",
+    "desc": "Vaso con sorbete personalizado con el nombre del cumpleañero, ideal como souvenir."
+  },
+  {
+    "file": "vaso-bob-esponja.webp",
+    "title": "Vaso personalizado · Bob Esponja",
+    "category": "candy-bar",
+    "badge": "Candy bar",
+    "group": "candy-bar",
+    "desc": "Vaso con sorbete decorado con la cara de Bob Esponja en DTF."
+  },
+  {
+    "file": "stickers-dtf-bob-esponja.webp",
+    "title": "Stickers DTF · Bob Esponja",
+    "category": "candy-bar",
+    "badge": "Candy bar",
+    "group": "candy-bar",
+    "desc": "Stickers DTF de Bob Esponja para souvenirs de cumpleaños."
+  },
+  {
+    "file": "candy-bar-unicornio.webp",
+    "title": "Candy bar · cumpleaños unicornio",
+    "category": "candy-bar",
+    "badge": "Candy bar",
+    "group": "candy-bar",
+    "desc": "Decoración completa de cumpleaños infantil con temática unicornio: globos, banderines, mesa dulce y cartelería personalizada."
+  },
+  {
+    "file": "decoracion-milo.webp",
+    "title": "Bienvenida · Milo",
+    "category": "candy-bar",
+    "badge": "Candy bar",
+    "group": "candy-bar",
+    "desc": "Decoración para festejo de bebé recién nacido: banderines de letras, body decorativo, marco personalizado y arco de globos."
+  },
+  {
+    "file": "candy-bar-martina.webp",
+    "title": "Candy bar · 15 años de Martina",
+    "category": "candy-bar",
+    "badge": "Candy bar",
+    "group": "candy-bar",
+    "desc": "Kit de decoración para cumpleaños de quince: invitaciones, cajitas, tarjetas y banderines personalizados con el nombre."
+  },
+  {
+    "file": "stickers-cumple-franchu.webp",
+    "title": "Stickers de cumpleaños · Franchu",
+    "category": "candy-bar",
+    "badge": "Candy bar",
+    "group": "candy-bar",
+    "desc": "Planchas de stickers personalizados con la temática del cumpleañero, para repartir entre los invitados."
+  },
+  {
+    "file": "stickers-cumple-tomas.webp",
+    "title": "Stickers de cumpleaños · Tomás 5 años",
+    "category": "candy-bar",
+    "badge": "Candy bar",
+    "group": "candy-bar",
+    "desc": "Planchas de stickers con personajes infantiles para cumpleaños temático, listas para repartir."
+  },
+  {
+    "file": "stickers-cumple-gino.webp",
+    "title": "Stickers de cumpleaños · Gino",
+    "category": "candy-bar",
+    "badge": "Candy bar",
+    "group": "candy-bar",
+    "desc": "Planchas de stickers con temática deportiva del cumpleañero, listas para repartir entre los invitados."
+  },
+  {
+    "file": "planchas-stickers-amanda.webp",
+    "title": "Planchas de stickers · línea selección",
+    "category": "candy-bar",
+    "badge": "Candy bar",
+    "group": "candy-bar",
+    "desc": "Planchas de stickers con motivos de la selección argentina, listas para venta al detalle o en packs."
+  },
+  {
+    "file": "cuadro-r2d2.webp",
+    "title": "Cuadro personalizado · ciencia ficción",
+    "category": "cuadros",
+    "badge": "Cuadros",
+    "group": "cuadros",
+    "groupTitle": "Cuadros personalizados",
+    "desc": "Cuadro impreso en lienzo con la imagen elegida por el cliente. Tamaño y acabado a medida."
+  },
+  {
+    "file": "cuadro-tenis.webp",
+    "title": "Cuadro personalizado · deporte",
+    "category": "cuadros",
+    "badge": "Cuadros",
+    "group": "cuadros",
+    "desc": "Cuadro en lienzo con foto del ídolo del cliente. Ideal para regalo o decoración de espacios temáticos."
+  },
+  {
+    "file": "cuadro-mascota.webp",
+    "title": "Cuadro personalizado · mascotas",
+    "category": "cuadros",
+    "badge": "Cuadros",
+    "group": "cuadros",
+    "desc": "Cuadro impreso con la foto de la mascota del cliente. Un regalo emotivo y único."
+  },
+  {
+    "file": "cuadro-cine.webp",
+    "title": "Cuadros decorativos · cine y vintage",
+    "category": "cuadros",
+    "badge": "Cuadros",
+    "group": "cuadros",
+    "desc": "Cuadros temáticos para decoración de ambientes con estética vintage, impresos en lienzo de calidad."
+  },
+  {
+    "file": "cuadro-frase.webp",
+    "title": "Cuadro decorativo · frase",
+    "category": "cuadros",
+    "badge": "Cuadros",
+    "group": "cuadros",
+    "desc": "Cuadro con frase tipográfica decorativa, ideal para regalar o decorar espacios."
+  },
+  {
+    "file": "tarjetas-cdf.webp",
+    "title": "Tarjetas de presentación · CDF",
+    "category": "tarjeteria",
+    "badge": "Tarjetería",
+    "group": "tarjeteria",
+    "groupTitle": "Tarjetería personalizada",
+    "desc": "Tarjetas de presentación para el Centro de Desarrollo de la Fuerza, con frente de logo y dorso con servicios."
+  },
+  {
+    "file": "tarjetas-cdf-taller.webp",
+    "title": "Tarjetas CDF · en el taller",
+    "category": "tarjeteria",
+    "badge": "Tarjetería",
+    "group": "tarjeteria",
+    "desc": "Tarjetas recién cortadas sobre la mesa de trabajo, con la redondeadora de puntas al lado."
+  },
+  {
+    "file": "tarjetas-kairos.webp",
+    "title": "Tarjetas de presentación · Kairós",
+    "category": "tarjeteria",
+    "badge": "Tarjetería",
+    "group": "tarjeteria",
+    "desc": "Tarjetas en fondo negro con detalles dorados para Kairós, indumentaria de fútbol."
+  },
+  {
+    "file": "tarjetas-artemisa.webp",
+    "title": "Tarjetas de presentación · Artemisa",
+    "category": "tarjeteria",
+    "badge": "Tarjetería",
+    "group": "tarjeteria",
+    "desc": "Tarjetas para Artemisa, multiespacio de bienestar integral, con ilustración botánica."
+  },
+  {
+    "file": "tarjetas-respira.webp",
+    "title": "Tarjetas de presentación · Respira",
+    "category": "tarjeteria",
+    "badge": "Tarjetería",
+    "group": "tarjeteria",
+    "desc": "Tarjetas con puntas redondeadas en papel fotográfico de 200 g para Respira Artesanales y Talleres."
+  },
+  {
+    "file": "tarjetas-dulce-miel.webp",
+    "title": "Tarjetas de presentación · Dulce Miel",
+    "category": "tarjeteria",
+    "badge": "Tarjetería",
+    "group": "tarjeteria",
+    "desc": "Tarjetas personalizadas en papel fotográfico de 200 g para Dulce Miel, emprendimiento de cuidado de bebés."
+  },
+  {
+    "file": "tarjetas-olibeer.webp",
+    "title": "Tarjetas de presentación · Olibeer",
+    "category": "tarjeteria",
+    "badge": "Tarjetería",
+    "group": "tarjeteria",
+    "desc": "Tarjetas con puntas redondeadas en papel fotográfico de 200 g para el bar cervecero Olibeer."
+  },
+  {
+    "file": "tarjetas-comunion.webp",
+    "title": "Tarjetas de Primera Comunión",
+    "category": "tarjeteria",
+    "badge": "Tarjetería",
+    "group": "tarjeteria",
+    "desc": "Tarjetas de invitación con diseño personalizado para Primera Comunión. Incluye nombre, fecha y lugar del evento."
+  },
+  {
+    "file": "tarjetas-barber-point.webp",
+    "title": "Tarjetas de presentación · Barber Point",
+    "category": "tarjeteria",
+    "badge": "Tarjetería",
+    "group": "tarjeteria",
+    "desc": "Tarjetas de presentación con diseño minimalista en negro para una barbería. Impresión de calidad para un acabado profesional."
+  },
+  {
+    "file": "tarjetas-chic.webp",
+    "title": "Tarjetas + gift card · Chic Indumentaria",
+    "category": "tarjeteria",
+    "badge": "Tarjetería",
+    "group": "tarjeteria",
+    "desc": "Doble pieza para una tienda de ropa: tarjeta de presentación con datos de contacto y gift card para regalar a clientes."
+  },
+  {
+    "file": "tarjetas-vintage.webp",
+    "title": "Tarjetas · diseño vintage",
+    "category": "tarjeteria",
+    "badge": "Tarjetería",
+    "group": "tarjeteria",
+    "desc": "Tarjetas con diseño tipográfico estilo vintage para tienda de ropa importada."
+  },
+  {
+    "file": "tarjetas-estudio-juridico.webp",
+    "title": "Tarjetas · Estudio Jurídico Galván & Cabrera",
+    "category": "tarjeteria",
+    "badge": "Tarjetería",
+    "group": "tarjeteria",
+    "desc": "Tarjetas de presentación con diseño profesional sobrio para estudio jurídico de Rosario."
+  },
+  {
+    "file": "vinilo-ventana.webp",
+    "title": "Vinilo esmerilado decorativo",
+    "category": "vinilos",
+    "badge": "Vinilos",
+    "group": "vinilos",
+    "groupTitle": "Vinilos decorativos",
+    "desc": "Diseño geométrico aplicado en vinilo esmerilado sobre ventana. Aporta privacidad sin perder luz natural."
+  },
+  {
+    "file": "vinilo-margot-joyas.webp",
+    "title": "Vinilo esmerilado · Margot Joyas",
+    "category": "vinilos",
+    "badge": "Vinilos",
+    "group": "vinilos",
+    "desc": "Planificación, diseño y colocación de vinilo esmerilado completo para local comercial. Servicio integral con instalación incluida."
+  },
+  {
+    "file": "vinilo-club-csdrn.webp",
+    "title": "Vinilo institucional · Club deportivo",
+    "category": "vinilos",
+    "badge": "Vinilos",
+    "group": "vinilos",
+    "desc": "Vinilo aplicado en ventanal de sede de club deportivo conmemorando aniversario institucional."
+  },
+  {
+    "file": "vinilo-remax-colonial-partners.webp",
+    "title": "Cartel de partners · Remax Colonial",
+    "category": "vinilos",
+    "badge": "Vinilos",
+    "group": "vinilos",
+    "desc": "Diseño y aplicación de logos en vinilo DTF sobre vidrio para el cartel \"Our Partners\" de la oficina. Cada logo de 10x15 cm aprox., a color y en negro."
+  },
+  {
+    "file": "vinilo-remax-colonial-partners-angulo.webp",
+    "title": "Logos en vinilo DTF sobre vidrio · Remax Colonial",
+    "category": "vinilos",
+    "badge": "Vinilos",
+    "group": "vinilos",
+    "desc": "Armamos la composición con los logos de los partners y los pegamos uno por uno sobre el vidrio."
+  },
+  {
+    "file": "vinilo-remax-colonial-partners-detalle.webp",
+    "title": "Detalle del vinilo DTF · Remax Colonial",
+    "category": "vinilos",
+    "badge": "Vinilos",
+    "group": "vinilos",
+    "desc": "De cerca: colores firmes y bordes prolijos, ideal para logos con detalle sobre superficies transparentes."
+  },
+  {
+    "file": "banner-club-fuerza.webp",
+    "title": "Banner de lona · Club de Fuerza",
+    "category": "banners",
+    "badge": "Banners",
+    "group": "banners",
+    "groupTitle": "Banners y carteles",
+    "desc": "Banner de lona impreso a gran escala para gimnasio. Identificación visible en el espacio principal del local."
+  },
+  {
+    "file": "cartel-graduados.webp",
+    "title": "Cartel para graduados",
+    "category": "banners",
+    "badge": "Cartelería",
+    "group": "banners",
+    "desc": "Cartel temático tipo photo booth para festejo de graduación. Ideal para fotos divertidas con los protagonistas."
+  },
+  {
+    "file": "cartel-inmobiliaria-promar.webp",
+    "title": "Cartel y sticker · Inmobiliaria Promar",
+    "category": "banners",
+    "badge": "Cartelería",
+    "group": "banners",
+    "desc": "Cartel 'VENDE' de lona y sticker 'VENDIDO' de vinilo para identificación de propiedades en venta."
+  },
+  {
+    "file": "logo-ignacio-lopez.webp",
+    "title": "Logo · Ignacio López Personal Trainer",
+    "category": "logos",
+    "badge": "Logo",
+    "desc": "Diseño de identidad visual con tipografía bold y silueta de figura deportiva para personal trainer."
+  }
 ]
