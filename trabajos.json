@@ -1,5 +1,45 @@
 [
   {
+    "file": "stickers-yoana-don-2.webp",
+    "title": "Miss Universo Santa Fe en stickers · FMS",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Fotos de Yoana Don en Miss Universo Santa Fe y en la Bombonera, convertidas en stickers troquelados con borde blanco."
+  },
+  {
+    "file": "stickers-yoana-don-1.webp",
+    "title": "Stickers para Yoana Don · FMS",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Stickers personalizados con fotos e ilustraciones de Yoana Don y de Boca, para regalarle en su entrevista con FMS."
+  },
+  {
+    "file": "packs-stickers-fms-holograficos.webp",
+    "title": "Packs en bolsitas holográficas · FMS",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Pedido de FMS: stickers armados en packs dentro de bolsitas holográficas, listos para regalar."
+  },
+  {
+    "file": "stickers-frases-a-medida-2.webp",
+    "title": "Mezcla de diseños con colores fuertes · Frases a medida",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Cada sticker troquelado con su propia forma: el billete del viejito verde, el cartel de ruta, 90's y la flor sonriente."
+  },
+  {
+    "file": "stickers-frases-a-medida-1.webp",
+    "title": "Stickers de frases a medida · Frases a medida",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Stickers troquelados con frases y diseños pedidos por un cliente: \"Todo por el chisme\", \"Se te cayó un pétalo\", \"Hola, no estoy estresada\" y más. Las mismas frases también las hicimos en tatuajes temporales."
+  },
+  {
     "file": "stickers-kairos-messi.webp",
     "title": "Stickers de Messi · Kairós",
     "category": "produccion",
@@ -489,6 +529,38 @@
     "desc": "Packs de stickers variados embolsados con QR de Instagram, listos para vender en stand o feria."
   },
   {
+    "file": "stickers-escudo-newells-holografico.webp",
+    "title": "Escudos holográficos de Newell's",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Escudos de Newell's en vinilo holográfico, troquelados con su forma."
+  },
+  {
+    "file": "stickers-escudo-boca-holografico.webp",
+    "title": "Escudo holográfico de Boca",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Sticker del escudo de Boca en vinilo holográfico: con la luz cambia de color."
+  },
+  {
+    "file": "stickers-escudos-laca-sectorizada.webp",
+    "title": "Escudos de fútbol con laca sectorizada",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Pruebas de escudos de Newell's, Central y River con laca sectorizada: el brillo va solo en algunas partes del diseño y le da relieve."
+  },
+  {
+    "file": "stickers-escudo-rosario-central.webp",
+    "title": "Stickers del escudo de Rosario Central",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Tanda grande de stickers troquelados con el escudo de Central, en azul y amarillo con borde blanco."
+  },
+  {
     "file": "sticker-nino-bakes-botella.webp",
     "title": "Sticker en botella · Nino Bakes",
     "category": "stickers",
@@ -792,6 +864,22 @@
     "badge": "Stickers",
     "group": "stickers",
     "desc": "Termo cubierto de stickers de vinilo con tinta UV, con foco en Charly García y Spinetta entre diseños de dibujos animados y paisajes."
+  },
+  {
+    "file": "vaso-termico-stickers-2.webp",
+    "title": "Vaso térmico personalizado · Newell's",
+    "category": "personalizados",
+    "badge": "Personalizados",
+    "group": "personalizados",
+    "desc": "El escudo de Newell's en sticker de vinilo, pegado en el vaso térmico."
+  },
+  {
+    "file": "vaso-termico-stickers-1.webp",
+    "title": "Vaso térmico con nuestros stickers",
+    "category": "personalizados",
+    "badge": "Personalizados",
+    "group": "personalizados",
+    "desc": "Un vaso térmico rojo personalizado con stickers de Amanda: el escudo de Newell's y diseños propios."
   },
   {
     "file": "etiqueta-vino-padrino-frente.webp",
@@ -1213,6 +1301,30 @@
     "badge": "Tarjetería",
     "group": "tarjeteria",
     "desc": "Tarjetas de presentación con diseño profesional sobrio para estudio jurídico de Rosario."
+  },
+  {
+    "file": "cartel-barber-point-3.webp",
+    "title": "Colocación con transfer · Barber Point",
+    "category": "vinilos",
+    "badge": "Vinilos",
+    "group": "vinilos",
+    "desc": "El vinilo viene con transfer: así todas las letras se pasan juntas y alineadas al tablón."
+  },
+  {
+    "file": "cartel-barber-point-2.webp",
+    "title": "Detalle de las letras · Barber Point",
+    "category": "vinilos",
+    "badge": "Vinilos",
+    "group": "vinilos",
+    "desc": "Letras con contorno, cortadas en vinilo con corte profundo y pegadas sobre la madera."
+  },
+  {
+    "file": "cartel-barber-point-1.webp",
+    "title": "Cartel de vinilo en tablón · Barber Point",
+    "category": "vinilos",
+    "badge": "Vinilos",
+    "group": "vinilos",
+    "desc": "Letras de vinilo con corte profundo, aplicadas con transfer sobre un tablón de madera para el frente de la barbería."
   },
   {
     "file": "vinilo-ventana.webp",
