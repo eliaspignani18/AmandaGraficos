@@ -44,7 +44,7 @@
             <div class="shop-stack">
               <img class="shop-photo stack-3" src="${encodeURI('images/' + item.file)}" alt="" aria-hidden="true" loading="lazy">
               <img class="shop-photo stack-2" src="${encodeURI('images/' + item.file)}" alt="" aria-hidden="true" loading="lazy">
-              <img class="shop-photo stack-1" src="${encodeURI('images/' + item.file)}" alt="${item.title}" loading="lazy">
+              <img class="shop-photo stack-1" src="${encodeURI('images/' + item.file)}" alt="Sticker ${item.title} – ${item.badge} – Amanda Gráficos Rosario" loading="lazy">
             </div>
           </div>
           <div class="shop-body">

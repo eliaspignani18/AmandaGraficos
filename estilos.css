@@ -3128,3 +3128,14 @@ h3, h4 {
 .pl-lb-scroll { flex: 1; min-height: 0; overflow: auto; display: flex; padding: 0 12px 12px; }
 .pl-lb-scroll img { display: block; margin: auto; max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; background: #fff; border-radius: 6px; cursor: zoom-in; }
 .pl-lb-scroll.zoom img { width: 1800px; max-width: none; max-height: none; cursor: zoom-out; }
+
+
+/* ===== CATÁLOGO: bloque informativo (texto para clientes y SEO) ===== */
+.info-stickers { padding: 56px 0 80px; border-top: 2px dashed var(--line); }
+.info-stickers-head { text-align: center; max-width: 680px; margin: 0 auto 28px; }
+.info-stickers-head h2 { margin: 14px 0 10px; }
+.info-stickers-head p { color: var(--muted); margin: 0; }
+.info-stickers-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+.info-stickers-card { border: 2px solid var(--line); border-radius: 16px; padding: 20px 22px; }
+.info-stickers-card h3 { margin: 0 0 8px; font-size: 1.1rem; }
+.info-stickers-card p { margin: 0; color: var(--muted); line-height: 1.55; }

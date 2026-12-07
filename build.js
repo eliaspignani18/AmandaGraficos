@@ -75,6 +75,21 @@ const CAT_BG = {
   argentina:     'linear-gradient(145deg,#dcead8,#f4fbf2)',
 };
 
+// Texto alternativo de las fotos del catálogo (lo lee Google Imágenes)
+function altSticker(item) {
+  return `Sticker ${item.title} – ${item.badge} – Amanda Gráficos Rosario`;
+}
+
+// Páginas cuyo HTML cambió en este build: se les actualiza la fecha en sitemap.xml
+const cambiadas = new Set();
+function escribirPagina(archivo, html) {
+  const ruta = path.join(ROOT, archivo);
+  if (fs.readFileSync(ruta, 'utf8') !== html) {
+    fs.writeFileSync(ruta, html, 'utf8');
+    cambiadas.add(archivo);
+  }
+}
+
 function catBg(cat) {
   return CAT_BG[cat] || '#f5f5f5';
 }
@@ -88,7 +103,7 @@ function buildCatalog() {
     return `<article class="shop-card" data-cat="${esc(item.category)}" data-idx="${idx}" tabindex="0" role="button" aria-label="Ver ${esc(item.title)}">
   <div class="shop-visual" style="background:${catBg(item.category)}">
     <span class="shop-badge">${esc(item.badge)}</span>
-    <img class="shop-photo" src="${imgSrc}" alt="${esc(item.title)}" loading="lazy">
+    <img class="shop-photo" src="${imgSrc}" alt="${esc(altSticker(item))}" loading="lazy">
   </div>
   <div class="shop-body">
     <div class="shop-meta">
@@ -105,7 +120,7 @@ function buildCatalog() {
   const placeholder = '<div class="shop-empty">Cargando catálogo...</div>';
   let html = fs.readFileSync(path.join(ROOT, 'catalogo.html'), 'utf8');
   html = inject(html, placeholder, cardsHtml);
-  fs.writeFileSync(path.join(ROOT, 'catalogo.html'), html, 'utf8');
+  escribirPagina('catalogo.html', html);
   console.log(`✓ catalogo.html — ${productos.length} productos pre-renderizados`);
 }
 
@@ -165,7 +180,7 @@ function buildWorks() {
   const placeholder = '<div class="works-empty"><span class="icon">⏳</span><p>Cargando trabajos...</p></div>';
   let html = fs.readFileSync(path.join(ROOT, 'trabajos.html'), 'utf8');
   html = inject(html, placeholder, cardsHtml);
-  fs.writeFileSync(path.join(ROOT, 'trabajos.html'), html, 'utf8');
+  escribirPagina('trabajos.html', html);
   console.log(`✓ trabajos.html  — ${displayItems.length} trabajos pre-renderizados`);
 }
 
@@ -196,7 +211,7 @@ function buildStickerStrip() {
   const si = idx.indexOf(A), ei = idx.indexOf(Z);
   if (si === -1 || ei === -1) { console.warn('⚠️  index.html sin marcadores STICKERS'); return; }
   idx = idx.slice(0, si) + A + '\n' + html + '\n' + Z + idx.slice(ei + Z.length);
-  fs.writeFileSync(path.join(ROOT, 'index.html'), idx, 'utf8');
+  escribirPagina('index.html', idx);
   console.log(`✓ index.html     — ${elegidos.length} stickers en el carrusel`);
 }
 
@@ -264,8 +279,32 @@ function buildRecentWorks() {
   const si = idx.indexOf(A), ei = idx.indexOf(Z);
   if (si === -1 || ei === -1) { console.warn('⚠️  index.html sin marcadores RECIENTES'); return; }
   idx = idx.slice(0, si) + A + '\n' + html + '\n          ' + Z + idx.slice(ei + Z.length);
-  fs.writeFileSync(path.join(ROOT, 'index.html'), idx, 'utf8');
+  escribirPagina('index.html', idx);
   console.log(`✓ index.html     — ${elegidos.length} trabajos recientes`);
+}
+
+// ─── SITEMAP ─────────────────────────────────────────────────────────────────
+
+// Pone la fecha de hoy en <lastmod> de cada página que cambió en este build,
+// así Google sabe que tiene que volver a leerla.
+function actualizarSitemap() {
+  if (!cambiadas.size) { console.log('✓ sitemap.xml — sin cambios'); return; }
+  const ruta = path.join(ROOT, 'sitemap.xml');
+  let xml = fs.readFileSync(ruta, 'utf8');
+  const hoy = new Date().toLocaleDateString('sv-SE', { timeZone: 'America/Argentina/Buenos_Aires' });
+  for (const archivo of cambiadas) {
+    const loc = archivo === 'index.html'
+      ? 'https://www.amandagraficos.store/'
+      : 'https://www.amandagraficos.store/' + archivo;
+    // Busca el <url> de esa página y cambia su <lastmod>
+    const iLoc = xml.indexOf('<loc>' + loc + '</loc>');
+    if (iLoc === -1) continue;
+    const iIni = xml.indexOf('<lastmod>', iLoc) + '<lastmod>'.length;
+    const iFin = xml.indexOf('</lastmod>', iIni);
+    xml = xml.slice(0, iIni) + hoy + xml.slice(iFin);
+  }
+  fs.writeFileSync(ruta, xml, 'utf8');
+  console.log(`✓ sitemap.xml — fecha ${hoy} en: ${[...cambiadas].join(', ')}`);
 }
 
 // ─── MAIN ────────────────────────────────────────────────────────────────────
@@ -275,6 +314,7 @@ try {
   buildWorks();
   buildStickerStrip();
   buildRecentWorks();
+  actualizarSitemap();
   console.log('\n✅ Build completo. Podés hacer git push.');
 } catch (err) {
   console.error('\n❌ Error durante el build:', err.message);
