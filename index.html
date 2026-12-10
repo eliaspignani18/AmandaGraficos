@@ -78,6 +78,14 @@ try{var t=localStorage.getItem('ag-tema');if(t==='light'||t==='dark')document.do
       },
       {
         "@type": "Question",
+        "name": "¿Hay algún costo extra?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Solo la preparación del pedido (embalaje y traslados a la imprenta), en pedidos chicos: $1.950 si el pedido es de hasta $10.000 y $950 si es de hasta $30.000. En pedidos de más de $30.000 no se cobra. La bolsita y la tarjeta ya están incluidas en el precio, y el retiro en Rosario es sin cargo."
+        }
+      },
+      {
+        "@type": "Question",
         "name": "¿Cuánto tarda la producción?",
         "acceptedAnswer": {
           "@type": "Answer",
@@ -621,13 +629,22 @@ try{var t=localStorage.getItem('ag-tema');if(t==='light'||t==='dark')document.do
 
   <section id="precios">
     <div class="shell">
+      <!-- Una sola caja de precios con solapas: Stickers vinilo / Stickers DTF / DTF textil -->
       <article class="card prices-box">
+        <div class="prices-tabs" role="tablist" aria-label="Productos">
+          <button type="button" class="prices-tab prices-tab--active" role="tab" aria-selected="true" data-panel="vinilo">Stickers vinilo</button>
+          <button type="button" class="prices-tab" role="tab" aria-selected="false" data-panel="dtf">Stickers DTF</button>
+          <button type="button" class="prices-tab" role="tab" aria-selected="false" data-panel="textil">DTF textil</button>
+        </div>
+
+        <div class="prices-panel" role="tabpanel" data-panel="vinilo">
         <div style="text-align: center;">
           <h2>Stickers vinilo</h2>
           <p class="prices-intro">Valores de referencia. Otros tamaños y formas se cotizan aparte. ¿Necesitás más cantidad? Consultanos por precio mayorista.</p>
           <div class="vinyl-toggle" role="group" aria-label="Tipo de vinilo">
             <button type="button" class="vinyl-btn vinyl-btn--active" data-material="blanco" aria-pressed="true">Vinilo blanco</button>
             <button type="button" class="vinyl-btn" data-material="holografico" aria-pressed="false">Vinilo holográfico ✨</button>
+            <button type="button" class="vinyl-btn" data-material="laca" aria-pressed="false">Con laca sectorizada 💎</button>
           </div>
         </div>
         <div class="price-grid price-grid--4">
@@ -671,11 +688,12 @@ try{var t=localStorage.getItem('ag-tema');if(t==='light'||t==='dark')document.do
           </div>
         </div>
         <div class="prices-foot">
+          <p class="prices-prep">Pedidos de menos de $30.000 suman preparación del pedido (embalaje y traslados): $1.950 hasta $10.000 y $950 hasta $30.000. Más de $30.000, sin cargo.</p>
           <button class="cta" onclick="stkrOpenModal()">Cotizar mi pedido</button>
         </div>
-      </article>
+        </div>
 
-      <article class="card prices-box" style="margin-top:24px">
+        <div class="prices-panel" role="tabpanel" data-panel="dtf" id="stickers-dtf" hidden>
         <div style="text-align: center;">
           <h2>Stickers DTF</h2>
           <p class="prices-intro">Calidad premium, un paso arriba del vinilo: colores más vivos y máxima definición. Ideales para ropa, telas y superficies especiales. ¿Necesitás más cantidad? Consultanos por precio mayorista.</p>
@@ -713,7 +731,62 @@ try{var t=localStorage.getItem('ag-tema');if(t==='light'||t==='dark')document.do
           </div>
         </div>
         <div class="prices-foot">
+          <p class="prices-prep">Pedidos de menos de $30.000 suman preparación del pedido (embalaje y traslados): $1.950 hasta $10.000 y $950 hasta $30.000. Más de $30.000, sin cargo.</p>
           <a class="cta" href="https://wa.me/5493417481079?text=Hola!%20Quiero%20pedir%20stickers%20DTF.%20El%20dise%C3%B1o%20es%20para%3A%20___" target="_blank" rel="noreferrer">Pedir stickers DTF</a>
+        </div>
+        </div>
+
+        <div class="prices-panel" role="tabpanel" data-panel="textil" id="dtf-textil" hidden>
+        <div style="text-align: center;">
+          <h2>DTF textil</h2>
+          <p class="prices-intro">Transfers para planchar sobre remeras, buzos, gorras y bolsas de tela. Te mandamos el transfer listo: lo planchás vos o tu estampador. Colores vivos, sirve en telas claras y oscuras. Ancho máximo 58 cm. Podés mezclar diseños distintos del mismo tamaño.</p>
+        </div>
+        <div class="price-grid price-grid--4">
+          <div class="price-card">
+            <h3>Logo</h3><p class="size">8 cm × 8 cm · pecho, gorras</p>
+            <p class="price-min">mínimo 30 unidades</p>
+            <ul class="price-list" data-tx="8x8">
+              <li data-qty="30"><span class="price-qty">30 unidades</span> <strong></strong> <span class="price-unit"></span></li>
+              <li data-qty="50"><span class="price-qty">50 unidades</span> <strong></strong> <span class="price-unit"></span></li>
+              <li data-qty="100"><span class="price-qty">100 unidades</span> <strong></strong> <span class="price-unit"></span></li>
+            </ul>
+          </div>
+          <div class="price-card">
+            <h3>Mediano</h3><p class="size">15 cm × 20 cm · frente</p>
+            <p class="price-min">mínimo 6 unidades</p>
+            <ul class="price-list" data-tx="15x20">
+              <li data-qty="6"><span class="price-qty">6 unidades</span> <strong></strong> <span class="price-unit"></span></li>
+              <li data-qty="10"><span class="price-qty">10 unidades</span> <strong></strong> <span class="price-unit"></span></li>
+              <li data-qty="20"><span class="price-qty">20 unidades</span> <strong></strong> <span class="price-unit"></span></li>
+              <li data-qty="30"><span class="price-qty">30 unidades</span> <strong></strong> <span class="price-unit"></span></li>
+            </ul>
+          </div>
+          <div class="price-card">
+            <h3>A4</h3><p class="size">21 cm × 30 cm · frente grande</p>
+            <p class="price-min">mínimo 2 unidades</p>
+            <ul class="price-list" data-tx="21x30">
+              <li data-qty="2"><span class="price-qty">2 unidades</span> <strong></strong> <span class="price-unit"></span></li>
+              <li data-qty="5"><span class="price-qty">5 unidades</span> <strong></strong> <span class="price-unit"></span></li>
+              <li data-qty="10"><span class="price-qty">10 unidades</span> <strong></strong> <span class="price-unit"></span></li>
+              <li data-qty="20"><span class="price-qty">20 unidades</span> <strong></strong> <span class="price-unit"></span></li>
+            </ul>
+          </div>
+          <div class="price-card">
+            <h3>Espalda</h3><p class="size">28 cm × 40 cm · espalda</p>
+            <p class="price-min">mínimo 2 unidades</p>
+            <ul class="price-list" data-tx="28x40">
+              <li data-qty="2"><span class="price-qty">2 unidades</span> <strong></strong> <span class="price-unit"></span></li>
+              <li data-qty="5"><span class="price-qty">5 unidades</span> <strong></strong> <span class="price-unit"></span></li>
+              <li data-qty="10"><span class="price-qty">10 unidades</span> <strong></strong> <span class="price-unit"></span></li>
+              <li data-qty="20"><span class="price-qty">20 unidades</span> <strong></strong> <span class="price-unit"></span></li>
+            </ul>
+          </div>
+        </div>
+        <p class="prices-intro" style="text-align:center;margin-top:var(--space-3)"><strong>¿Tenés una marca de ropa?</strong> También vendemos por metro (58 cm de ancho) para que armes tu propio rollo. Consultanos el precio por WhatsApp.</p>
+        <div class="prices-foot">
+          <p class="prices-prep">Pedidos de menos de $30.000 suman preparación del pedido (embalaje y traslados): $1.950 hasta $10.000 y $950 hasta $30.000. Más de $30.000, sin cargo.</p>
+          <a class="cta" href="https://wa.me/5493417481079?text=Hola!%20Quiero%20pedir%20DTF%20textil.%20Tama%C3%B1o%3A%20___%20Cantidad%3A%20___" target="_blank" rel="noreferrer">Pedir DTF textil</a>
+        </div>
         </div>
       </article>
     </div>
@@ -732,6 +805,13 @@ try{var t=localStorage.getItem('ag-tema');if(t==='light'||t==='dark')document.do
             <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
           </summary>
           <p class="faq-body">Sí, despachamos por Correo Argentino, OCA y Andreani a todo el país. También podés retirar personalmente en Rosario sin cargo.</p>
+        </details>
+        <details class="faq-item">
+          <summary>
+            ¿Hay algún costo extra?
+            <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
+          <p class="faq-body">Solo la preparación del pedido (embalaje y traslados a la imprenta), en pedidos chicos: $1.950 si el pedido es de hasta $10.000 y $950 si es de hasta $30.000. En pedidos de más de $30.000 no se cobra. La bolsita y la tarjeta ya están incluidas en el precio, y el retiro en Rosario es sin cargo.</p>
         </details>
         <details class="faq-item">
           <summary>
@@ -1086,6 +1166,10 @@ document.querySelectorAll('[data-carousel]').forEach(function(carousel) {
         <span class="stkr-size-name">Holográfico ✨</span>
         <span class="stkr-size-dim">tornasolado</span>
       </button>
+      <button class="stkr-size-btn" data-material="laca">
+        <span class="stkr-size-name">Con laca 💎</span>
+        <span class="stkr-size-dim">sectorizada</span>
+      </button>
     </div>
 
     <div class="stkr-sizes stkr-sizes--4">
@@ -1196,20 +1280,22 @@ document.querySelectorAll('[data-carousel]').forEach(function(carousel) {
   // Paquete por ítem (bolsita + tarjeta). TIENE QUE SER IGUAL a ST_BOLSA de Gestión y a BOLSA de app.js.
   const BOLSA = { "Mini (3×3 cm)": 263, "Chico (5×5 cm)": 263, "Mediano (10×10 cm)": 408, "Grande (15×15 cm)": 408 };
 
-  // Vinilo holográfico: mismos tamaños y cantidades, precio escalado por el costo del m²
-  // (igual que en AmandaGestion). Si cambia un costo, actualizar solo estos dos valores.
-  const COSTO_M2 = { blanco: 25400, holografico: 37000 };
+  // Vinilo holográfico y con laca sectorizada: mismos tamaños y cantidades, precio escalado por el costo
+  // del m² (igual que en AmandaGestion, ST_COSTO_M2). Si cambia un costo, actualizar solo estos valores.
+  const COSTO_M2 = { blanco: 25400, holografico: 37000, laca: 33500 };
 
   function tablaDe(size, material) {
     const base = PRICE_TABLE[size];
-    if (material !== "holografico") return base;
-    const f = COSTO_M2.holografico / COSTO_M2.blanco;
+    if (!COSTO_M2[material] || material === "blanco") return base;
+    const f = COSTO_M2[material] / COSTO_M2.blanco;
     const r10 = function (v) { return Math.round(v / 10) * 10; };
     return base.map(function (t) { return { qty: t.qty, price: r10(t.price * f), list: r10(t.list * f) }; });
   }
 
   function nombreItem(item) {
-    return item.material === "holografico" ? item.size + " holográfico" : item.size;
+    if (item.material === "holografico") return item.size + " holográfico";
+    if (item.material === "laca") return item.size + " con laca sectorizada";
+    return item.size;
   }
 
   let currentSize = "Chico (5×5 cm)";
@@ -1262,6 +1348,61 @@ document.querySelectorAll('[data-carousel]').forEach(function(carousel) {
       });
     });
   }
+
+  // Solapas de la caja de precios. Con #stickers-dtf o #dtf-textil en el link se abre esa solapa.
+  function abrirSolapaPrecios(panel) {
+    document.querySelectorAll(".prices-tab").forEach(function (t) {
+      const on = t.dataset.panel === panel;
+      t.classList.toggle("prices-tab--active", on);
+      t.setAttribute("aria-selected", on ? "true" : "false");
+    });
+    document.querySelectorAll(".prices-panel").forEach(function (p) { p.hidden = p.dataset.panel !== panel; });
+  }
+  document.querySelectorAll(".prices-tab").forEach(function (t) {
+    t.addEventListener("click", function () { abrirSolapaPrecios(t.dataset.panel); });
+  });
+  function solapaDesdeHash() {
+    const h = location.hash;
+    if (h === "#dtf-textil") abrirSolapaPrecios("textil");
+    else if (h === "#stickers-dtf") abrirSolapaPrecios("dtf");
+    else return;
+    document.getElementById("precios").scrollIntoView();
+  }
+  window.addEventListener("hashchange", solapaDesdeHash);
+  solapaDesdeHash();
+
+  // DTF textil: precio = metros de rollo (Once Again, 58 cm de ancho) × costo × multiplicador.
+  // TIENE QUE SER IGUAL a AmandaGestion (cotizarTXCalc: TX_MIN_LARGO_CM, multiplicador 2,97, costo por metro).
+  const TX_COSTO_METRO = 10000;   // Once Again, sin IVA, por metro lineal (10/12/2026)
+  const TX_MULT        = 2.97;
+  const TX_MIN_CM      = 50;      // mínimo de referencia: medio metro
+  const TX_ANCHO_CM    = 58;
+  const TX_SEP_CM      = 1;
+  function txAcomodar(w, h, cant) {
+    let mejor = null;
+    [[w, h], [h, w]].forEach(function (d) {
+      if (d[0] > TX_ANCHO_CM) return;
+      const porFila = Math.max(1, Math.floor((TX_ANCHO_CM + TX_SEP_CM) / (d[0] + TX_SEP_CM)));
+      const filas   = Math.ceil(cant / porFila);
+      const largo   = filas * d[1] + (filas - 1) * TX_SEP_CM;
+      if (!mejor || largo < mejor) mejor = largo;
+    });
+    return mejor;
+  }
+  function txPrecio(w, h, cant) {
+    const largo = Math.max(txAcomodar(w, h, cant), TX_MIN_CM);
+    const costo = Math.round(largo / 100 * TX_COSTO_METRO);
+    return Math.round(costo * TX_MULT / 10) * 10;
+  }
+  document.querySelectorAll(".price-list[data-tx]").forEach(function (ul) {
+    const m = ul.dataset.tx.split("x").map(Number);
+    ul.querySelectorAll("li[data-qty]").forEach(function (li) {
+      const q = +li.dataset.qty;
+      const p = txPrecio(m[0], m[1], q);
+      li.querySelector("strong").textContent = fmt(p);
+      li.querySelector(".price-unit").textContent = fmt(Math.round(p / q)) + " c/u";
+    });
+  });
 
   // "desde $X · 10 u." de los botones de tamaño del cotizador
   function renderDesde() {
@@ -1398,7 +1539,7 @@ document.querySelectorAll('[data-carousel]').forEach(function(carousel) {
     });
   });
 
-  // Vinilo blanco / holográfico: los botones de la lista de precios y los del cotizador van sincronizados
+  // Vinilo blanco / holográfico / laca: los botones de la lista de precios y los del cotizador van sincronizados
   document.querySelectorAll(".vinyl-btn, .stkr-size-btn[data-material]").forEach(function (btn) {
     btn.addEventListener("click", function () { setMaterial(btn.dataset.material); });
   });
