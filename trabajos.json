@@ -1,5 +1,29 @@
 [
   {
+    "file": "stickers-vt-security-libro.webp",
+    "title": "800 stickers para un libro · VT Security",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Stickers de ciberseguridad para la presentación del libro de VT Security, en vinilo blanco mate con corte por silueta. Listos en bolsitas para regalar."
+  },
+  {
+    "file": "senaladores-vt-security-libro.webp",
+    "title": "Señaladores doble faz · VT Security",
+    "category": "tarjeteria",
+    "badge": "Tarjetería",
+    "group": "tarjeteria",
+    "desc": "100 señaladores en papel mate, con 6 dorsos distintos, para acompañar el libro en su presentación."
+  },
+  {
+    "file": "tarjetas-vt-security-libro.webp",
+    "title": "Tarjetas personales · VT Security",
+    "category": "tarjeteria",
+    "badge": "Tarjetería",
+    "group": "tarjeteria",
+    "desc": "Tarjetas doble faz con QR, en papel mate, para la presentación del libro."
+  },
+  {
     "file": "stickers-vittorio-laca-sectorizada-1.webp",
     "title": "Stickers con laca sectorizada · Vittorio The Club",
     "category": "stickers",
