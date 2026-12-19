@@ -3181,3 +3181,16 @@ h3, h4 {
   .prices-tabs { flex-wrap: nowrap; gap: 6px; }
   .prices-tab { flex: 1; padding: 8px 4px; font-size: 0.9rem; line-height: 1.1; }
 }
+
+/* Medidas intermedias (19/12/2026): botones compactos del cotizador y tabla "Otras medidas" */
+.stkr-more-label { font-size: 0.8rem; font-weight: 700; margin: -8px 0 8px; opacity: .75; }
+.stkr-sizes--5 { grid-template-columns: repeat(5, 1fr); gap: 8px; }
+@media (max-width: 560px) { .stkr-sizes--5 { grid-template-columns: repeat(3, 1fr); } }
+.stkr-size-btn--compact { padding: 10px 6px; }
+.stkr-size-btn--compact .stkr-size-from { font-size: 0.7rem; }
+.more-sizes { margin-top: 20px; text-align: center; }
+.more-sizes h3 { margin: 0 0 8px; }
+.more-sizes table { width: 100%; max-width: 640px; margin: 0 auto; border-collapse: collapse; font-size: 0.92rem; }
+.more-sizes th, .more-sizes td { padding: 8px 10px; border-bottom: 1px solid rgba(0,0,0,.12); }
+.more-sizes th { font-size: 0.78rem; text-transform: uppercase; letter-spacing: .04em; opacity: .7; }
+.more-sizes td:first-child { font-weight: 700; text-align: left; }

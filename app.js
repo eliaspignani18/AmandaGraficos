@@ -151,11 +151,13 @@
         "Chico (5×5 cm)":     20,
         "Mediano (10×10 cm)": 10,
         "Grande (15×15 cm)":   5,
+        "4×4 cm": 30, "6×6 cm": 15, "7×7 cm": 10, "8×8 cm": 10, "9×9 cm": 10,   // medidas intermedias (19/12)
       },
       dtf: {
         "Mini (3×3 cm)":      35,   // DTF: los mismos que publica la página de inicio
         "Chico (5×5 cm)":     14,
         "Mediano (10×10 cm)":  3,
+        "4×4 cm": 20, "6×6 cm": 9, "7×7 cm": 6, "8×8 cm": 5, "9×9 cm": 5,   // = primera escala de DTF_PRICE_TABLE
       }
     };
 
@@ -205,6 +207,47 @@
         { qty: 200, price: 164470, list: 290740 },
         { qty: 500, price: 370080, list: 726840 },
       ],
+      // Medidas intermedias (19/12/2026), iguales a ST_PRICE_TABLE de AmandaGestion
+      "4×4 cm": [
+        { qty: 10 , price: 2040  , list: 2460 },
+        { qty: 20 , price: 3660  , list: 4930 },
+        { qty: 50 , price: 9130  , list: 12290 },
+        { qty: 100, price: 16800 , list: 24600 },
+        { qty: 200, price: 32740 , list: 49120 },
+        { qty: 500, price: 73780 , list: 122820 },
+      ],
+      "6×6 cm": [
+        { qty: 10 , price: 4210  , list: 5300 },
+        { qty: 20 , price: 7620  , list: 10600 },
+        { qty: 50 , price: 19020 , list: 26500 },
+        { qty: 100, price: 35190 , list: 52940 },
+        { qty: 200, price: 68190 , list: 105940 },
+        { qty: 500, price: 153610, list: 264910 },
+      ],
+      "7×7 cm": [
+        { qty: 10 , price: 5390  , list: 7070 },
+        { qty: 20 , price: 9820  , list: 14110 },
+        { qty: 50 , price: 24500 , list: 35280 },
+        { qty: 100, price: 45600 , list: 70430 },
+        { qty: 200, price: 87790 , list: 141090 },
+        { qty: 500, price: 197720, list: 352820 },
+      ],
+      "8×8 cm": [
+        { qty: 10 , price: 7220  , list: 9840 },
+        { qty: 20 , price: 13270 , list: 19680 },
+        { qty: 50 , price: 33070 , list: 49160 },
+        { qty: 100, price: 61950 , list: 98160 },
+        { qty: 200, price: 118450, list: 196710 },
+        { qty: 500, price: 266690, list: 491860 },
+      ],
+      "9×9 cm": [
+        { qty: 10 , price: 8370  , list: 11840 },
+        { qty: 20 , price: 15510 , list: 23700 },
+        { qty: 50 , price: 38630 , list: 59230 },
+        { qty: 100, price: 72850 , list: 118350 },
+        { qty: 200, price: 138270, list: 237020 },
+        { qty: 500, price: 311230, list: 592630 },
+      ],
       "Grande (15×15 cm)": [
         { qty: 10,  price: 21730,  list: 32330 },
         { qty: 20,  price: 41140,  list: 64550 },
@@ -216,7 +259,7 @@
     };
 
     // Paquete por ítem (bolsita + tarjeta, vinilo y DTF), igual que en Gestión: va incluida en el precio que se muestra
-    const BOLSA = { "Mini (3×3 cm)": 263, "Chico (5×5 cm)": 263, "Mediano (10×10 cm)": 408, "Grande (15×15 cm)": 408 };
+    const BOLSA = { "Mini (3×3 cm)": 263, "4×4 cm": 263, "Chico (5×5 cm)": 263, "6×6 cm": 263, "7×7 cm": 263, "8×8 cm": 408, "9×9 cm": 408, "Mediano (10×10 cm)": 408, "Grande (15×15 cm)": 408 };
 
     const DTF_PRICE_TABLE = {
       "Mini (3×3 cm)": [
@@ -245,6 +288,46 @@
         { qty: 100, price: 163100, list: 234400 },
         { qty: 250, price: 379700, list: 379700 },
       ],
+    // Medidas intermedias (19/12/2026), iguales a ST_DTF_PRICE_TABLE de AmandaGestion
+      "4×4 cm": [
+        { qty: 20 , price: 5000  , list: 6400 },
+        { qty: 50 , price: 12400 , list: 16400 },
+        { qty: 100, price: 22800 , list: 31000 },
+        { qty: 200, price: 44400 , list: 44400 },
+        { qty: 500, price: 106700, list: 106700 },
+      ],
+      "6×6 cm": [
+        { qty: 9  , price: 5300  , list: 6700 },
+        { qty: 20 , price: 11300 , list: 14800 },
+        { qty: 50 , price: 28100 , list: 37800 },
+        { qty: 100, price: 52100 , list: 72800 },
+        { qty: 200, price: 101000, list: 101000 },
+        { qty: 500, price: 243600, list: 243600 },
+      ],
+      "7×7 cm": [
+        { qty: 6  , price: 5400  , list: 6800 },
+        { qty: 10 , price: 8900  , list: 11300 },
+        { qty: 20 , price: 17100 , list: 22400 },
+        { qty: 50 , price: 42200 , list: 57200 },
+        { qty: 100, price: 79000 , list: 111200 },
+        { qty: 250, price: 187900, list: 187900 },
+      ],
+      "8×8 cm": [
+        { qty: 5  , price: 5200  , list: 6600 },
+        { qty: 10 , price: 10400 , list: 13400 },
+        { qty: 20 , price: 19800 , list: 26100 },
+        { qty: 50 , price: 48600 , list: 66400 },
+        { qty: 100, price: 91900 , list: 130300 },
+        { qty: 250, price: 217100, list: 217100 },
+      ],
+      "9×9 cm": [
+        { qty: 5  , price: 5700  , list: 7200 },
+        { qty: 10 , price: 11200 , list: 14500 },
+        { qty: 20 , price: 21400 , list: 28400 },
+        { qty: 50 , price: 52000 , list: 71600 },
+        { qty: 100, price: 99500 , list: 142000 },
+        { qty: 250, price: 233300, list: 233300 },
+      ],
     };
 
     // Desde esta cantidad el precio es mayorista y se pasa por WhatsApp (sale de Gestión)
@@ -252,8 +335,8 @@
 
     let currentMaterial = 'vinilo';
 
-    const VINILO_SIZES = ["Mini (3×3 cm)", "Chico (5×5 cm)", "Mediano (10×10 cm)", "Grande (15×15 cm)", "A consultar"];
-    const DTF_SIZES    = ["Mini (3×3 cm)", "Chico (5×5 cm)", "Mediano (10×10 cm)", "A consultar"];
+    const VINILO_SIZES = ["Mini (3×3 cm)", "4×4 cm", "Chico (5×5 cm)", "6×6 cm", "7×7 cm", "8×8 cm", "9×9 cm", "Mediano (10×10 cm)", "Grande (15×15 cm)", "A consultar"];
+    const DTF_SIZES    = ["Mini (3×3 cm)", "4×4 cm", "Chico (5×5 cm)", "6×6 cm", "7×7 cm", "8×8 cm", "9×9 cm", "Mediano (10×10 cm)", "A consultar"];
 
     function setMaterial(mat) {
       currentMaterial = mat;

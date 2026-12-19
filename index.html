@@ -687,6 +687,13 @@ try{var t=localStorage.getItem('ag-tema');if(t==='light'||t==='dark')document.do
             </ul>
           </div>
         </div>
+        <div class="more-sizes">
+          <h3>Otras medidas</h3>
+          <table>
+            <thead><tr><th>Medida</th><th>Mínimo</th><th>50 u.</th><th>100 u.</th></tr></thead>
+            <tbody id="viniloMasMedidas"></tbody>
+          </table>
+        </div>
         <div class="prices-foot">
           <p class="prices-prep">Pedidos de menos de $30.000 suman preparación del pedido (embalaje y traslados): $1.950 hasta $10.000 y $950 hasta $30.000. Más de $30.000, sin cargo.</p>
           <button class="cta" onclick="stkrOpenModal()">Cotizar mi pedido</button>
@@ -729,6 +736,20 @@ try{var t=localStorage.getItem('ag-tema');if(t==='light'||t==='dark')document.do
               <li><span class="price-qty">50 unidades</span> <span class="price-original">$117.608</span> <strong>$84.808</strong> <span class="price-off">28% off</span></li>
             </ul>
           </div>
+        </div>
+        <!-- Escrita a mano con el paquete sumado (igual que la lista DTF de arriba). Sale de DTF_PRICE_TABLE de app.js / Gestión. -->
+        <div class="more-sizes">
+          <h3>Otras medidas</h3>
+          <table>
+            <thead><tr><th>Medida</th><th>Mínimo</th><th>50 u.</th><th>100 u.</th></tr></thead>
+            <tbody>
+              <tr><td>4 × 4 cm</td><td>20 u. · $5.263</td><td>$12.663</td><td>$23.063</td></tr>
+              <tr><td>6 × 6 cm</td><td>9 u. · $5.563</td><td>$28.363</td><td>$52.363</td></tr>
+              <tr><td>7 × 7 cm</td><td>6 u. · $5.663</td><td>$42.463</td><td>$79.263</td></tr>
+              <tr><td>8 × 8 cm</td><td>5 u. · $5.608</td><td>$49.008</td><td>$92.308</td></tr>
+              <tr><td>9 × 9 cm</td><td>5 u. · $6.108</td><td>$52.408</td><td>$99.908</td></tr>
+            </tbody>
+          </table>
         </div>
         <div class="prices-foot">
           <p class="prices-prep">Pedidos de menos de $30.000 suman preparación del pedido (embalaje y traslados): $1.950 hasta $10.000 y $950 hasta $30.000. Más de $30.000, sin cargo.</p>
@@ -1194,6 +1215,29 @@ document.querySelectorAll('[data-carousel]').forEach(function(carousel) {
         <span class="stkr-size-from">desde $22.130 · 10 u.</span>
       </button>
     </div>
+    <p class="stkr-more-label">Otras medidas</p>
+    <div class="stkr-sizes stkr-sizes--5">
+      <button class="stkr-size-btn stkr-size-btn--compact" data-size="4×4 cm">
+        <span class="stkr-size-name">4 × 4 cm</span>
+        <span class="stkr-size-from"></span>
+      </button>
+      <button class="stkr-size-btn stkr-size-btn--compact" data-size="6×6 cm">
+        <span class="stkr-size-name">6 × 6 cm</span>
+        <span class="stkr-size-from"></span>
+      </button>
+      <button class="stkr-size-btn stkr-size-btn--compact" data-size="7×7 cm">
+        <span class="stkr-size-name">7 × 7 cm</span>
+        <span class="stkr-size-from"></span>
+      </button>
+      <button class="stkr-size-btn stkr-size-btn--compact" data-size="8×8 cm">
+        <span class="stkr-size-name">8 × 8 cm</span>
+        <span class="stkr-size-from"></span>
+      </button>
+      <button class="stkr-size-btn stkr-size-btn--compact" data-size="9×9 cm">
+        <span class="stkr-size-name">9 × 9 cm</span>
+        <span class="stkr-size-from"></span>
+      </button>
+    </div>
 
     <div class="stkr-presets">
       <button class="stkr-preset stkr-preset--active" data-qty="10">10</button>
@@ -1264,6 +1308,47 @@ document.querySelectorAll('[data-carousel]').forEach(function(carousel) {
       { qty: 200, price: 164470, list: 290740 },
       { qty: 500, price: 370080, list: 726840 },
     ],
+    // Medidas intermedias (19/12/2026), iguales a ST_PRICE_TABLE de AmandaGestion
+    "4×4 cm": [
+      { qty: 10 , price: 2040  , list: 2460 },
+      { qty: 20 , price: 3660  , list: 4930 },
+      { qty: 50 , price: 9130  , list: 12290 },
+      { qty: 100, price: 16800 , list: 24600 },
+      { qty: 200, price: 32740 , list: 49120 },
+      { qty: 500, price: 73780 , list: 122820 },
+    ],
+    "6×6 cm": [
+      { qty: 10 , price: 4210  , list: 5300 },
+      { qty: 20 , price: 7620  , list: 10600 },
+      { qty: 50 , price: 19020 , list: 26500 },
+      { qty: 100, price: 35190 , list: 52940 },
+      { qty: 200, price: 68190 , list: 105940 },
+      { qty: 500, price: 153610, list: 264910 },
+    ],
+    "7×7 cm": [
+      { qty: 10 , price: 5390  , list: 7070 },
+      { qty: 20 , price: 9820  , list: 14110 },
+      { qty: 50 , price: 24500 , list: 35280 },
+      { qty: 100, price: 45600 , list: 70430 },
+      { qty: 200, price: 87790 , list: 141090 },
+      { qty: 500, price: 197720, list: 352820 },
+    ],
+    "8×8 cm": [
+      { qty: 10 , price: 7220  , list: 9840 },
+      { qty: 20 , price: 13270 , list: 19680 },
+      { qty: 50 , price: 33070 , list: 49160 },
+      { qty: 100, price: 61950 , list: 98160 },
+      { qty: 200, price: 118450, list: 196710 },
+      { qty: 500, price: 266690, list: 491860 },
+    ],
+    "9×9 cm": [
+      { qty: 10 , price: 8370  , list: 11840 },
+      { qty: 20 , price: 15510 , list: 23700 },
+      { qty: 50 , price: 38630 , list: 59230 },
+      { qty: 100, price: 72850 , list: 118350 },
+      { qty: 200, price: 138270, list: 237020 },
+      { qty: 500, price: 311230, list: 592630 },
+    ],
     "Grande (15×15 cm)": [
       { qty: 10,  price: 21730,  list: 32330 },
       { qty: 20,  price: 41140,  list: 64550 },
@@ -1274,11 +1359,14 @@ document.querySelectorAll('[data-carousel]').forEach(function(carousel) {
     ],
   };
 
+  // Mínimos por tamaño (acordados el 25/11; medidas intermedias el 19/12). IGUALES a MINS.vinilo de app.js.
+  const MINIMOS = { "Mini (3×3 cm)": 50, "4×4 cm": 30, "Chico (5×5 cm)": 20, "6×6 cm": 15, "7×7 cm": 10, "8×8 cm": 10, "9×9 cm": 10, "Mediano (10×10 cm)": 10, "Grande (15×15 cm)": 5 };
+
   // Desde esta cantidad por ítem el precio es mayorista y se pasa por WhatsApp (sale de Gestión)
   const MAYORISTA_DESDE = 200;
 
   // Paquete por ítem (bolsita + tarjeta). TIENE QUE SER IGUAL a ST_BOLSA de Gestión y a BOLSA de app.js.
-  const BOLSA = { "Mini (3×3 cm)": 263, "Chico (5×5 cm)": 263, "Mediano (10×10 cm)": 408, "Grande (15×15 cm)": 408 };
+  const BOLSA = { "Mini (3×3 cm)": 263, "4×4 cm": 263, "Chico (5×5 cm)": 263, "6×6 cm": 263, "7×7 cm": 263, "8×8 cm": 408, "9×9 cm": 408, "Mediano (10×10 cm)": 408, "Grande (15×15 cm)": 408 };
 
   // Vinilo holográfico y con laca sectorizada: mismos tamaños y cantidades, precio escalado por el costo
   // del m² (igual que en AmandaGestion, ST_COSTO_M2). Si cambia un costo, actualizar solo estos valores.
@@ -1336,6 +1424,12 @@ document.querySelectorAll('[data-carousel]').forEach(function(carousel) {
 
   // Lista de precios de la sección "Stickers vinilo": se reescribe según el vinilo elegido
   function renderPriceBox() {
+    const tb = document.getElementById("viniloMasMedidas");
+    if (tb) tb.innerHTML = ["4×4 cm", "6×6 cm", "7×7 cm", "8×8 cm", "9×9 cm"].map(function (size) {
+      const min = MINIMOS[size];
+      return "<tr><td>" + size.replace("×", " × ") + "</td><td>" + min + " u. · " + fmt(calcPrice(size, min, currentMaterial).total) + "</td><td>" +
+        fmt(calcPrice(size, 50, currentMaterial).total) + "</td><td>" + fmt(calcPrice(size, 100, currentMaterial).total) + "</td></tr>";
+    }).join("");
     document.querySelectorAll(".price-list[data-size]").forEach(function (ul) {
       // Mismo cálculo que el cotizador y que Gestión (bolsa incluida), así el número coincide
       ul.querySelectorAll("li").forEach(function (li) {
@@ -1409,7 +1503,7 @@ document.querySelectorAll('[data-carousel]').forEach(function(carousel) {
     document.querySelectorAll(".stkr-size-btn[data-size]").forEach(function (btn) {
       const el = btn.querySelector(".stkr-size-from");
       // desde el mínimo de cada tamaño (acordado el 25/11, igual que el carrito del catálogo)
-      const min = { "Mini (3×3 cm)": 50, "Chico (5×5 cm)": 20, "Mediano (10×10 cm)": 10, "Grande (15×15 cm)": 5 }[btn.dataset.size] || 10;
+      const min = MINIMOS[btn.dataset.size] || 10;
       if (el) el.textContent = "desde " + fmt(calcPrice(btn.dataset.size, min, currentMaterial).total) + " · " + min + " u.";
     });
   }
