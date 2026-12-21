@@ -1,5 +1,37 @@
 [
   {
+    "file": "pedidos-bolsitas-holograficas.webp",
+    "title": "Pedidos listos en bolsitas holográficas",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Así salen los pedidos de la semana: cada cliente con sus stickers en una bolsita holográfica con cierre, lista para entregar."
+  },
+  {
+    "file": "stickers-toppers-cumple-30-sara-4.webp",
+    "title": "Stickers con memes y frases · cumple 30 de Sara",
+    "category": "candy-bar",
+    "badge": "Candy bar",
+    "group": "candy-bar",
+    "desc": "Fotos de chiquita, memes argentinos y frases a medida, troquelados con borde blanco para decorar los vasos de la fiesta."
+  },
+  {
+    "file": "stickers-dtf-uv-quorum.webp",
+    "title": "Logos en DTF UV transparente · Quorum Negocios Inmobiliarios",
+    "category": "produccion",
+    "badge": "Producción",
+    "group": "produccion",
+    "desc": "Logo en azul y en blanco, en DTF UV sin fondo: se pegan en vidrio, notebooks o termos y solo queda el logo."
+  },
+  {
+    "file": "stickers-vinilo-quorum.webp",
+    "title": "Stickers de vinilo con la forma del logo · Quorum Negocios Inmobiliarios",
+    "category": "stickers",
+    "badge": "Stickers",
+    "group": "stickers",
+    "desc": "Fondo azul y logo blanco, troquelados siguiendo la silueta del edificio. Junto con los DTF transparentes del mismo logo."
+  },
+  {
     "file": "stickers-toppers-cumple-30-sara-1.webp",
     "title": "Stickers y toppers de sorbete · cumple 30 de Sara",
     "category": "candy-bar",
