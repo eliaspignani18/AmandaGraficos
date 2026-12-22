@@ -2805,7 +2805,7 @@ try{var t=localStorage.getItem('ag-tema');if(t==='light'||t==='dark')document.do
         <a href="trabajos.html">Trabajos</a>
       </div>
     </div>
-    <div class="fv2-meta"><span class="script">Hecho con cariño en Rosario · desde 2018</span><span>© 2026 Amanda Gráficos</span></div>
+    <div class="fv2-meta"><span class="script">Hecho con cariño en Rosario · desde 2018</span><span>© <span class="anio-actual">2026</span> Amanda Gráficos</span><script>document.querySelectorAll('.anio-actual').forEach(function(e){e.textContent=new Date().getFullYear();});</script></div>
   </div>
 </footer>
 

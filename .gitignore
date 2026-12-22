@@ -2,3 +2,10 @@
 images/trabajos/descartadas/
 images/trabajos/originales-jpg/
 images/originales-png/
+
+# Archivos internos: quedan en la compu, no se publican en la web (22/12/2026)
+CLAUDE.md
+codigo.md
+packs-marketing-*.md
+*.zip
+amanda graficos png.png
