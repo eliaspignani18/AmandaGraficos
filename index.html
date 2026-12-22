@@ -1,8 +1,6 @@
 <!DOCTYPE html>
-<html lang="es" data-theme="dark">
+<html lang="es" data-theme="light">
 <head>
-<script>/* modo claro/oscuro: aplica lo elegido antes de dibujar la página (sin parpadeo) */
-try{var t=localStorage.getItem('ag-tema');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0NZM3CS0M6"></script>
 <script>
@@ -30,8 +28,9 @@ try{var t=localStorage.getItem('ag-tema');if(t==='light'||t==='dark')document.do
   <meta property="og:locale" content="es_AR">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Instrument+Serif:ital@1&family=Space+Mono:wght@700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="estilos.css">
+  <link rel="stylesheet" href="marca.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -160,13 +159,15 @@ try{var t=localStorage.getItem('ag-tema');if(t==='light'||t==='dark')document.do
     </div>
     <div class="hero-overlay">
       <div class="hero-copy">
-        <span class="eyebrow">Stickers y diseño gráfico en Rosario · desde 2018</span>
-        <h1>Diseñamos lo que <span class="accent">se te ocurra</span></h1>
+        <img src="images/gato.webp" alt="" class="hero-gato" aria-hidden="true">
+        <span class="eyebrow">Rosario · desde 2018</span>
+        <h1>Diseñamos lo que <span class="accent"><span class="serif">se te</span> ocurra</span></h1>
         <p>Stickers, candy bar, vinilos, banners, tarjetería y más.<br>Cada pedido, pensado y charlado.</p>
         <div class="hero-actions">
           <a class="cta" href="catalogo.html">Ver catálogo de stickers</a>
           <a class="cta secondary" href="trabajos.html">Ver trabajos</a>
         </div>
+        <span class="hero-nota"><span class="mano">hecho a mano, charlado ✎</span></span>
       </div>
     </div>
   </section>
@@ -248,8 +249,8 @@ try{var t=localStorage.getItem('ag-tema');if(t==='light'||t==='dark')document.do
   <section id="servicios">
     <div class="shell">
       <div class="section-head">
-        <span class="eyebrow">Lo que hacemos</span>
-        <h2>Productos estrella</h2>
+        <span class="eyebrow">lo que hacemos</span>
+        <h2>Productos <span class="hl">estrella</span></h2>
       </div>
       <div class="star-products-grid">
 
@@ -378,7 +379,8 @@ try{var t=localStorage.getItem('ag-tema');if(t==='light'||t==='dark')document.do
   <section>
     <div class="shell">
       <div class="section-head">
-        <h2>Trabajos recientes</h2>
+        <span class="eyebrow">trabajos nº 198</span>
+        <h2>Trabajos <span class="hl">recientes</span></h2>
       </div>
       <div class="carousel-wrap">
         <button class="carousel-btn carousel-btn--prev" aria-label="Anterior">&#8249;</button>
@@ -410,7 +412,7 @@ try{var t=localStorage.getItem('ag-tema');if(t==='light'||t==='dark')document.do
     <div class="shell">
       <div class="section-head">
         <span class="eyebrow">Packs</span>
-        <h2>Todo lo que necesitás, junto</h2>
+        <h2>Todo lo que necesitás, <span class="hl">junto</span></h2>
         <p class="section-sub">Ya sea para un cumple, un regalo o tu local, diseñamos lo que se te ocurra.</p>
       </div>
 
@@ -818,7 +820,7 @@ try{var t=localStorage.getItem('ag-tema');if(t==='light'||t==='dark')document.do
     <div class="shell">
       <div class="faq-head">
         <span class="section-kicker">Preguntas frecuentes</span>
-        <h2>¿Tenés dudas?</h2>
+        <h2>¿Tenés <span class="hl">dudas</span>?</h2>
       </div>
       <div class="faq-list">
         <details class="faq-item">
