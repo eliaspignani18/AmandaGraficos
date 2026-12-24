@@ -26,6 +26,7 @@
 
 const fs   = require('fs');
 const path = require('path');
+const Catalogo = require('./busqueda.js');
 
 const ROOT      = __dirname;
 const SEO_START = '<!-- SEO:START -->';
@@ -97,10 +98,12 @@ function catBg(cat) {
 function buildCatalog() {
   const productos = JSON.parse(fs.readFileSync(path.join(ROOT, 'productos.json'), 'utf8'));
 
-  const cardsHtml = productos.map((item, idx) => {
+  // Mismo orden y mismo corte que app.js, para que la página no salte al cargar
+  const cardsHtml = Catalogo.ordenar(productos).map((item, n) => {
+    const idx = productos.indexOf(item);
     const tags   = item.tags.map(t => `<span>${esc(t)}</span>`).join('');
     const imgSrc = encodeURI('images/' + item.file);
-    return `<article class="shop-card" data-cat="${esc(item.category)}" data-idx="${idx}" tabindex="0" role="button" aria-label="Ver ${esc(item.title)}">
+    return `<article class="shop-card"${n >= Catalogo.POR_PAGINA ? ' hidden' : ''} data-cat="${esc(item.category)}" data-idx="${idx}" tabindex="0" role="button" aria-label="Ver ${esc(item.title)}">
   <div class="shop-visual" style="background:${catBg(item.category)}">
     <span class="shop-badge">${esc(item.badge)}</span>
     <img class="shop-photo" src="${imgSrc}" alt="${esc(altSticker(item))}" loading="lazy">
@@ -113,7 +116,7 @@ function buildCatalog() {
     <p>${esc(item.desc)}</p>
     <div class="shop-tags">${tags}</div>
   </div>
-  <button class="shop-add-btn" data-idx="${idx}" type="button">+ Agregar al pedido</button>
+  <button class="shop-add-btn" data-idx="${idx}" type="button">+ Agregar<span class="shop-add-largo"> al pedido</span></button>
 </article>`;
   }).join('\n');
 

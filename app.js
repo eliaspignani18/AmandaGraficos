@@ -16,31 +16,29 @@
     let currentFilter = "all";
     let currentSearch = "";
 
-    function renderCatalog() {
-      let items = currentFilter === "all"
-        ? catalogItems
-        : catalogItems.filter(i => i.category === currentFilter);
+    let visibles = Catalogo.POR_PAGINA;
+    const verMas = document.getElementById("shopMore");
+    const contador = document.getElementById("shopCount");
+    const buscador = document.getElementById("shopSearch");
+    const barraFiltros = document.querySelector(".shop-filters");
 
-      if (currentSearch) {
-        const q = currentSearch.toLowerCase();
-        items = items.filter(i =>
-          i.title.toLowerCase().includes(q) ||
-          i.desc.toLowerCase().includes(q) ||
-          i.meta.toLowerCase().includes(q) ||
-          i.badge.toLowerCase().includes(q) ||
-          i.tags.some(t => t.toLowerCase().includes(q))
-        );
-      }
+    function renderCatalog() {
+      let items = Catalogo.ordenar(catalogItems);
+      if (currentSearch) items = Catalogo.buscar(items, currentSearch);
+      else if (currentFilter !== "all") items = items.filter(i => i.category === currentFilter);
 
       if (items.length === 0) {
-        shopGrid.innerHTML = '<div class="shop-empty">No encontramos stickers que coincidan.<br>Probá con otra categoría o palabra.</div>';
+        shopGrid.innerHTML = '<div class="shop-empty">No encontramos stickers que coincidan.<br>Probá con otra palabra, o <a href="https://wa.me/5493417481079">pedínoslo por WhatsApp</a> y te lo hacemos.</div>';
+        mostrarHasta(0);
         return;
       }
 
-      shopGrid.innerHTML = items.map((item) => `
-        <article class="shop-card" data-cat="${item.category}" data-idx="${catalogItems.indexOf(item)}" tabindex="0" role="button" aria-label="Ver ${item.title}">
+      // Van todos en la página (Google los lee); los que pasan de "visibles" quedan ocultos hasta tocar "Ver más"
+      shopGrid.innerHTML = items.map((item, n) => `
+        <article class="shop-card" ${n >= visibles ? "hidden" : ""} data-cat="${item.category}" data-idx="${catalogItems.indexOf(item)}" tabindex="0" role="button" aria-label="Ver ${item.title}">
           <div class="shop-visual" style="background:${catBg(item.category)}">
             <span class="shop-badge">${item.badge}</span>
+            ${Catalogo.esNuevo(item) ? '<span class="shop-new">Nuevo</span>' : ""}
             <div class="shop-stack">
               <img class="shop-photo stack-3" src="${encodeURI('images/' + item.file)}" alt="" aria-hidden="true" loading="lazy">
               <img class="shop-photo stack-2" src="${encodeURI('images/' + item.file)}" alt="" aria-hidden="true" loading="lazy">
@@ -55,9 +53,10 @@
             <p>${item.desc}</p>
             <div class="shop-tags">${item.tags.map(t => `<span>${t}</span>`).join("")}</div>
           </div>
-          <button class="shop-add-btn" data-idx="${catalogItems.indexOf(item)}" type="button">+ Agregar al pedido</button>
+          <button class="shop-add-btn" data-idx="${catalogItems.indexOf(item)}" type="button">+ Agregar<span class="shop-add-largo"> al pedido</span></button>
         </article>
       `).join("");
+      mostrarHasta(items.length);
 
       // Click en botón o card → abrir modal
       shopGrid.querySelectorAll(".shop-add-btn").forEach(btn => {
@@ -80,11 +79,67 @@
       });
     }
 
+    // Contador y botón "Ver más"
+    function mostrarHasta(total) {
+      const hay = Math.min(visibles, total);
+      contador.textContent = total ? `Mostrando ${hay} de ${total}` : "";
+      verMas.hidden = hay >= total;
+      verMas.textContent = `Ver ${Math.min(Catalogo.POR_PAGINA, total - hay)} más`;
+    }
+    verMas.addEventListener("click", () => {
+      const cards = shopGrid.querySelectorAll(".shop-card"), desde = visibles;
+      visibles += Catalogo.POR_PAGINA;
+      cards.forEach((c, n) => { c.hidden = n >= visibles; });
+      mostrarHasta(cards.length);
+      cards[desde]?.focus({ preventScroll: true });
+    });
+
+    function marcarFiltro(filtro) {
+      currentFilter = filtro;
+      document.querySelectorAll(".shop-filter").forEach(b => {
+        b.classList.toggle("active", b.dataset.filter === filtro);
+        b.setAttribute("aria-pressed", b.dataset.filter === filtro);
+      });
+    }
+
+    // La barra de categorías queda pegada debajo del encabezado
+    const encabezado = document.querySelector("header");
+    const medirEncabezado = () => document.documentElement.style.setProperty("--alto-encabezado", encabezado.offsetHeight + "px");
+    medirEncabezado();
+    window.addEventListener("resize", medirEncabezado);
+    function volverArriba() {   // si ya bajó, vuelve al principio de la lista
+      const y = shopGrid.getBoundingClientRect().top - barraFiltros.offsetHeight - encabezado.offsetHeight - 12;
+      if (y < 0) window.scrollBy({ top: y, behavior: "instant" });
+    }
+
+    document.querySelectorAll(".shop-filter").forEach(btn => {
+      btn.addEventListener("click", () => {
+        currentSearch = ""; buscador.value = "";
+        visibles = Catalogo.POR_PAGINA;
+        marcarFiltro(btn.dataset.filter);
+        renderCatalog();
+        volverArriba();
+        barraFiltros.scrollTo({ left: btn.offsetLeft - (barraFiltros.clientWidth - btn.offsetWidth) / 2, behavior: "smooth" });
+      });
+    });
+
+    // Buscador: siempre busca en todo el catálogo
+    buscador.addEventListener("input", (e) => {
+      currentSearch = e.target.value.trim();
+      visibles = Catalogo.POR_PAGINA;
+      marcarFiltro("all");
+      if (catalogItems.length) renderCatalog();
+    });
+
     // Cargar productos desde JSON y luego renderizar
     fetch('productos.json')
       .then(r => r.json())
       .then(data => {
         catalogItems = data;
+        document.querySelectorAll(".shop-filter").forEach(b => {
+          const n = b.dataset.filter === "all" ? data.length : data.filter(i => i.category === b.dataset.filter).length;
+          b.insertAdjacentHTML("beforeend", ` <span class="shop-filter-n">${n}</span>`);
+        });
         renderCatalog();
       })
       .catch(err => {
@@ -92,42 +147,6 @@
         document.getElementById('shop-grid').innerHTML =
           '<div class="shop-empty">No pudimos cargar el catálogo. Recargá la página o probá más tarde.</div>';
       });
-
-    document.querySelectorAll(".shop-filter").forEach(btn => {
-      btn.addEventListener("click", () => {
-        document.querySelectorAll(".shop-filter").forEach(b => b.classList.toggle("active", b === btn));
-        currentFilter = btn.dataset.filter;
-        // Cargar productos desde JSON y luego renderizar
-    fetch('productos.json')
-      .then(r => r.json())
-      .then(data => {
-        catalogItems = data;
-        renderCatalog();
-      })
-      .catch(err => {
-        console.error('Error cargando productos:', err);
-        document.getElementById('shop-grid').innerHTML =
-          '<div class="shop-empty">No pudimos cargar el catálogo. Recargá la página o probá más tarde.</div>';
-      });
-      });
-    });
-
-    // Buscador
-    document.getElementById("shopSearch").addEventListener("input", (e) => {
-      currentSearch = e.target.value.trim();
-      // Cargar productos desde JSON y luego renderizar
-    fetch('productos.json')
-      .then(r => r.json())
-      .then(data => {
-        catalogItems = data;
-        renderCatalog();
-      })
-      .catch(err => {
-        console.error('Error cargando productos:', err);
-        document.getElementById('shop-grid').innerHTML =
-          '<div class="shop-empty">No pudimos cargar el catálogo. Recargá la página o probá más tarde.</div>';
-      });
-    });
 
     // ═══════════════════════════════════════════
     //  MODAL

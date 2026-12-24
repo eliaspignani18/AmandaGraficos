@@ -1657,5 +1657,382 @@
     "meta": "Newell's",
     "desc": "NOB Orgullo de la Ciudad, diseño tipográfico para los hinchas leprosos.",
     "tags": ["Newell's", "Rosario", "Orgullo"]
+  },
+  {
+    "alta": "2026-12-24",
+    "file": "sticker-bad-bunny-corazon-gorro.webp",
+    "title": "Corazón con gorro",
+    "category": "musica",
+    "badge": "Música",
+    "meta": "Bad Bunny",
+    "desc": "El corazón triste de Un Verano Sin Ti, listo para la playa con su gorro.",
+    "tags": [
+      "Bad Bunny",
+      "Música",
+      "Un Verano Sin Ti",
+      "Corazón"
+    ]
+  },
+  {
+    "alta": "2026-12-24",
+    "file": "sticker-bad-bunny-corazon.webp",
+    "title": "Corazón Un Verano Sin Ti",
+    "category": "musica",
+    "badge": "Música",
+    "meta": "Bad Bunny",
+    "desc": "El corazón de un solo ojo que marcó el verano de Bad Bunny.",
+    "tags": [
+      "Bad Bunny",
+      "Música",
+      "Un Verano Sin Ti",
+      "Corazón"
+    ]
+  },
+  {
+    "alta": "2026-12-24",
+    "file": "sticker-bad-bunny-un-verano-sin-ti.webp",
+    "title": "Un Verano Sin Ti",
+    "category": "musica",
+    "badge": "Música",
+    "meta": "Bad Bunny",
+    "desc": "Playa, palmeras, delfines y el corazón triste: la tapa del disco en sticker.",
+    "tags": [
+      "Bad Bunny",
+      "Música",
+      "Un Verano Sin Ti",
+      "Playa"
+    ]
+  },
+  {
+    "alta": "2026-12-24",
+    "file": "sticker-bad-bunny-ticket.webp",
+    "title": "Entrada Un Verano Sin Ti",
+    "category": "musica",
+    "badge": "Música",
+    "meta": "Bad Bunny",
+    "desc": "Una entrada retro para revivir Un Verano Sin Ti cuando quieras.",
+    "tags": [
+      "Bad Bunny",
+      "Música",
+      "Un Verano Sin Ti",
+      "Entrada"
+    ]
+  },
+  {
+    "alta": "2026-12-24",
+    "file": "sticker-bad-bunny-camioneta.webp",
+    "title": "Camioneta Bad Bunny",
+    "category": "musica",
+    "badge": "Música",
+    "meta": "Bad Bunny",
+    "desc": "Bad Bunny en la caja de la camioneta, con sol, palmeras y el corazón de copiloto.",
+    "tags": [
+      "Bad Bunny",
+      "Música",
+      "Un Verano Sin Ti",
+      "Camioneta"
+    ]
+  },
+  {
+    "alta": "2026-12-24",
+    "file": "sticker-bad-bunny-conservadora.webp",
+    "title": "Conservadora Bad Bunny",
+    "category": "musica",
+    "badge": "Música",
+    "meta": "Bad Bunny",
+    "desc": "El corazón refrescándose entre hielos, ideal para tu propia conservadora.",
+    "tags": [
+      "Bad Bunny",
+      "Música",
+      "Verano",
+      "Conservadora"
+    ]
+  },
+  {
+    "alta": "2026-12-24",
+    "file": "sticker-bad-bunny-ojitos-lindos.webp",
+    "title": "Lentes Ojitos Lindos",
+    "category": "musica",
+    "badge": "Música",
+    "meta": "Bad Bunny",
+    "desc": "Lentes de corazón con «Ojitos lindos», como la canción de Un Verano Sin Ti.",
+    "tags": [
+      "Bad Bunny",
+      "Música",
+      "Lentes",
+      "Corazón"
+    ]
+  },
+  {
+    "alta": "2026-12-24",
+    "file": "sticker-bad-bunny-debi-tirar-mas-fotos.webp",
+    "title": "DeBÍ TiRAR MáS FOToS",
+    "category": "musica",
+    "badge": "Música",
+    "meta": "Bad Bunny",
+    "desc": "La casita del disco en una ventana verde, para los que siempre sacan una foto más.",
+    "tags": [
+      "Bad Bunny",
+      "Música",
+      "DTMF",
+      "Casita"
+    ]
+  },
+  {
+    "alta": "2026-12-24",
+    "file": "sticker-bad-bunny-sapo-concho.webp",
+    "title": "Sapo Concho",
+    "category": "musica",
+    "badge": "Música",
+    "meta": "Bad Bunny",
+    "desc": "El sapo Concho con flores, dominó y la silla de plástico: puro Puerto Rico.",
+    "tags": [
+      "Bad Bunny",
+      "Música",
+      "DTMF",
+      "Sapo Concho"
+    ]
+  },
+  {
+    "alta": "2026-12-24",
+    "file": "sticker-bad-bunny-sapo-concho-paz.webp",
+    "title": "Sapo Concho amor y paz",
+    "category": "musica",
+    "badge": "Música",
+    "meta": "Bad Bunny",
+    "desc": "El sapo Concho de camisa celeste, haciendo la seña de la paz.",
+    "tags": [
+      "Bad Bunny",
+      "Música",
+      "DTMF",
+      "Sapo Concho"
+    ]
+  },
+  {
+    "alta": "2026-12-24",
+    "file": "sticker-bad-bunny-camara-dtmf.webp",
+    "title": "Cámara DTMF",
+    "category": "musica",
+    "badge": "Música",
+    "meta": "Bad Bunny",
+    "desc": "Cámara en mano, para no olvidarte de tirar más fotos.",
+    "tags": [
+      "Bad Bunny",
+      "Música",
+      "DTMF",
+      "Cámara"
+    ]
+  },
+  {
+    "alta": "2026-12-24",
+    "file": "sticker-bad-bunny-foto-camara.webp",
+    "title": "Foto con el Sapo Concho",
+    "category": "musica",
+    "badge": "Música",
+    "meta": "Bad Bunny",
+    "desc": "La foto justa en la pantalla de la cámara, en línea verde sobre blanco.",
+    "tags": [
+      "Bad Bunny",
+      "Música",
+      "DTMF",
+      "Sapo Concho"
+    ]
+  },
+  {
+    "alta": "2026-12-24",
+    "file": "sticker-bad-bunny-sillas-platano.webp",
+    "title": "Sillas y plátano",
+    "category": "musica",
+    "badge": "Música",
+    "meta": "Bad Bunny",
+    "desc": "Las dos sillas blancas y la planta de plátano de la tapa de DTMF.",
+    "tags": [
+      "Bad Bunny",
+      "Música",
+      "DTMF",
+      "Sillas"
+    ]
+  },
+  {
+    "alta": "2026-12-24",
+    "file": "sticker-las-malvinas-son-argentinas.webp",
+    "title": "Las Malvinas son argentinas",
+    "category": "argentina",
+    "badge": "Argentina",
+    "meta": "Malvinas",
+    "desc": "Cartel escrito a pincel: las Malvinas son argentinas.",
+    "tags": [
+      "Malvinas",
+      "Argentina",
+      "Frase"
+    ]
+  },
+  {
+    "alta": "2026-12-24",
+    "file": "sticker-coronados-de-gloria.webp",
+    "title": "Coronados de gloria",
+    "category": "argentina",
+    "badge": "Argentina",
+    "meta": "Himno",
+    "desc": "Estampilla celeste y blanca con el sol y la frase del himno.",
+    "tags": [
+      "Argentina",
+      "Himno",
+      "Sol"
+    ]
+  },
+  {
+    "alta": "2026-12-24",
+    "file": "sticker-cinco-de-copa.webp",
+    "title": "5 de copa",
+    "category": "argentina",
+    "badge": "Argentina",
+    "meta": "Truco",
+    "desc": "La carta de cada mano sin suerte: el 5 de copa, para los que juegan al truco.",
+    "tags": [
+      "Truco",
+      "Cartas",
+      "Argentina"
+    ]
+  },
+  {
+    "alta": "2026-12-24",
+    "file": "sticker-empanada.webp",
+    "title": "Empanada",
+    "category": "argentina",
+    "badge": "Argentina",
+    "meta": "Comida",
+    "desc": "Una empanada recién salida del horno, con repulgue y todo.",
+    "tags": [
+      "Empanada",
+      "Comida",
+      "Argentina"
+    ]
+  },
+  {
+    "alta": "2026-12-24",
+    "file": "sticker-sanguche-de-milanesa.webp",
+    "title": "Sánguche de milanesa",
+    "category": "argentina",
+    "badge": "Argentina",
+    "meta": "Comida",
+    "desc": "Milanesa, lechuga y tomate en pan francés. Completo, como tiene que ser.",
+    "tags": [
+      "Milanesa",
+      "Comida",
+      "Argentina"
+    ]
+  },
+  {
+    "alta": "2026-12-24",
+    "file": "sticker-tortilla-de-papas.webp",
+    "title": "Tortilla de papas",
+    "category": "argentina",
+    "badge": "Argentina",
+    "meta": "Comida",
+    "desc": "Tortilla de papas doradita, para el eterno debate: ¿con o sin cebolla?",
+    "tags": [
+      "Tortilla",
+      "Comida",
+      "Humor"
+    ]
+  },
+  {
+    "alta": "2026-12-24",
+    "file": "sticker-tres-estrellas.webp",
+    "title": "Las tres estrellas",
+    "category": "futbol",
+    "badge": "Fútbol",
+    "meta": "Selección",
+    "desc": "78, 86 y 22: las tres estrellas de Argentina.",
+    "tags": [
+      "Argentina",
+      "Mundial",
+      "Estrellas"
+    ]
+  },
+  {
+    "alta": "2026-12-24",
+    "file": "sticker-numero-10.webp",
+    "title": "La 10",
+    "category": "futbol",
+    "badge": "Fútbol",
+    "meta": "Número",
+    "desc": "El número que todos quieren llevar en la espalda.",
+    "tags": [
+      "10",
+      "Fútbol",
+      "Número"
+    ]
+  },
+  {
+    "alta": "2026-12-24",
+    "file": "sticker-gato-ninja.webp",
+    "title": "Gato ninja",
+    "category": "humor",
+    "badge": "Humor",
+    "meta": "Gatos",
+    "desc": "Gato naranja en modo ninja: silencioso, letal y con hambre a las 5 de la mañana.",
+    "tags": [
+      "Gato",
+      "Ninja",
+      "Humor"
+    ]
+  },
+  {
+    "alta": "2026-12-24",
+    "file": "sticker-gata-drag.webp",
+    "title": "Gata drag",
+    "category": "humor",
+    "badge": "Humor",
+    "meta": "Gatos",
+    "desc": "Peluca, corona y mucho brillo: una gata que nació para el show.",
+    "tags": [
+      "Gato",
+      "Drag",
+      "Brillo"
+    ]
+  },
+  {
+    "alta": "2026-12-24",
+    "file": "sticker-palmera.webp",
+    "title": "Palmera",
+    "category": "decorativo",
+    "badge": "Decorativo",
+    "meta": "Verano",
+    "desc": "Palmera con cocos para llevar el verano a cualquier lado.",
+    "tags": [
+      "Palmera",
+      "Verano",
+      "Playa"
+    ]
+  },
+  {
+    "alta": "2026-12-24",
+    "file": "sticker-tablas-de-surf.webp",
+    "title": "Tablas de surf",
+    "category": "decorativo",
+    "badge": "Decorativo",
+    "meta": "Verano",
+    "desc": "Dos tablas de surf, una con dientes de tiburón y otra con palmera.",
+    "tags": [
+      "Surf",
+      "Verano",
+      "Playa"
+    ]
+  },
+  {
+    "alta": "2026-12-24",
+    "file": "sticker-taza-de-cafe.webp",
+    "title": "Taza de café",
+    "category": "decorativo",
+    "badge": "Decorativo",
+    "meta": "Café",
+    "desc": "Una tacita de café para la compu, el termo o la agenda.",
+    "tags": [
+      "Café",
+      "Taza",
+      "Oficina"
+    ]
   }
 ]

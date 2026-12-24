@@ -3194,3 +3194,26 @@ h3, h4 {
 .more-sizes th, .more-sizes td { padding: 8px 10px; border-bottom: 1px solid rgba(0,0,0,.12); }
 .more-sizes th { font-size: 0.78rem; text-transform: uppercase; letter-spacing: .04em; opacity: .7; }
 .more-sizes td:first-child { font-weight: 700; text-align: left; }
+
+/* Catálogo más corto (24/12/2026): dos por fila en el celu, "Ver más" y categorías fijas arriba */
+.shop-card[hidden] { display: none; }
+.shop-filters { position: sticky; top: var(--alto-encabezado, 64px); z-index: 20; background: var(--cream-100, var(--paper)); padding: 10px 0; }
+.shop-filter-n { opacity: .6; font-size: .85em; }
+.shop-new { position: absolute; top: 10px; right: 10px; z-index: 1; background: var(--p-blazing-yellow); color: #13131a; border: 1.5px solid #13131a; border-radius: 4px; padding: 3px 8px; font-family: var(--font-display); font-size: 0.62rem; font-weight: 600; letter-spacing: .04em; }
+.shop-pie { text-align: center; padding: 28px 0 8px; }
+.shop-count { margin: 0 0 12px; color: var(--ink-500); font-size: 0.9rem; }
+.shop-more { padding: 12px 32px; background: var(--p-blazing-yellow); color: #13131a; border: 2px solid var(--stamp); border-radius: var(--radius-sm); font-family: var(--font-display); font-size: 0.95rem; font-weight: 600; cursor: pointer; box-shadow: var(--shadow-stamp); }
+.shop-more[hidden] { display: none; }
+@media (max-width: 720px) {
+  .shop-filters { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; gap: 8px; margin: 0 -16px var(--space-2, 14px); padding: 10px 16px; scrollbar-width: none; }
+  .shop-filters::-webkit-scrollbar { display: none; }
+  .shop-filter { flex: 0 0 auto; padding: 9px 14px; }
+}
+@media (max-width: 600px) {
+  .shop-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 12px; }
+  .shop-badge, .shop-meta span, .shop-tags, .shop-add-largo { display: none; }
+  .shop-new { top: 6px; right: 6px; }
+  .shop-body { padding: 9px 10px 8px; }
+  .shop-meta strong { font-size: 0.85rem; line-height: 1.2; }
+  .shop-add-btn { margin: 0 10px 11px; padding: 9px 4px; }
+}
