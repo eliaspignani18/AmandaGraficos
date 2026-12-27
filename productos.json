@@ -2034,5 +2034,131 @@
       "Taza",
       "Oficina"
     ]
+  },
+  {
+    "alta": "2026-12-27",
+    "file": "sticker-newell-s-10-con-la-pelota.webp",
+    "title": "El 10 con la pelota",
+    "category": "futbol",
+    "badge": "Fútbol",
+    "meta": "Newell's",
+    "desc": "El 10 rojinegro con la pelota en el pie, de cuerpo entero.",
+    "tags": [
+      "Newell's",
+      "La 10",
+      "Retro"
+    ]
+  },
+  {
+    "alta": "2026-12-27",
+    "file": "sticker-newell-s-10-de-espaldas.webp",
+    "title": "La 10 de espaldas",
+    "category": "futbol",
+    "badge": "Fútbol",
+    "meta": "Newell's",
+    "desc": "La 10 rojinegra de espaldas, con los brazos al cielo.",
+    "tags": [
+      "Newell's",
+      "La 10",
+      "Homenaje"
+    ]
+  },
+  {
+    "alta": "2026-12-27",
+    "file": "sticker-newell-s-brazos-al-cielo.webp",
+    "title": "Brazos al cielo",
+    "category": "futbol",
+    "badge": "Fútbol",
+    "meta": "Newell's",
+    "desc": "Mirada y brazos al cielo con la camiseta rojinegra retro.",
+    "tags": [
+      "Newell's",
+      "Homenaje",
+      "Retro"
+    ]
+  },
+  {
+    "alta": "2026-12-27",
+    "file": "sticker-newell-s-escudo-banda.webp",
+    "title": "N.O.B. escudo con banda",
+    "category": "futbol",
+    "badge": "Fútbol",
+    "meta": "NOB",
+    "desc": "Escudo rojinegro con la banda blanca y las letras N.O.B.",
+    "tags": [
+      "Newell's",
+      "NOB",
+      "Escudo"
+    ]
+  },
+  {
+    "alta": "2026-12-27",
+    "file": "sticker-newell-s-grito-de-gol.webp",
+    "title": "Grito de gol",
+    "category": "futbol",
+    "badge": "Fútbol",
+    "meta": "Newell's",
+    "desc": "Un grito leproso de los de antes, en blanco y negro.",
+    "tags": [
+      "Newell's",
+      "Festejo",
+      "Blanco y negro"
+    ]
+  },
+  {
+    "alta": "2026-12-27",
+    "file": "sticker-newell-s-10-beso.webp",
+    "title": "El 10 tira un beso",
+    "category": "futbol",
+    "badge": "Fútbol",
+    "meta": "Newell's",
+    "desc": "El 10 rojinegro tirando un beso, ilustrado en tres colores.",
+    "tags": [
+      "Newell's",
+      "La 10",
+      "Ilustración"
+    ]
+  },
+  {
+    "alta": "2026-12-27",
+    "file": "sticker-newell-s-festejo.webp",
+    "title": "Festejo rojinegro",
+    "category": "futbol",
+    "badge": "Fútbol",
+    "meta": "Newell's",
+    "desc": "Todos arriba de todos: el festejo de gol del equipo.",
+    "tags": [
+      "Newell's",
+      "Festejo",
+      "Gol"
+    ]
+  },
+  {
+    "alta": "2026-12-27",
+    "file": "sticker-newell-s-hinchada.webp",
+    "title": "La hinchada",
+    "category": "futbol",
+    "badge": "Fútbol",
+    "meta": "Newell's",
+    "desc": "La tribuna llena, con las banderas de Newell's Old Boys.",
+    "tags": [
+      "Newell's",
+      "Hinchada",
+      "Rosario"
+    ]
+  },
+  {
+    "alta": "2026-12-27",
+    "file": "sticker-parlante-prohibido.webp",
+    "title": "Parlante prohibido",
+    "category": "futbol",
+    "badge": "Fútbol",
+    "meta": "Humor leproso",
+    "desc": "Parlante tachado, para pegar donde haga falta.",
+    "tags": [
+      "Newell's",
+      "Parlante",
+      "Humor"
+    ]
   }
 ]
