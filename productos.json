@@ -2412,5 +2412,19 @@
       "Kawaii",
       "Infantil"
     ]
+  },
+  {
+    "alta": "2026-12-27",
+    "file": "sticker-central-somos-la-ciudad.webp",
+    "title": "Somos la ciudad",
+    "category": "futbol",
+    "badge": "Fútbol",
+    "meta": "Central",
+    "desc": "Somos la ciudad, con las estrellas y el Monumento, en azul y amarillo.",
+    "tags": [
+      "Central",
+      "Rosario",
+      "Monumento"
+    ]
   }
 ]
