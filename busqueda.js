@@ -32,6 +32,7 @@
     { si: ['ghibli'], suma: 'ghibli miyazaki anime japon' },
     { si: ['patricio', 'esponja'], suma: 'bob esponja patricio' },
     { si: ['breaking'], suma: 'breaking bad heisenberg walter' },
+    { si: ['godzilla'], suma: 'godzilla kaiju monstruo dinosaurio japon kong' },
     { si: ['spider'], suma: 'spiderman hombre arana marvel superheroe' },
     { si: ['dragon'], suma: 'dragon ball dbz goku saiyan' },
     { si: ['pokemon'], suma: 'pokemon' },
