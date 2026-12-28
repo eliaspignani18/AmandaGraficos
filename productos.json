@@ -3521,5 +3521,89 @@
       "Planta",
       "Acuarela"
     ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-digital-circus-pomni.webp",
+    "title": "Pomni",
+    "category": "cine-series",
+    "badge": "Cine y series",
+    "meta": "Digital Circus",
+    "desc": "Pomni, la bufona de The Amazing Digital Circus.",
+    "tags": [
+      "Digital Circus",
+      "Pomni",
+      "Serie"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-digital-circus-jax.webp",
+    "title": "Jax",
+    "category": "cine-series",
+    "badge": "Cine y series",
+    "meta": "Digital Circus",
+    "desc": "Jax con su sonrisa de siempre, de The Amazing Digital Circus.",
+    "tags": [
+      "Digital Circus",
+      "Jax",
+      "Serie"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-digital-circus-caine.webp",
+    "title": "Caine",
+    "category": "cine-series",
+    "badge": "Cine y series",
+    "meta": "Digital Circus",
+    "desc": "Caine, el maestro de ceremonias de The Amazing Digital Circus.",
+    "tags": [
+      "Digital Circus",
+      "Caine",
+      "Serie"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-digital-circus-kinger.webp",
+    "title": "Kinger",
+    "category": "cine-series",
+    "badge": "Cine y series",
+    "meta": "Digital Circus",
+    "desc": "Kinger, el rey de ajedrez de The Amazing Digital Circus.",
+    "tags": [
+      "Digital Circus",
+      "Kinger",
+      "Serie"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-digital-circus-gangle.webp",
+    "title": "Gangle",
+    "category": "cine-series",
+    "badge": "Cine y series",
+    "meta": "Digital Circus",
+    "desc": "Gangle con la máscara feliz, de The Amazing Digital Circus.",
+    "tags": [
+      "Digital Circus",
+      "Gangle",
+      "Serie"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-digital-circus-logo.webp",
+    "title": "The Amazing Digital Circus",
+    "category": "cine-series",
+    "badge": "Cine y series",
+    "meta": "Digital Circus",
+    "desc": "El logo de The Amazing Digital Circus en letras de colores.",
+    "tags": [
+      "Digital Circus",
+      "Logo",
+      "Serie"
+    ]
   }
 ]
