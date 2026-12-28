@@ -3605,5 +3605,312 @@
       "Logo",
       "Serie"
     ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-escudo-boca.webp",
+    "title": "Boca Juniors escudo",
+    "category": "futbol",
+    "badge": "Fútbol",
+    "meta": "La Boca",
+    "desc": "El escudo de Boca, azul y oro con las estrellas.",
+    "tags": [
+      "Boca",
+      "CABJ",
+      "Escudo"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-curita-amor-propio.webp",
+    "title": "Curita amor propio",
+    "category": "decorativo",
+    "badge": "Decorativo",
+    "meta": "Curita",
+    "desc": "Curita rosa con corazones: amor propio.",
+    "tags": [
+      "Curita",
+      "Corazón",
+      "Rosa"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-escudo-racing.webp",
+    "title": "Racing Club",
+    "category": "futbol",
+    "badge": "Fútbol",
+    "meta": "Avellaneda",
+    "desc": "El escudo de Racing, celeste y blanco.",
+    "tags": [
+      "Racing",
+      "Academia",
+      "Escudo"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-rupaul-logo.webp",
+    "title": "RuPaul's Drag Race",
+    "category": "cine-series",
+    "badge": "Cine y series",
+    "meta": "Drag Race",
+    "desc": "El logo de RuPaul's Drag Race.",
+    "tags": [
+      "RuPaul",
+      "Drag",
+      "Serie"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-escudo-realmadrid.webp",
+    "title": "Real Madrid",
+    "category": "futbol",
+    "badge": "Fútbol",
+    "meta": "España",
+    "desc": "El escudo del Real Madrid con la corona.",
+    "tags": [
+      "Real Madrid",
+      "Europa",
+      "Escudo"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-vela-y-estrellas.webp",
+    "title": "Vela y estrellas",
+    "category": "decorativo",
+    "badge": "Decorativo",
+    "meta": "Místico",
+    "desc": "Vela violeta con el cielo estrellado atrás.",
+    "tags": [
+      "Vela",
+      "Noche",
+      "Místico"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-escudo-sanlorenzo.webp",
+    "title": "San Lorenzo",
+    "category": "futbol",
+    "badge": "Fútbol",
+    "meta": "Boedo",
+    "desc": "El escudo de San Lorenzo, azulgrana.",
+    "tags": [
+      "San Lorenzo",
+      "CASLA",
+      "Escudo"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-too-old-for-leo.webp",
+    "title": "Too old for Leo",
+    "category": "frases",
+    "badge": "Frases",
+    "meta": "Humor",
+    "desc": "Too old for Leo DiCaprio. Para los 30, con humor.",
+    "tags": [
+      "Humor",
+      "Leo DiCaprio",
+      "Rosa"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-escudo-barcelona.webp",
+    "title": "Barcelona",
+    "category": "futbol",
+    "badge": "Fútbol",
+    "meta": "España",
+    "desc": "El escudo del Barça.",
+    "tags": [
+      "Barcelona",
+      "Barça",
+      "Europa",
+      "Escudo"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-mono-acuarela.webp",
+    "title": "Moño acuarela",
+    "category": "decorativo",
+    "badge": "Decorativo",
+    "meta": "Moño",
+    "desc": "Moño amarillo y rosa, pintado en acuarela.",
+    "tags": [
+      "Moño",
+      "Acuarela"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-escudo-estudiantes.webp",
+    "title": "Estudiantes de La Plata",
+    "category": "futbol",
+    "badge": "Fútbol",
+    "meta": "La Plata",
+    "desc": "El escudo de Estudiantes con la estrella.",
+    "tags": [
+      "Estudiantes",
+      "EDLP",
+      "Escudo"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-lata-de-coca.webp",
+    "title": "Lata de Coca",
+    "category": "decorativo",
+    "badge": "Decorativo",
+    "meta": "Bebidas",
+    "desc": "Una latita bien fría.",
+    "tags": [
+      "Coca",
+      "Lata"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-escudo-intermiami.webp",
+    "title": "Inter Miami",
+    "category": "futbol",
+    "badge": "Fútbol",
+    "meta": "MLS",
+    "desc": "El escudo del Inter Miami, negro y rosa.",
+    "tags": [
+      "Inter Miami",
+      "MLS",
+      "Escudo"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-messi-pulgar-arriba.webp",
+    "title": "Messi pulgar arriba",
+    "category": "futbol",
+    "badge": "Fútbol",
+    "meta": "Selección",
+    "desc": "Messi con la medalla y el pulgar arriba.",
+    "tags": [
+      "Messi",
+      "Selección",
+      "Medalla"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-escudo-gimnasia.webp",
+    "title": "Gimnasia de La Plata",
+    "category": "futbol",
+    "badge": "Fútbol",
+    "meta": "La Plata",
+    "desc": "El escudo de Gimnasia y Esgrima La Plata.",
+    "tags": [
+      "Gimnasia",
+      "GELP",
+      "Escudo"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-minnie-mono-violeta.webp",
+    "title": "Minnie con moño violeta",
+    "category": "cine-series",
+    "badge": "Cine y series",
+    "meta": "Disney",
+    "desc": "Minnie sentada, con vestido y moño violeta.",
+    "tags": [
+      "Minnie",
+      "Disney",
+      "Infantil"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-escudo-manchestercity.webp",
+    "title": "Manchester City",
+    "category": "futbol",
+    "badge": "Fútbol",
+    "meta": "Inglaterra",
+    "desc": "El escudo del Manchester City.",
+    "tags": [
+      "Manchester City",
+      "Europa",
+      "Escudo"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-rupaul-pelo-rosa.webp",
+    "title": "RuPaul pelo rosa",
+    "category": "cine-series",
+    "badge": "Cine y series",
+    "meta": "Drag Race",
+    "desc": "RuPaul de perfil con el pelo rosa.",
+    "tags": [
+      "RuPaul",
+      "Drag",
+      "Serie"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-escudo-argentinos.webp",
+    "title": "Argentinos Juniors",
+    "category": "futbol",
+    "badge": "Fútbol",
+    "meta": "La Paternal",
+    "desc": "El escudo de Argentinos Juniors con las estrellas.",
+    "tags": [
+      "Argentinos",
+      "Bicho",
+      "Escudo"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-escudo-manchesterunited.webp",
+    "title": "Manchester United",
+    "category": "futbol",
+    "badge": "Fútbol",
+    "meta": "Inglaterra",
+    "desc": "El escudo del Manchester United.",
+    "tags": [
+      "Manchester United",
+      "Europa",
+      "Escudo"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-escudo-atlmadrid.webp",
+    "title": "Atlético de Madrid",
+    "category": "futbol",
+    "badge": "Fútbol",
+    "meta": "España",
+    "desc": "El escudo del Atlético de Madrid.",
+    "tags": [
+      "Atlético",
+      "Europa",
+      "Escudo"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-escudo-flamengo.webp",
+    "title": "Flamengo",
+    "category": "futbol",
+    "badge": "Fútbol",
+    "meta": "Brasil",
+    "desc": "El escudo del Flamengo, rojo y negro.",
+    "tags": [
+      "Flamengo",
+      "Brasil",
+      "Escudo"
+    ]
   }
 ]
