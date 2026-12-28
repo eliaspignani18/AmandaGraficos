@@ -513,7 +513,11 @@
     "badge": "Marvel",
     "meta": "Superhéroe",
     "desc": "Sticker del Hombre Araña colgando, ideal para fans de Marvel y el UCM.",
-    "tags": ["Spider-Man", "Marvel", "Superhéroe"]
+    "tags": [
+      "Spider-Man",
+      "Marvel",
+      "Superhéroe"
+    ]
   },
   {
     "file": "sticker-helga-pataki.webp",
@@ -522,7 +526,11 @@
     "badge": "Cartoons",
     "meta": "Hey Arnold",
     "desc": "Personaje icónico de Hey Arnold para fans nostálgicos de los cartoons 90s.",
-    "tags": ["Helga", "Hey Arnold", "90s"]
+    "tags": [
+      "Helga",
+      "Hey Arnold",
+      "90s"
+    ]
   },
   {
     "file": "sticker-telefono-retro.webp",
@@ -531,7 +539,11 @@
     "badge": "Decorativo",
     "meta": "Vintage",
     "desc": "Teléfono estilo cartoon vintage para decorar cuadernos o cualquier superficie.",
-    "tags": ["Teléfono", "Retro", "Vintage"]
+    "tags": [
+      "Teléfono",
+      "Retro",
+      "Vintage"
+    ]
   },
   {
     "file": "sticker-felix-felicis.webp",
@@ -540,7 +552,11 @@
     "badge": "Harry Potter",
     "meta": "Poción",
     "desc": "La poción de la suerte de Harry Potter, perfecta para fans del mundo mágico.",
-    "tags": ["Harry Potter", "Poción", "Magia"]
+    "tags": [
+      "Harry Potter",
+      "Poción",
+      "Magia"
+    ]
   },
   {
     "file": "sticker-slytherin.webp",
@@ -549,7 +565,11 @@
     "badge": "Harry Potter",
     "meta": "Hogwarts",
     "desc": "Emblema de Slytherin con la serpiente característica para fans de Hogwarts.",
-    "tags": ["Slytherin", "Harry Potter", "Hogwarts"]
+    "tags": [
+      "Slytherin",
+      "Harry Potter",
+      "Hogwarts"
+    ]
   },
   {
     "file": "sticker-stitch-asomandose.webp",
@@ -558,7 +578,11 @@
     "badge": "Disney",
     "meta": "Lilo & Stitch",
     "desc": "Stitch asomándose curioso, un clásico de Disney para cualquier colección.",
-    "tags": ["Stitch", "Disney", "Kawaii"]
+    "tags": [
+      "Stitch",
+      "Disney",
+      "Kawaii"
+    ]
   },
   {
     "file": "sticker-stitch-travieso.webp",
@@ -567,7 +591,11 @@
     "badge": "Disney",
     "meta": "Lilo & Stitch",
     "desc": "Stitch sacando la lengua con toda su energía para fans del personaje.",
-    "tags": ["Stitch", "Disney", "Humor"]
+    "tags": [
+      "Stitch",
+      "Disney",
+      "Humor"
+    ]
   },
   {
     "file": "sticker-alicia-y-la-pizza.webp",
@@ -576,7 +604,11 @@
     "badge": "Disney",
     "meta": "Curiosa",
     "desc": "Alicia en el País de las Maravillas comiendo pizza en versión divertida.",
-    "tags": ["Alicia", "Disney", "Humor"]
+    "tags": [
+      "Alicia",
+      "Disney",
+      "Humor"
+    ]
   },
   {
     "file": "sticker-i-ll-be-there-for-you.webp",
@@ -585,7 +617,11 @@
     "badge": "Friends",
     "meta": "Serie",
     "desc": "Marco decorativo con la frase icónica de Friends para fans de la serie.",
-    "tags": ["Friends", "Serie", "Frase"]
+    "tags": [
+      "Friends",
+      "Serie",
+      "Frase"
+    ]
   },
   {
     "file": "sticker-central-perk.webp",
@@ -594,7 +630,11 @@
     "badge": "Friends",
     "meta": "Café",
     "desc": "Logo del café Central Perk de Friends, infaltable para fans de la serie.",
-    "tags": ["Friends", "Central Perk", "Serie"]
+    "tags": [
+      "Friends",
+      "Central Perk",
+      "Serie"
+    ]
   },
   {
     "file": "sticker-duo-musical.webp",
@@ -603,7 +643,11 @@
     "badge": "Música",
     "meta": "Artistas",
     "desc": "Ilustración de dos artistas estilo collage para fans de la música urbana.",
-    "tags": ["Música", "Artistas", "Urbano"]
+    "tags": [
+      "Música",
+      "Artistas",
+      "Urbano"
+    ]
   },
   {
     "file": "sticker-bailarina-folclorica.webp",
@@ -612,7 +656,11 @@
     "badge": "Argentina",
     "meta": "Cultura",
     "desc": "Ilustración de bailarina folclórica, un guiño a la cultura y tradición argentina.",
-    "tags": ["Folklore", "Argentina", "Cultura"]
+    "tags": [
+      "Folklore",
+      "Argentina",
+      "Cultura"
+    ]
   },
   {
     "file": "sticker-cd-holografico.webp",
@@ -621,7 +669,11 @@
     "badge": "Música",
     "meta": "Retro",
     "desc": "CD roto con efecto holográfico, perfecto para estética retro y musical.",
-    "tags": ["CD", "Música", "Holográfico"]
+    "tags": [
+      "CD",
+      "Música",
+      "Holográfico"
+    ]
   },
   {
     "file": "sticker-you-re-so-golden.webp",
@@ -630,7 +682,11 @@
     "badge": "Frases",
     "meta": "Texto",
     "desc": "Frase motivacional en inglés ideal para termos, cuadernos o regalos.",
-    "tags": ["Frase", "Inglés", "Motivacional"]
+    "tags": [
+      "Frase",
+      "Inglés",
+      "Motivacional"
+    ]
   },
   {
     "file": "sticker-quetzalcoatl.webp",
@@ -639,7 +695,11 @@
     "badge": "Decorativo",
     "meta": "Mitología",
     "desc": "Serpiente emplumada azteca con colores vibrantes, diseño único y llamativo.",
-    "tags": ["Serpiente", "Azteca", "Mitología"]
+    "tags": [
+      "Serpiente",
+      "Azteca",
+      "Mitología"
+    ]
   },
   {
     "file": "sticker-rosario-central.webp",
@@ -648,7 +708,11 @@
     "badge": "Fútbol",
     "meta": "CARC",
     "desc": "Escudo del Canalla para hinchas de Central que quieren su sticker de club.",
-    "tags": ["Central", "Rosario", "Escudo"]
+    "tags": [
+      "Central",
+      "Rosario",
+      "Escudo"
+    ]
   },
   {
     "file": "sticker-independiente.webp",
@@ -657,7 +721,11 @@
     "badge": "Fútbol",
     "meta": "CAI",
     "desc": "Escudo del Rojo, sticker para hinchas de Independiente de Avellaneda.",
-    "tags": ["Independiente", "Rojo", "Escudo"]
+    "tags": [
+      "Independiente",
+      "Rojo",
+      "Escudo"
+    ]
   },
   {
     "file": "sticker-river-plate-escudo.webp",
@@ -666,7 +734,11 @@
     "badge": "Fútbol",
     "meta": "CARP",
     "desc": "Escudo oficial de River Plate para colecciones futboleras millonarias.",
-    "tags": ["River", "CARP", "Escudo"]
+    "tags": [
+      "River",
+      "CARP",
+      "Escudo"
+    ]
   },
   {
     "file": "sticker-pelota-de-futbol.webp",
@@ -675,7 +747,11 @@
     "badge": "Fútbol",
     "meta": "Deporte",
     "desc": "Sticker clásico de pelota de fútbol ilustrada para cualquier fan del deporte.",
-    "tags": ["Pelota", "Fútbol", "Deporte"]
+    "tags": [
+      "Pelota",
+      "Fútbol",
+      "Deporte"
+    ]
   },
   {
     "file": "sticker-artista-con-flores.webp",
@@ -684,7 +760,11 @@
     "badge": "Música",
     "meta": "Artista",
     "desc": "Ilustración de artista con flores, estética collage para fans de la música.",
-    "tags": ["Música", "Artista", "Flores"]
+    "tags": [
+      "Música",
+      "Artista",
+      "Flores"
+    ]
   },
   {
     "file": "sticker-diego-santo.webp",
@@ -693,7 +773,11 @@
     "badge": "Fútbol",
     "meta": "Ícono",
     "desc": "Diego Maradona con aureola de santo, el estilo religioso del más grande.",
-    "tags": ["Diego", "Santo", "Ícono"]
+    "tags": [
+      "Diego",
+      "Santo",
+      "Ícono"
+    ]
   },
   {
     "file": "sticker-talleres-cordoba.webp",
@@ -702,7 +786,11 @@
     "badge": "Fútbol",
     "meta": "CAT",
     "desc": "Escudo de Talleres de Córdoba para hinchas de la T que quieren su sticker.",
-    "tags": ["Talleres", "Córdoba", "Escudo"]
+    "tags": [
+      "Talleres",
+      "Córdoba",
+      "Escudo"
+    ]
   },
   {
     "file": "sticker-venus-de-botticelli.webp",
@@ -711,7 +799,11 @@
     "badge": "Arte",
     "meta": "Clásico",
     "desc": "La Venus de Botticelli en formato sticker, arte clásico para cualquier superficie.",
-    "tags": ["Venus", "Arte", "Clásico"]
+    "tags": [
+      "Venus",
+      "Arte",
+      "Clásico"
+    ]
   },
   {
     "file": "sticker-corazon-abrazo.webp",
@@ -720,7 +812,11 @@
     "badge": "Decorativo",
     "meta": "Amor",
     "desc": "Corazón con brazos que se abraza, ideal para regalar o decorar con amor.",
-    "tags": ["Corazón", "Amor", "Decorativo"]
+    "tags": [
+      "Corazón",
+      "Amor",
+      "Decorativo"
+    ]
   },
   {
     "file": "sticker-david-arcoiris.webp",
@@ -729,7 +825,11 @@
     "badge": "Arte",
     "meta": "Moderno",
     "desc": "El David de Miguel Ángel con antifaz arcoíris, arte clásico con toque moderno.",
-    "tags": ["David", "Arte", "Moderno"]
+    "tags": [
+      "David",
+      "Arte",
+      "Moderno"
+    ]
   },
   {
     "file": "sticker-david-de-miguel-angel.webp",
@@ -738,7 +838,11 @@
     "badge": "Arte",
     "meta": "Escultura",
     "desc": "El busto del David, símbolo del arte clásico en formato sticker.",
-    "tags": ["David", "Escultura", "Arte"]
+    "tags": [
+      "David",
+      "Escultura",
+      "Arte"
+    ]
   },
   {
     "file": "sticker-chica-de-la-perla.webp",
@@ -747,7 +851,11 @@
     "badge": "Arte",
     "meta": "Vermeer",
     "desc": "La joven de la perla de Vermeer, un ícono del arte en tu termo o cuaderno.",
-    "tags": ["Vermeer", "Arte", "Pintura"]
+    "tags": [
+      "Vermeer",
+      "Arte",
+      "Pintura"
+    ]
   },
   {
     "file": "sticker-noche-estrellada.webp",
@@ -756,7 +864,11 @@
     "badge": "Arte",
     "meta": "Van Gogh",
     "desc": "La noche estrellada de Van Gogh, una obra maestra que va a donde vos vayas.",
-    "tags": ["Van Gogh", "Arte", "Pintura"]
+    "tags": [
+      "Van Gogh",
+      "Arte",
+      "Pintura"
+    ]
   },
   {
     "file": "sticker-honey.webp",
@@ -765,7 +877,11 @@
     "badge": "Frases",
     "meta": "Texto",
     "desc": "Frase honey con fondo de panal, diseño dulce y atractivo para cualquier soporte.",
-    "tags": ["Honey", "Frase", "Decorativo"]
+    "tags": [
+      "Honey",
+      "Frase",
+      "Decorativo"
+    ]
   },
   {
     "file": "sticker-helado-minnie.webp",
@@ -774,7 +890,11 @@
     "badge": "Disney",
     "meta": "Minnie Mouse",
     "desc": "Helado con orejas de Minnie y moño a lunares, un clásico Disney irresistible.",
-    "tags": ["Minnie", "Disney", "Helado"]
+    "tags": [
+      "Minnie",
+      "Disney",
+      "Helado"
+    ]
   },
   {
     "file": "sticker-aji-spicy.webp",
@@ -783,7 +903,11 @@
     "badge": "Humor",
     "meta": "Picante",
     "desc": "Ají cartoon súper picante con actitud, ideal para los que aman el humor.",
-    "tags": ["Ají", "Spicy", "Humor"]
+    "tags": [
+      "Ají",
+      "Spicy",
+      "Humor"
+    ]
   },
   {
     "file": "sticker-sol-y-luna.webp",
@@ -792,7 +916,11 @@
     "badge": "Decorativo",
     "meta": "Místico",
     "desc": "Sol y luna en estilo tarot místico para una estética más bohemia y espiritual.",
-    "tags": ["Sol", "Luna", "Místico"]
+    "tags": [
+      "Sol",
+      "Luna",
+      "Místico"
+    ]
   },
   {
     "file": "sticker-ardilla-asustada.webp",
@@ -801,7 +929,11 @@
     "badge": "Cartoon",
     "meta": "Gracioso",
     "desc": "Ardilla asustada sosteniendo una poción, un personaje divertido y expresivo.",
-    "tags": ["Ardilla", "Cartoon", "Humor"]
+    "tags": [
+      "Ardilla",
+      "Cartoon",
+      "Humor"
+    ]
   },
   {
     "file": "sticker-amortentia.webp",
@@ -810,7 +942,11 @@
     "badge": "Harry Potter",
     "meta": "Poción",
     "desc": "La poción del amor de Harry Potter, perfecta para fans del mundo mágico.",
-    "tags": ["Harry Potter", "Amortentia", "Magia"]
+    "tags": [
+      "Harry Potter",
+      "Amortentia",
+      "Magia"
+    ]
   },
   {
     "file": "sticker-mike-wazowski.webp",
@@ -819,7 +955,11 @@
     "badge": "Pixar",
     "meta": "Monsters Inc",
     "desc": "Mike Wazowski con su casco de trabajo, un clásico de Pixar para toda colección.",
-    "tags": ["Mike", "Monsters Inc", "Pixar"]
+    "tags": [
+      "Mike",
+      "Monsters Inc",
+      "Pixar"
+    ]
   },
   {
     "file": "sticker-baby-yoda-navidad.webp",
@@ -828,7 +968,11 @@
     "badge": "Star Wars",
     "meta": "The Mandalorian",
     "desc": "Grogu dentro de un calcetín navideño, el bebé más tierno de la galaxia.",
-    "tags": ["Baby Yoda", "Star Wars", "Navidad"]
+    "tags": [
+      "Baby Yoda",
+      "Star Wars",
+      "Navidad"
+    ]
   },
   {
     "file": "sticker-galleta-diabolica.webp",
@@ -837,7 +981,11 @@
     "badge": "Humor",
     "meta": "Gracioso",
     "desc": "Galleta de jengibre malvada entre llamas, para los que aman el humor oscuro.",
-    "tags": ["Galleta", "Fuego", "Humor"]
+    "tags": [
+      "Galleta",
+      "Fuego",
+      "Humor"
+    ]
   },
   {
     "file": "sticker-bob-esponja-cool.webp",
@@ -846,7 +994,11 @@
     "badge": "Cartoon",
     "meta": "Bob Esponja",
     "desc": "Bob Esponja con anteojos de moda mirando de costado, humor y estilo en uno.",
-    "tags": ["Bob Esponja", "Cartoon", "Humor"]
+    "tags": [
+      "Bob Esponja",
+      "Cartoon",
+      "Humor"
+    ]
   },
   {
     "file": "sticker-patricio-gucci.webp",
@@ -855,7 +1007,11 @@
     "badge": "Meme",
     "meta": "Patricio",
     "desc": "Patricio con billetes estilo Gucci, el meme del lujo y la clase que arrasa.",
-    "tags": ["Patricio", "Meme", "Humor"]
+    "tags": [
+      "Patricio",
+      "Meme",
+      "Humor"
+    ]
   },
   {
     "file": "sticker-logo-monsters-inc.webp",
@@ -864,7 +1020,11 @@
     "badge": "Pixar",
     "meta": "Monsters Inc",
     "desc": "Logo oficial de Monsters Inc en azul, ideal para fans de Pixar y sus clásicos.",
-    "tags": ["Monsters Inc", "Pixar", "Logo"]
+    "tags": [
+      "Monsters Inc",
+      "Pixar",
+      "Logo"
+    ]
   },
   {
     "file": "sticker-winnie-pooh-lector.webp",
@@ -873,7 +1033,11 @@
     "badge": "Disney",
     "meta": "Winnie the Pooh",
     "desc": "Winnie the Pooh con un libro en la cabeza, tierno y divertido para fans del oso.",
-    "tags": ["Winnie Pooh", "Disney", "Libros"]
+    "tags": [
+      "Winnie Pooh",
+      "Disney",
+      "Libros"
+    ]
   },
   {
     "file": "sticker-rosa-encantada.webp",
@@ -882,7 +1046,11 @@
     "badge": "Disney",
     "meta": "La Bella y la Bestia",
     "desc": "La rosa de La Bella y la Bestia bajo su cúpula, un ícono Disney para colección.",
-    "tags": ["Disney", "Rosa", "La Bella y la Bestia"]
+    "tags": [
+      "Disney",
+      "Rosa",
+      "La Bella y la Bestia"
+    ]
   },
   {
     "file": "sticker-hercules.webp",
@@ -891,7 +1059,11 @@
     "badge": "Disney",
     "meta": "Héroe",
     "desc": "Hércules Disney confundido con sus poderes, un clásico animado para fans.",
-    "tags": ["Hércules", "Disney", "Héroe"]
+    "tags": [
+      "Hércules",
+      "Disney",
+      "Héroe"
+    ]
   },
   {
     "file": "sticker-abuela-hey-arnold.webp",
@@ -900,7 +1072,11 @@
     "badge": "Cartoons",
     "meta": "Hey Arnold",
     "desc": "La abuela de Hey Arnold con todo su humor característico para fans nostálgicos.",
-    "tags": ["Hey Arnold", "Abuela", "90s"]
+    "tags": [
+      "Hey Arnold",
+      "Abuela",
+      "90s"
+    ]
   },
   {
     "file": "sticker-waddles.webp",
@@ -909,7 +1085,11 @@
     "badge": "Cartoon",
     "meta": "Gravity Falls",
     "desc": "Waddles el cerdo de Gravity Falls, el personaje más adorable de la serie.",
-    "tags": ["Gravity Falls", "Waddles", "Cartoon"]
+    "tags": [
+      "Gravity Falls",
+      "Waddles",
+      "Cartoon"
+    ]
   },
   {
     "file": "sticker-i-m-fine-friends.webp",
@@ -918,7 +1098,11 @@
     "badge": "Friends",
     "meta": "Serie",
     "desc": "Ross de Friends con el clásico I'm Fine, humor de la serie para todos sus fans.",
-    "tags": ["Friends", "Ross", "Humor"]
+    "tags": [
+      "Friends",
+      "Ross",
+      "Humor"
+    ]
   },
   {
     "file": "sticker-blossom.webp",
@@ -927,7 +1111,11 @@
     "badge": "Cartoon",
     "meta": "Chicas Superpoderosas",
     "desc": "Blossom de Las Chicas Superpoderosas, el ícono de los cartoons de los 2000s.",
-    "tags": ["Blossom", "Chicas Superpoderosas", "Cartoon"]
+    "tags": [
+      "Blossom",
+      "Chicas Superpoderosas",
+      "Cartoon"
+    ]
   },
   {
     "file": "sticker-anden-9.webp",
@@ -936,7 +1124,11 @@
     "badge": "Harry Potter",
     "meta": "Hogwarts Express",
     "desc": "Señal del Andén 9¾ del Hogwarts Express, imprescindible para fans de HP.",
-    "tags": ["Harry Potter", "Hogwarts", "Andén"]
+    "tags": [
+      "Harry Potter",
+      "Hogwarts",
+      "Andén"
+    ]
   },
   {
     "file": "sticker-homero-en-el-arbusto.webp",
@@ -945,7 +1137,11 @@
     "badge": "Simpsons",
     "meta": "Meme",
     "desc": "El meme más famoso de Homero escondiéndose en el arbusto, un clásico viral.",
-    "tags": ["Homero", "Meme", "Simpsons"]
+    "tags": [
+      "Homero",
+      "Meme",
+      "Simpsons"
+    ]
   },
   {
     "file": "sticker-lisa-pop-art.webp",
@@ -954,7 +1150,11 @@
     "badge": "Simpsons",
     "meta": "Pop Art",
     "desc": "Lisa Simpson en versión pop art con colores vibrantes y estética diferente.",
-    "tags": ["Lisa", "Simpsons", "Pop Art"]
+    "tags": [
+      "Lisa",
+      "Simpsons",
+      "Pop Art"
+    ]
   },
   {
     "file": "sticker-bart-zombie.webp",
@@ -963,7 +1163,11 @@
     "badge": "Simpsons",
     "meta": "Zombie",
     "desc": "Bart Simpson en versión zombie skater, diseño dark para fans de los amarillos.",
-    "tags": ["Bart", "Zombie", "Simpsons"]
+    "tags": [
+      "Bart",
+      "Zombie",
+      "Simpsons"
+    ]
   },
   {
     "file": "sticker-chucky-simpson.webp",
@@ -972,7 +1176,11 @@
     "badge": "Simpsons",
     "meta": "Humor oscuro",
     "desc": "Niño Simpson estilo Chucky con cuchillo, humor oscuro para los más atrevidos.",
-    "tags": ["Simpsons", "Chucky", "Humor"]
+    "tags": [
+      "Simpsons",
+      "Chucky",
+      "Humor"
+    ]
   },
   {
     "file": "sticker-good-vibes.webp",
@@ -981,7 +1189,11 @@
     "badge": "Frases",
     "meta": "Texto",
     "desc": "Good vibes en tipografía retro multicolor para transmitir buena energía.",
-    "tags": ["Good Vibes", "Frase", "Retro"]
+    "tags": [
+      "Good Vibes",
+      "Frase",
+      "Retro"
+    ]
   },
   {
     "file": "sticker-hello.webp",
@@ -990,7 +1202,11 @@
     "badge": "Frases",
     "meta": "Texto",
     "desc": "Hello! con cara sonriente, un sticker simpático para cualquier superficie.",
-    "tags": ["Hello", "Frase", "Decorativo"]
+    "tags": [
+      "Hello",
+      "Frase",
+      "Decorativo"
+    ]
   },
   {
     "file": "sticker-smile-please.webp",
@@ -999,7 +1215,11 @@
     "badge": "Frases",
     "meta": "Texto",
     "desc": "Smile please en amarillo vibrante, una frase positiva para llevar a todos lados.",
-    "tags": ["Smile", "Frase", "Positivo"]
+    "tags": [
+      "Smile",
+      "Frase",
+      "Positivo"
+    ]
   },
   {
     "file": "sticker-best-mates.webp",
@@ -1008,7 +1228,11 @@
     "badge": "Frases",
     "meta": "Texto",
     "desc": "Best Mates en tipografía de cuadro negro, para los mejores amigos del mundo.",
-    "tags": ["Best Mates", "Amigos", "Frase"]
+    "tags": [
+      "Best Mates",
+      "Amigos",
+      "Frase"
+    ]
   },
   {
     "file": "sticker-nasa-retro.webp",
@@ -1017,7 +1241,11 @@
     "badge": "Decorativo",
     "meta": "Espacio",
     "desc": "Logo de NASA en versión retro colorida para los amantes del espacio y la ciencia.",
-    "tags": ["NASA", "Espacio", "Retro"]
+    "tags": [
+      "NASA",
+      "Espacio",
+      "Retro"
+    ]
   },
   {
     "file": "sticker-girl-power.webp",
@@ -1026,7 +1254,11 @@
     "badge": "Frases",
     "meta": "Texto",
     "desc": "GRL PWR con rayo, el sticker de empoderamiento femenino con estilo.",
-    "tags": ["Girl Power", "Frase", "Feminista"]
+    "tags": [
+      "Girl Power",
+      "Frase",
+      "Feminista"
+    ]
   },
   {
     "file": "sticker-mi-pobre-angelito.webp",
@@ -1035,7 +1267,11 @@
     "badge": "Cine",
     "meta": "Home Alone",
     "desc": "Kevin McCallister con la cara de sorpresa del cartel icónico de la película.",
-    "tags": ["Home Alone", "Kevin", "Película"]
+    "tags": [
+      "Home Alone",
+      "Kevin",
+      "Película"
+    ]
   },
   {
     "file": "sticker-mr-bean.webp",
@@ -1044,7 +1280,11 @@
     "badge": "Cine",
     "meta": "Humor",
     "desc": "La cara inconfundible de Mr. Bean, el sticker para los amantes del humor clásico.",
-    "tags": ["Mr. Bean", "Humor", "Cine"]
+    "tags": [
+      "Mr. Bean",
+      "Humor",
+      "Cine"
+    ]
   },
   {
     "file": "sticker-marilyn-monroe.webp",
@@ -1053,7 +1293,11 @@
     "badge": "Pop Art",
     "meta": "Ícono",
     "desc": "Marilyn Monroe con globo de chicle rosa, imagen pop icónica para tu colección.",
-    "tags": ["Marilyn", "Pop Art", "Ícono"]
+    "tags": [
+      "Marilyn",
+      "Pop Art",
+      "Ícono"
+    ]
   },
   {
     "file": "sticker-cafe-frio.webp",
@@ -1062,7 +1306,11 @@
     "badge": "Argentina",
     "meta": "Bebida",
     "desc": "Café frío con espuma al estilo de siempre, un clásico de las tardes argentinas.",
-    "tags": ["Café", "Argentina", "Bebida"]
+    "tags": [
+      "Café",
+      "Argentina",
+      "Bebida"
+    ]
   },
   {
     "file": "sticker-meme-pensador.webp",
@@ -1071,7 +1319,11 @@
     "badge": "Meme",
     "meta": "Viral",
     "desc": "El meme de señalarse la cabeza, perfecto para comunicar que algo fue muy inteligente.",
-    "tags": ["Meme", "Humor", "Viral"]
+    "tags": [
+      "Meme",
+      "Humor",
+      "Viral"
+    ]
   },
   {
     "file": "sticker-doge.webp",
@@ -1080,7 +1332,11 @@
     "badge": "Meme",
     "meta": "Viral",
     "desc": "El famoso perro Doge mirando de costado, el meme más icónico de internet.",
-    "tags": ["Doge", "Meme", "Perro"]
+    "tags": [
+      "Doge",
+      "Meme",
+      "Perro"
+    ]
   },
   {
     "file": "sticker-hoja-tropical.webp",
@@ -1089,7 +1345,11 @@
     "badge": "Decorativo",
     "meta": "Naturaleza",
     "desc": "Hoja tropical ilustrada para una estética fresca y natural en cualquier soporte.",
-    "tags": ["Hoja", "Tropical", "Naturaleza"]
+    "tags": [
+      "Hoja",
+      "Tropical",
+      "Naturaleza"
+    ]
   },
   {
     "file": "sticker-mariposa-monarca.webp",
@@ -1098,7 +1358,11 @@
     "badge": "Decorativo",
     "meta": "Naturaleza",
     "desc": "Mariposa monarca en colores vivos, un sticker elegante para decorar con estilo.",
-    "tags": ["Mariposa", "Naturaleza", "Decorativo"]
+    "tags": [
+      "Mariposa",
+      "Naturaleza",
+      "Decorativo"
+    ]
   },
   {
     "file": "sticker-concha-de-mar.webp",
@@ -1107,7 +1371,11 @@
     "badge": "Decorativo",
     "meta": "Verano",
     "desc": "Concha marina en acuarela rosa, diseño playero y refrescante para el verano.",
-    "tags": ["Mar", "Verano", "Decorativo"]
+    "tags": [
+      "Mar",
+      "Verano",
+      "Decorativo"
+    ]
   },
   {
     "file": "sticker-i-don-t-care.webp",
@@ -1116,7 +1384,11 @@
     "badge": "Humor",
     "meta": "Gato",
     "desc": "Gato rosa tirado con la frase I don't care, perfecto para los más irreverentes.",
-    "tags": ["Gato", "Humor", "I Don't Care"]
+    "tags": [
+      "Gato",
+      "Humor",
+      "I Don't Care"
+    ]
   },
   {
     "file": "sticker-gato-consentido.webp",
@@ -1125,7 +1397,11 @@
     "badge": "Decorativo",
     "meta": "Tierno",
     "desc": "Manos sosteniendo un gatito negro con amor, tierno y perfecto para amantes de gatos.",
-    "tags": ["Gato", "Tierno", "Decorativo"]
+    "tags": [
+      "Gato",
+      "Tierno",
+      "Decorativo"
+    ]
   },
   {
     "file": "sticker-perro-salchicha.webp",
@@ -1134,7 +1410,11 @@
     "badge": "Decorativo",
     "meta": "Tierno",
     "desc": "Perro salchicha con la cola formando un corazón, el sticker más tierno del catálogo.",
-    "tags": ["Perro", "Salchicha", "Amor"]
+    "tags": [
+      "Perro",
+      "Salchicha",
+      "Amor"
+    ]
   },
   {
     "file": "sticker-t-rex-enamorado.webp",
@@ -1143,7 +1423,11 @@
     "badge": "Decorativo",
     "meta": "Humor",
     "desc": "T-Rex sosteniendo un corazón, el dinosaurio más tierno y gracioso que vas a ver.",
-    "tags": ["T-Rex", "Dinosaurio", "Amor"]
+    "tags": [
+      "T-Rex",
+      "Dinosaurio",
+      "Amor"
+    ]
   },
   {
     "file": "sticker-calcifer.webp",
@@ -1152,7 +1436,11 @@
     "badge": "Ghibli",
     "meta": "El castillo ambulante",
     "desc": "Calcifer el demonio de fuego de El Castillo Ambulante, para fans de Studio Ghibli.",
-    "tags": ["Calcifer", "Ghibli", "Fuego"]
+    "tags": [
+      "Calcifer",
+      "Ghibli",
+      "Fuego"
+    ]
   },
   {
     "file": "sticker-ruta-40.webp",
@@ -1161,7 +1449,11 @@
     "badge": "Argentina",
     "meta": "Viaje",
     "desc": "Señal de la mítica Ruta 40 argentina, para los viajeros y amantes del país.",
-    "tags": ["Ruta 40", "Argentina", "Viaje"]
+    "tags": [
+      "Ruta 40",
+      "Argentina",
+      "Viaje"
+    ]
   },
   {
     "file": "sticker-michael-jackson.webp",
@@ -1170,7 +1462,11 @@
     "badge": "Música",
     "meta": "Ícono",
     "desc": "La silueta inconfundible del Rey del Pop en su pose de baile más famosa.",
-    "tags": ["Michael Jackson", "Pop", "Ícono"]
+    "tags": [
+      "Michael Jackson",
+      "Pop",
+      "Ícono"
+    ]
   },
   {
     "file": "sticker-rolling-stones.webp",
@@ -1179,7 +1475,11 @@
     "badge": "Música",
     "meta": "Rock",
     "desc": "La lengua icónica de los Rolling Stones, símbolo del rock clásico.",
-    "tags": ["Rolling Stones", "Rock", "Ícono"]
+    "tags": [
+      "Rolling Stones",
+      "Rock",
+      "Ícono"
+    ]
   },
   {
     "file": "sticker-rolling-stones-skate.webp",
@@ -1188,7 +1488,11 @@
     "badge": "Música",
     "meta": "Rock",
     "desc": "La lengua de los Stones sobre una tabla de skate, rock y calle en uno.",
-    "tags": ["Rolling Stones", "Skate", "Rock"]
+    "tags": [
+      "Rolling Stones",
+      "Skate",
+      "Rock"
+    ]
   },
   {
     "file": "sticker-vinilo-derretido.webp",
@@ -1197,7 +1501,11 @@
     "badge": "Música",
     "meta": "Retro",
     "desc": "Disco de vinilo derritiéndose con efecto glitch, para los amantes del sonido analógico.",
-    "tags": ["Vinilo", "Música", "Retro"]
+    "tags": [
+      "Vinilo",
+      "Música",
+      "Retro"
+    ]
   },
   {
     "file": "sticker-mtv.webp",
@@ -1206,7 +1514,11 @@
     "badge": "Música",
     "meta": "Canal",
     "desc": "Logo retro de MTV Music Television, un ícono de la cultura pop de los 80/90.",
-    "tags": ["MTV", "Música", "Retro"]
+    "tags": [
+      "MTV",
+      "Música",
+      "Retro"
+    ]
   },
   {
     "file": "sticker-gorillaz.webp",
@@ -1215,7 +1527,11 @@
     "badge": "Música",
     "meta": "Banda",
     "desc": "2D de Gorillaz, el personaje animado de la banda virtual más cool de todos los tiempos.",
-    "tags": ["Gorillaz", "Banda", "Alternativo"]
+    "tags": [
+      "Gorillaz",
+      "Banda",
+      "Alternativo"
+    ]
   },
   {
     "file": "sticker-cassette-love.webp",
@@ -1224,7 +1540,11 @@
     "badge": "Música",
     "meta": "Retro",
     "desc": "Cassette rosa con la cinta formando la palabra love, retro y romántico.",
-    "tags": ["Cassette", "Música", "Amor"]
+    "tags": [
+      "Cassette",
+      "Música",
+      "Amor"
+    ]
   },
   {
     "file": "sticker-kiss.webp",
@@ -1233,7 +1553,11 @@
     "badge": "Música",
     "meta": "Rock",
     "desc": "Logo de KISS en rojo y amarillo, para los fans del glam rock más extremo.",
-    "tags": ["KISS", "Rock", "Banda"]
+    "tags": [
+      "KISS",
+      "Rock",
+      "Banda"
+    ]
   },
   {
     "file": "sticker-the-beatles.webp",
@@ -1242,7 +1566,11 @@
     "badge": "Música",
     "meta": "Banda",
     "desc": "Tipografía icónica de The Beatles, la banda más influyente de la historia.",
-    "tags": ["Beatles", "Rock", "Clásico"]
+    "tags": [
+      "Beatles",
+      "Rock",
+      "Clásico"
+    ]
   },
   {
     "file": "sticker-tony-tony-chopper.webp",
@@ -1251,7 +1579,11 @@
     "badge": "Anime",
     "meta": "One Piece",
     "desc": "Chopper saltando feliz, el médico más adorable de la tripulación del Sombrero de Paja.",
-    "tags": ["Chopper", "One Piece", "Anime"]
+    "tags": [
+      "Chopper",
+      "One Piece",
+      "Anime"
+    ]
   },
   {
     "file": "sticker-roronoa-zoro.webp",
@@ -1260,7 +1592,11 @@
     "badge": "Anime",
     "meta": "One Piece",
     "desc": "Zoro con sus tres espadas, el espadachín más poderoso del anime.",
-    "tags": ["Zoro", "One Piece", "Anime"]
+    "tags": [
+      "Zoro",
+      "One Piece",
+      "Anime"
+    ]
   },
   {
     "file": "sticker-luffy-de-chico.webp",
@@ -1269,7 +1605,11 @@
     "badge": "Anime",
     "meta": "One Piece",
     "desc": "Luffy de niño con su gorro de paja, el futuro rey de los piratas.",
-    "tags": ["Luffy", "One Piece", "Anime"]
+    "tags": [
+      "Luffy",
+      "One Piece",
+      "Anime"
+    ]
   },
   {
     "file": "sticker-luffy-en-accion.webp",
@@ -1278,7 +1618,11 @@
     "badge": "Anime",
     "meta": "One Piece",
     "desc": "Monkey D. Luffy en plena pelea, el capitán más carismático del anime.",
-    "tags": ["Luffy", "One Piece", "Pirata"]
+    "tags": [
+      "Luffy",
+      "One Piece",
+      "Pirata"
+    ]
   },
   {
     "file": "sticker-fruta-del-diablo.webp",
@@ -1287,7 +1631,11 @@
     "badge": "Anime",
     "meta": "One Piece",
     "desc": "La Gomu Gomu no Mi, la fruta del diablo que le dio poderes a Luffy.",
-    "tags": ["Fruta del Diablo", "One Piece", "Anime"]
+    "tags": [
+      "Fruta del Diablo",
+      "One Piece",
+      "Anime"
+    ]
   },
   {
     "file": "sticker-brook.webp",
@@ -1296,7 +1644,11 @@
     "badge": "Anime",
     "meta": "One Piece",
     "desc": "Brook el músico esqueleto de One Piece, ¿puedo ver tus calzones? Yohohoho.",
-    "tags": ["Brook", "One Piece", "Anime"]
+    "tags": [
+      "Brook",
+      "One Piece",
+      "Anime"
+    ]
   },
   {
     "file": "sticker-zoro-perfil.webp",
@@ -1305,7 +1657,11 @@
     "badge": "Anime",
     "meta": "One Piece",
     "desc": "Zoro de perfil mirando al horizonte, el guerrero que nunca se pierde (bueno, a veces).",
-    "tags": ["Zoro", "One Piece", "Anime"]
+    "tags": [
+      "Zoro",
+      "One Piece",
+      "Anime"
+    ]
   },
   {
     "file": "sticker-shanks.webp",
@@ -1314,7 +1670,11 @@
     "badge": "Anime",
     "meta": "One Piece",
     "desc": "Shanks joven con su sombrero de paja, el Yonko más querido de One Piece.",
-    "tags": ["Shanks", "One Piece", "Pirata"]
+    "tags": [
+      "Shanks",
+      "One Piece",
+      "Pirata"
+    ]
   },
   {
     "file": "sticker-jolly-roger.webp",
@@ -1323,7 +1683,11 @@
     "badge": "Anime",
     "meta": "One Piece",
     "desc": "La calavera con sombrero de paja, emblema de la tripulación de Monkey D. Luffy.",
-    "tags": ["Jolly Roger", "One Piece", "Pirata"]
+    "tags": [
+      "Jolly Roger",
+      "One Piece",
+      "Pirata"
+    ]
   },
   {
     "file": "sticker-luffy-sonrisa.webp",
@@ -1332,7 +1696,11 @@
     "badge": "Anime",
     "meta": "One Piece",
     "desc": "La cara sonriente de Luffy, el personaje más optimista del mundo del anime.",
-    "tags": ["Luffy", "One Piece", "Sonrisa"]
+    "tags": [
+      "Luffy",
+      "One Piece",
+      "Sonrisa"
+    ]
   },
   {
     "file": "sticker-portgas-d-ace.webp",
@@ -1341,7 +1709,11 @@
     "badge": "Anime",
     "meta": "One Piece",
     "desc": "Ace con sus poderes de fuego, el hermano mayor de Luffy y leyenda del anime.",
-    "tags": ["Ace", "One Piece", "Fuego"]
+    "tags": [
+      "Ace",
+      "One Piece",
+      "Fuego"
+    ]
   },
   {
     "file": "sticker-gotenks.webp",
@@ -1350,7 +1722,11 @@
     "badge": "Anime",
     "meta": "Dragon Ball",
     "desc": "Guerrero Saiyan en versión chibi con actitud para fans del anime clásico.",
-    "tags": ["Dragon Ball", "Saiyan", "Anime"]
+    "tags": [
+      "Dragon Ball",
+      "Saiyan",
+      "Anime"
+    ]
   },
   {
     "file": "sticker-goku-nino.webp",
@@ -1359,7 +1735,11 @@
     "badge": "Anime",
     "meta": "Dragon Ball",
     "desc": "Goku de niño sosteniendo una esfera del dragón, los comienzos del héroe más fuerte.",
-    "tags": ["Goku", "Dragon Ball", "Anime"]
+    "tags": [
+      "Goku",
+      "Dragon Ball",
+      "Anime"
+    ]
   },
   {
     "file": "sticker-sailor-moon-pixel.webp",
@@ -1368,7 +1748,11 @@
     "badge": "Anime",
     "meta": "Sailor Moon",
     "desc": "Sailor Moon en versión pixel art retro, perfecta para los fans del anime de los 90.",
-    "tags": ["Sailor Moon", "Pixel Art", "Anime"]
+    "tags": [
+      "Sailor Moon",
+      "Pixel Art",
+      "Anime"
+    ]
   },
   {
     "file": "sticker-sailor-moon-y-luna.webp",
@@ -1377,7 +1761,11 @@
     "badge": "Anime",
     "meta": "Sailor Moon",
     "desc": "Usagi Tsukino con su gato Luna, la pareja más icónica del anime shojo.",
-    "tags": ["Sailor Moon", "Luna", "Anime"]
+    "tags": [
+      "Sailor Moon",
+      "Luna",
+      "Anime"
+    ]
   },
   {
     "file": "sticker-meowth.webp",
@@ -1386,7 +1774,11 @@
     "badge": "Pokémon",
     "meta": "Anime",
     "desc": "Meowth sonriente del equipo Rocket, el Pokémon más ambicioso y parlanchín.",
-    "tags": ["Meowth", "Pokémon", "Anime"]
+    "tags": [
+      "Meowth",
+      "Pokémon",
+      "Anime"
+    ]
   },
   {
     "file": "sticker-stormtrooper-pop-art.webp",
@@ -1395,7 +1787,11 @@
     "badge": "Star Wars",
     "meta": "Stormtrooper",
     "desc": "Stormtrooper en versión pop art rosa y amarillo, para fans de Star Wars con estilo.",
-    "tags": ["Stormtrooper", "Star Wars", "Pop Art"]
+    "tags": [
+      "Stormtrooper",
+      "Star Wars",
+      "Pop Art"
+    ]
   },
   {
     "file": "sticker-darth-vader.webp",
@@ -1404,7 +1800,11 @@
     "badge": "Star Wars",
     "meta": "Villano",
     "desc": "Darth Vader en retrato circular, el villano más icónico de la galaxia.",
-    "tags": ["Darth Vader", "Star Wars", "Villano"]
+    "tags": [
+      "Darth Vader",
+      "Star Wars",
+      "Villano"
+    ]
   },
   {
     "file": "sticker-bb-8.webp",
@@ -1413,7 +1813,11 @@
     "badge": "Star Wars",
     "meta": "Droide",
     "desc": "BB-8 en versión kawaii, el droide más adorable de la nueva trilogía.",
-    "tags": ["BB-8", "Star Wars", "Droide"]
+    "tags": [
+      "BB-8",
+      "Star Wars",
+      "Droide"
+    ]
   },
   {
     "file": "sticker-stormtrooper-neon.webp",
@@ -1422,7 +1826,11 @@
     "badge": "Star Wars",
     "meta": "Stormtrooper",
     "desc": "Stormtrooper en tonos neón oscuros, diseño moderno para fans del lado oscuro.",
-    "tags": ["Stormtrooper", "Star Wars", "Neón"]
+    "tags": [
+      "Stormtrooper",
+      "Star Wars",
+      "Neón"
+    ]
   },
   {
     "file": "sticker-chewbacca.webp",
@@ -1431,7 +1839,11 @@
     "badge": "Star Wars",
     "meta": "Wookiee",
     "desc": "Chewie en versión chibi con su sonrisa, el copiloto más peludo de la galaxia.",
-    "tags": ["Chewbacca", "Star Wars", "Kawaii"]
+    "tags": [
+      "Chewbacca",
+      "Star Wars",
+      "Kawaii"
+    ]
   },
   {
     "file": "sticker-baby-yoda-asomandose.webp",
@@ -1440,7 +1852,11 @@
     "badge": "Star Wars",
     "meta": "Grogu",
     "desc": "Grogu asomándose con sus ojitos enormes, el bebé más tierno de la galaxia.",
-    "tags": ["Baby Yoda", "Star Wars", "Grogu"]
+    "tags": [
+      "Baby Yoda",
+      "Star Wars",
+      "Grogu"
+    ]
   },
   {
     "file": "sticker-boba-fett.webp",
@@ -1449,7 +1865,11 @@
     "badge": "Star Wars",
     "meta": "Cazarrecompensas",
     "desc": "Casco de Boba Fett en violeta, el cazarrecompensas más cool de Star Wars.",
-    "tags": ["Boba Fett", "Star Wars", "Casco"]
+    "tags": [
+      "Boba Fett",
+      "Star Wars",
+      "Casco"
+    ]
   },
   {
     "file": "sticker-stormtrooper-rasgando.webp",
@@ -1458,7 +1878,11 @@
     "badge": "Star Wars",
     "meta": "Stormtrooper",
     "desc": "Stormtrooper abriéndose paso entre las sombras, perfecto para fans del Imperio.",
-    "tags": ["Stormtrooper", "Star Wars", "Imperio"]
+    "tags": [
+      "Stormtrooper",
+      "Star Wars",
+      "Imperio"
+    ]
   },
   {
     "file": "sticker-sin-cara-con-te.webp",
@@ -1467,7 +1891,11 @@
     "badge": "Ghibli",
     "meta": "El viaje de Chihiro",
     "desc": "Sin Cara tomando una taza de té, el personaje más enigmático de Studio Ghibli.",
-    "tags": ["Sin Cara", "Ghibli", "Chihiro"]
+    "tags": [
+      "Sin Cara",
+      "Ghibli",
+      "Chihiro"
+    ]
   },
   {
     "file": "sticker-sin-cara-x3.webp",
@@ -1476,7 +1904,11 @@
     "badge": "Ghibli",
     "meta": "El viaje de Chihiro",
     "desc": "Tres Sin Cara en la pose de no ver, no escuchar, no hablar. Ghibli clásico.",
-    "tags": ["Sin Cara", "Ghibli", "Chihiro"]
+    "tags": [
+      "Sin Cara",
+      "Ghibli",
+      "Chihiro"
+    ]
   },
   {
     "file": "sticker-totoro.webp",
@@ -1485,7 +1917,11 @@
     "badge": "Ghibli",
     "meta": "Mi vecino Totoro",
     "desc": "Totoro sentado con cara seria, el espíritu del bosque más querido de Studio Ghibli.",
-    "tags": ["Totoro", "Ghibli", "Bosque"]
+    "tags": [
+      "Totoro",
+      "Ghibli",
+      "Bosque"
+    ]
   },
   {
     "file": "sticker-walter-white.webp",
@@ -1494,7 +1930,11 @@
     "badge": "Series",
     "meta": "Breaking Bad",
     "desc": "Heisenberg en skate con su traje amarillo, una escena que nunca existió pero debería.",
-    "tags": ["Breaking Bad", "Walter White", "Serie"]
+    "tags": [
+      "Breaking Bad",
+      "Walter White",
+      "Serie"
+    ]
   },
   {
     "file": "sticker-sol-en-skate.webp",
@@ -1503,7 +1943,11 @@
     "badge": "Skate",
     "meta": "Verano",
     "desc": "Sol sonriente sobre una tabla de skate azul, buena onda y buen rollo.",
-    "tags": ["Sol", "Skate", "Verano"]
+    "tags": [
+      "Sol",
+      "Skate",
+      "Verano"
+    ]
   },
   {
     "file": "sticker-skate-pizza.webp",
@@ -1512,7 +1956,11 @@
     "badge": "Skate",
     "meta": "Humor",
     "desc": "Tabla de skate derretida estilo pizza, el diseño más delicioso del catálogo.",
-    "tags": ["Pizza", "Skate", "Humor"]
+    "tags": [
+      "Pizza",
+      "Skate",
+      "Humor"
+    ]
   },
   {
     "file": "sticker-perro-salchicha-skater.webp",
@@ -1521,7 +1969,11 @@
     "badge": "Skate",
     "meta": "Humor",
     "desc": "Perro salchicha azul con anteojos sobre una tabla, demasiado cool para caminar.",
-    "tags": ["Perro", "Skate", "Humor"]
+    "tags": [
+      "Perro",
+      "Skate",
+      "Humor"
+    ]
   },
   {
     "file": "sticker-dino-skater.webp",
@@ -1530,7 +1982,11 @@
     "badge": "Skate",
     "meta": "Humor",
     "desc": "T-Rex con anteojos en skate con estela arcoíris, el dinosaurio más urbano del mundo.",
-    "tags": ["Dinosaurio", "Skate", "Arcoíris"]
+    "tags": [
+      "Dinosaurio",
+      "Skate",
+      "Arcoíris"
+    ]
   },
   {
     "file": "sticker-sushi-skate.webp",
@@ -1539,7 +1995,11 @@
     "badge": "Skate",
     "meta": "Fusión",
     "desc": "Una pieza de sushi nigiri con ruedas de skate, fusión perfecta de culturas.",
-    "tags": ["Sushi", "Skate", "Japonés"]
+    "tags": [
+      "Sushi",
+      "Skate",
+      "Japonés"
+    ]
   },
   {
     "file": "sticker-skater-con-laptop.webp",
@@ -1548,7 +2008,11 @@
     "badge": "Skate",
     "meta": "Humor",
     "desc": "Hipster en skate trabajando en su laptop con un café, el freelancer más veloz.",
-    "tags": ["Skate", "Humor", "Laptop"]
+    "tags": [
+      "Skate",
+      "Humor",
+      "Laptop"
+    ]
   },
   {
     "file": "sticker-ripndip-nermal.webp",
@@ -1557,7 +2021,11 @@
     "badge": "Skate",
     "meta": "Street",
     "desc": "El gato Nermal de RIPNDIP dentro de un smiley amarillo, estética skate callejera.",
-    "tags": ["RIPNDIP", "Gato", "Skate"]
+    "tags": [
+      "RIPNDIP",
+      "Gato",
+      "Skate"
+    ]
   },
   {
     "file": "sticker-among-us-en-llamas.webp",
@@ -1566,7 +2034,11 @@
     "badge": "Humor",
     "meta": "Juego",
     "desc": "El impostor negro envuelto en llamas, para los que siempre votan al inocente.",
-    "tags": ["Among Us", "Juego", "Humor"]
+    "tags": [
+      "Among Us",
+      "Juego",
+      "Humor"
+    ]
   },
   {
     "file": "sticker-among-us-bebe.webp",
@@ -1575,7 +2047,11 @@
     "badge": "Humor",
     "meta": "Juego",
     "desc": "Among Us amarillo saliendo del cascarón, ¡nació un nuevo impostor!",
-    "tags": ["Among Us", "Bebé", "Juego"]
+    "tags": [
+      "Among Us",
+      "Bebé",
+      "Juego"
+    ]
   },
   {
     "file": "sticker-patita-de-gato.webp",
@@ -1584,7 +2060,11 @@
     "badge": "Decorativo",
     "meta": "Kawaii",
     "desc": "Patita de gato en círculo rosa, tierna y perfecta para amantes de los felinos.",
-    "tags": ["Gato", "Patita", "Kawaii"]
+    "tags": [
+      "Gato",
+      "Patita",
+      "Kawaii"
+    ]
   },
   {
     "file": "sticker-huevos-kawaii.webp",
@@ -1593,7 +2073,11 @@
     "badge": "Decorativo",
     "meta": "Kawaii",
     "desc": "Cartón de huevos con caras kawaii, adorable y divertido para cualquier superficie.",
-    "tags": ["Huevos", "Kawaii", "Decorativo"]
+    "tags": [
+      "Huevos",
+      "Kawaii",
+      "Decorativo"
+    ]
   },
   {
     "file": "sticker-planta-kawaii.webp",
@@ -1602,7 +2086,11 @@
     "badge": "Decorativo",
     "meta": "Kawaii",
     "desc": "Suculenta en maceta con cara feliz, para los amantes de las plantas y lo tierno.",
-    "tags": ["Planta", "Kawaii", "Naturaleza"]
+    "tags": [
+      "Planta",
+      "Kawaii",
+      "Naturaleza"
+    ]
   },
   {
     "file": "sticker-koala-pizzero.webp",
@@ -1611,7 +2099,11 @@
     "badge": "Humor",
     "meta": "Tierno",
     "desc": "Koala abrazando una porción de pizza, la combinación más tierna e inesperada.",
-    "tags": ["Koala", "Pizza", "Tierno"]
+    "tags": [
+      "Koala",
+      "Pizza",
+      "Tierno"
+    ]
   },
   {
     "file": "sticker-banana-oh-na-na.webp",
@@ -1620,7 +2112,11 @@
     "badge": "Frases",
     "meta": "Humor",
     "desc": "Banana oh na na, el juego de palabras más musical y gracioso del catálogo.",
-    "tags": ["Banana", "Frase", "Humor"]
+    "tags": [
+      "Banana",
+      "Frase",
+      "Humor"
+    ]
   },
   {
     "file": "sticker-drew-house.webp",
@@ -1629,7 +2125,11 @@
     "badge": "Decorativo",
     "meta": "Streetwear",
     "desc": "Hongo sonriente estilo Drew House, la marca de Justin Bieber en versión sticker.",
-    "tags": ["Drew", "Streetwear", "Hongo"]
+    "tags": [
+      "Drew",
+      "Streetwear",
+      "Hongo"
+    ]
   },
   {
     "file": "sticker-newell-s-carajo.webp",
@@ -1638,7 +2138,11 @@
     "badge": "Fútbol",
     "meta": "Newell's",
     "desc": "¡Newell's Carajo! El sticker de los leprosos más apasionados de Rosario.",
-    "tags": ["Newell's", "Rosario", "Hinchada"]
+    "tags": [
+      "Newell's",
+      "Rosario",
+      "Hinchada"
+    ]
   },
   {
     "file": "sticker-newell-s-escudo.webp",
@@ -1647,7 +2151,11 @@
     "badge": "Fútbol",
     "meta": "NOB",
     "desc": "Escudo oficial de Newell's Old Boys, el orgullo de la mitad de Rosario.",
-    "tags": ["Newell's", "Escudo", "Rosario"]
+    "tags": [
+      "Newell's",
+      "Escudo",
+      "Rosario"
+    ]
   },
   {
     "file": "sticker-nob-orgullo.webp",
@@ -1656,7 +2164,11 @@
     "badge": "Fútbol",
     "meta": "Newell's",
     "desc": "NOB Orgullo de la Ciudad, diseño tipográfico para los hinchas leprosos.",
-    "tags": ["Newell's", "Rosario", "Orgullo"]
+    "tags": [
+      "Newell's",
+      "Rosario",
+      "Orgullo"
+    ]
   },
   {
     "alta": "2026-12-24",
@@ -2425,6 +2937,313 @@
       "Central",
       "Rosario",
       "Monumento"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-frase-esta-reunion-era-un-audio.webp",
+    "title": "Esta reunión era un audio",
+    "category": "frases",
+    "badge": "Frases",
+    "meta": "Humor",
+    "desc": "Esta reunión era un audio de 10 segundos. Para la compu del trabajo.",
+    "tags": [
+      "Humor",
+      "Trabajo",
+      "Oficina"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-frase-estoy-trabajando-mentira.webp",
+    "title": "Estoy trabajando (mentira)",
+    "category": "frases",
+    "badge": "Frases",
+    "meta": "Humor",
+    "desc": "Estoy trabajando (mentira). Ideal para la notebook.",
+    "tags": [
+      "Humor",
+      "Trabajo",
+      "Oficina"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-frase-lo-veo-el-lunes.webp",
+    "title": "Lo veo el lunes",
+    "category": "frases",
+    "badge": "Frases",
+    "meta": "Humor",
+    "desc": "Lo veo el lunes. No dije cuál.",
+    "tags": [
+      "Humor",
+      "Trabajo",
+      "Lunes"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-frase-hoy-rindo-como-el-aguinaldo.webp",
+    "title": "Hoy rindo como el aguinaldo",
+    "category": "frases",
+    "badge": "Frases",
+    "meta": "Humor",
+    "desc": "Hoy rindo lo mismo que el aguinaldo.",
+    "tags": [
+      "Humor",
+      "Trabajo",
+      "Plata"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-frase-rico-en-stickers.webp",
+    "title": "Rico en stickers",
+    "category": "frases",
+    "badge": "Frases",
+    "meta": "Humor",
+    "desc": "Rico en stickers, pobre en todo lo demás.",
+    "tags": [
+      "Humor",
+      "Plata",
+      "Stickers"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-frase-mi-sueldo-visto-y-no-visto.webp",
+    "title": "Mi sueldo: visto y no visto",
+    "category": "frases",
+    "badge": "Frases",
+    "meta": "Humor",
+    "desc": "Mi sueldo: visto y no visto. Se va borrando, como el de verdad.",
+    "tags": [
+      "Humor",
+      "Trabajo",
+      "Plata"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-frase-son-cuotas-con-carino.webp",
+    "title": "Son cuotas con cariño",
+    "category": "frases",
+    "badge": "Frases",
+    "meta": "Humor",
+    "desc": "No es deuda, son cuotas con cariño.",
+    "tags": [
+      "Humor",
+      "Plata",
+      "Cuotas"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-frase-si-esta-lavado-ceba.webp",
+    "title": "Si está lavado, cebá",
+    "category": "frases",
+    "badge": "Frases",
+    "meta": "Humor",
+    "desc": "Si está lavado, no opines: cebá. Para el termo o el mate.",
+    "tags": [
+      "Humor",
+      "Mate",
+      "Termo"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-frase-no-comparto-el-mate-ni-el-wifi.webp",
+    "title": "No comparto el mate ni el wifi",
+    "category": "frases",
+    "badge": "Frases",
+    "meta": "Humor",
+    "desc": "No comparto el mate ni la clave del wifi.",
+    "tags": [
+      "Humor",
+      "Mate",
+      "Wifi"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-frase-este-termo-escucho-cosas.webp",
+    "title": "Este termo escuchó cosas",
+    "category": "frases",
+    "badge": "Frases",
+    "meta": "Humor",
+    "desc": "Este termo escuchó cosas. Pegalo donde corresponde.",
+    "tags": [
+      "Humor",
+      "Mate",
+      "Termo"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-frase-estoy-llegando-me-estoy-banando.webp",
+    "title": "Estoy llegando",
+    "category": "frases",
+    "badge": "Frases",
+    "meta": "Humor",
+    "desc": "Estoy llegando (me estoy bañando).",
+    "tags": [
+      "Humor",
+      "Amigos",
+      "Salidas"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-frase-una-y-me-voy.webp",
+    "title": "Una y me voy",
+    "category": "frases",
+    "badge": "Frases",
+    "meta": "Humor",
+    "desc": "Dije \"una y me voy\" y acá estamos.",
+    "tags": [
+      "Humor",
+      "Amigos",
+      "Salidas"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-frase-madure-pero-se-me-paso.webp",
+    "title": "Maduré, pero se me pasó",
+    "category": "frases",
+    "badge": "Frases",
+    "meta": "Humor",
+    "desc": "Maduré, pero se me pasó.",
+    "tags": [
+      "Humor",
+      "Amigos"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-frase-yo-tampoco-entendi-nada.webp",
+    "title": "Yo tampoco entendí nada",
+    "category": "frases",
+    "badge": "Frases",
+    "meta": "Humor",
+    "desc": "Tranqui, yo tampoco entendí nada. Para la carpeta o la compu.",
+    "tags": [
+      "Humor",
+      "Estudio",
+      "Trabajo"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-frase-buena-persona-hasta-las-9.webp",
+    "title": "Buena persona hasta las 9",
+    "category": "frases",
+    "badge": "Frases",
+    "meta": "Humor",
+    "desc": "Buena persona hasta las 9 de la mañana.",
+    "tags": [
+      "Humor",
+      "Mañana",
+      "Trabajo"
+    ]
+  },
+  {
+    "alta": "2026-12-26",
+    "file": "sticker-frase-anda-a-cagar-pero-abrigate.webp",
+    "title": "Andá a cagar, pero abrigate",
+    "category": "frases",
+    "badge": "Frases",
+    "meta": "Humor",
+    "desc": "Andá a cagar, pero abrigate. Con amor.",
+    "tags": [
+      "Humor",
+      "Insultos",
+      "Amigos"
+    ]
+  },
+  {
+    "alta": "2026-12-26",
+    "file": "sticker-frase-pelotudo-certificado.webp",
+    "title": "Pelotudo certificado",
+    "category": "frases",
+    "badge": "Frases",
+    "meta": "Humor",
+    "desc": "Pelotudo certificado. Para regalar al que se lo ganó.",
+    "tags": [
+      "Humor",
+      "Insultos",
+      "Amigos"
+    ]
+  },
+  {
+    "alta": "2026-12-26",
+    "file": "sticker-frase-boludo-pero-con-compromiso.webp",
+    "title": "Boludo con compromiso",
+    "category": "frases",
+    "badge": "Frases",
+    "meta": "Humor",
+    "desc": "Boludo, pero con compromiso.",
+    "tags": [
+      "Humor",
+      "Insultos",
+      "Amigos"
+    ]
+  },
+  {
+    "alta": "2026-12-26",
+    "file": "sticker-frase-no-sos-vos-es-lo-boludo.webp",
+    "title": "No sos vos",
+    "category": "frases",
+    "badge": "Frases",
+    "meta": "Humor",
+    "desc": "No sos vos, es lo boludo que sos.",
+    "tags": [
+      "Humor",
+      "Insultos",
+      "Amigos"
+    ]
+  },
+  {
+    "alta": "2026-12-26",
+    "file": "sticker-frase-que-lindo-sos-cuando-te-callas.webp",
+    "title": "Qué lindo sos cuando te callás",
+    "category": "frases",
+    "badge": "Frases",
+    "meta": "Humor",
+    "desc": "Qué lindo sos cuando te callás.",
+    "tags": [
+      "Humor",
+      "Insultos",
+      "Ironía"
+    ]
+  },
+  {
+    "alta": "2026-12-26",
+    "file": "sticker-frase-si-la-pavada-cotizara.webp",
+    "title": "Si la pavada cotizara",
+    "category": "frases",
+    "badge": "Frases",
+    "meta": "Humor",
+    "desc": "Si la pavada cotizara, estarías forrado.",
+    "tags": [
+      "Humor",
+      "Insultos",
+      "Ironía"
+    ]
+  },
+  {
+    "alta": "2026-12-28",
+    "file": "sticker-frase-te-lo-explico-con-dibujitos.webp",
+    "title": "¿Te lo explico con dibujitos?",
+    "category": "frases",
+    "badge": "Frases",
+    "meta": "Humor",
+    "desc": "¿Te lo explico con dibujitos?",
+    "tags": [
+      "Humor",
+      "Ironía",
+      "Trabajo"
     ]
   }
 ]
