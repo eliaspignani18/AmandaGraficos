@@ -60,6 +60,12 @@
     { si: ['arte', 'vermeer', 'botticelli', 'gogh'], suma: 'arte cuadro pintura museo' },
     { si: ['hoja', 'planta', 'flores', 'naturaleza'], suma: 'planta plantas flor flores naturaleza' },
     { si: ['meme', 'viral'], suma: 'meme gracioso humor' },
+    { si: ['gimnasio'], suma: 'gym gimnasio entrenar fitness pesas crossfit' },
+    { si: ['facultad', 'estudio'], suma: 'facu facultad universidad estudiante examen parcial' },
+    { si: ['profe', 'maestra'], suma: 'profe profesor profesora docente maestra seño escuela' },
+    { si: ['enfermera', 'medico'], suma: 'enfermera enfermero medico medica doctor hospital salud guardia' },
+    { si: ['sistemas', 'programador'], suma: 'sistemas informatica programador soporte it compu notebook' },
+    { si: ['moto'], suma: 'moto auto casco' },
   ];
   // Palabras que valen para toda la categoría
   const DE_CATEGORIA = {
