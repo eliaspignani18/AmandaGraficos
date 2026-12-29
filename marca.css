@@ -162,3 +162,16 @@ h1 .hl{ border-width:3px; box-shadow:5px 5px 0 var(--negro); }
 
 /* Logo sin sombra ni efectos (brandbook) */
 .contact-gato,#packs .packs-gato,.packs-gato,.hero-gato{ filter:none!important; transform:none!important; }
+
+/* Franja de avisos de arriba (29/12/2026) */
+.franja{ background:#C2256A; color:#fff; display:flex; align-items:center; justify-content:space-between; height:38px; padding:0 max(8px, calc((100vw - 1200px)/2)); border-bottom:2px solid var(--negro); }
+.franja-msjs{ position:relative; flex:1; height:100%; }
+.franja-msj{ position:absolute; inset:0; margin:0; display:flex; align-items:center; justify-content:center; gap:.35em; font-size:.88rem; font-weight:500; line-height:1; white-space:nowrap; color:#fff; opacity:0; visibility:hidden; transition:opacity .35s, visibility .35s; }
+.franja-msj b{ color:var(--amarillo); font-weight:700; }
+.franja-msj.activo{ opacity:1; visibility:visible; }
+.franja-btn{ width:38px; height:36px; padding:0; border:0; background:none; color:#fff; font-size:1.5rem; line-height:1; cursor:pointer; }
+.franja-btn:hover{ color:var(--amarillo); }
+.franja-btn:focus-visible{ outline:2px solid var(--amarillo); outline-offset:-4px; }
+@media (max-width:480px){ .franja-msj{ font-size:.8rem; } }
+@media (max-width:365px){ .franja-msj{ font-size:.74rem; } }
+@media (prefers-reduced-motion: reduce){ .franja-msj{ transition:none; } }
