@@ -4254,5 +4254,47 @@
       "Humor",
       "Comida"
     ]
+  },
+  {
+    "alta": "2026-12-29",
+    "file": "sticker-frase-menos-mal-que-no-se-escucha-lo-que-pienso.webp",
+    "title": "Menos mal que no se escucha",
+    "category": "frases",
+    "badge": "Frases",
+    "meta": "Humor",
+    "desc": "Menos mal que no se escucha lo que pienso. Para la compu del trabajo.",
+    "tags": [
+      "Humor",
+      "Ironía",
+      "Trabajo"
+    ]
+  },
+  {
+    "alta": "2026-12-29",
+    "file": "sticker-frase-ojala-me-cayera-plata-como-me-cae-mal-la-gente.webp",
+    "title": "Ojalá me cayera plata",
+    "category": "frases",
+    "badge": "Frases",
+    "meta": "Humor",
+    "desc": "Ojalá me cayera plata como me cae mal la gente.",
+    "tags": [
+      "Humor",
+      "Ironía",
+      "Plata"
+    ]
+  },
+  {
+    "alta": "2026-12-29",
+    "file": "sticker-frase-problemas-que-yo-mismo-me-busque.webp",
+    "title": "Problemas que yo mismo me busqué",
+    "category": "frases",
+    "badge": "Frases",
+    "meta": "Humor",
+    "desc": "Problemas que yo mismo me busqué, tomo 7. Y se viene el 8.",
+    "tags": [
+      "Humor",
+      "Ironía",
+      "Libros"
+    ]
   }
 ]
